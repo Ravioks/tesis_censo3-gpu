@@ -1,0 +1,16 @@
+com-LiveJournal: n=3,997,962 m=34,681,189 L=5, sin etiquetas de arista | 110 patrones = 110 consultas a gMatch
+Censo propio (gpu): 80.349 ms, kernels 78.136 ms
+  10/110 consultas
+  20/110 consultas
+  30/110 consultas
+  40/110 consultas
+  50/110 consultas
+  60/110 consultas
+  70/110 consultas
+  80/110 consultas
+  90/110 consultas
+  100/110 consultas
+  110/110 consultas
+gMatch, suma de 110 consultas: procesamiento 1.138 s (GPU 1.070 s), con carga y filtrado 11.871 s, pared 128.687 s
+Patrones distintos del censo propio: 0 | consultas fallidas: 0
+gMatch / propio: 14.2x (procesamiento vs censo), 434.4x (pared vs extremo a extremo)

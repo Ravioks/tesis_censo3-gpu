@@ -1,0 +1,3214 @@
+{
+  "grafo": {
+    "nombre": "com-LiveJournal",
+    "nodos": 3997962,
+    "aristas": 34681189,
+    "grado_max": 14815,
+    "grado_salida_max": 524,
+    "aristas_orientadas": 34681189,
+    "L": 5,
+    "E": 2,
+    "P_caminos": 500,
+    "P_triangulos": 1000,
+    "t_carga_s": 0.913529670999992
+  },
+  "commit": "41363a6",
+  "config": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "global",
+    "bloque_caminos": 128,
+    "chunk": 64,
+    "estrategia_tri": "arista",
+    "memoria_tri": "global",
+    "bloque_tri": 512,
+    "chunk_tri": 256
+  },
+  "preproceso": "cpu",
+  "reps": 5,
+  "t_primera_s": 1.7161857979999695,
+  "t_jit_s": 1.6055181467997954,
+  "tiempos": {
+    "caminos_h2d": {
+      "t_s": 0.001185483800009024,
+      "t_desv_s": 0.00014828656387389302,
+      "t_min_s": 0.0009341630000108125
+    },
+    "caminos_kernel": {
+      "t_s": 0.01493907499998386,
+      "t_desv_s": 0.0006528153289252838,
+      "t_min_s": 0.013744061000011243
+    },
+    "caminos_d2h": {
+      "t_s": 0.0004516382000019803,
+      "t_desv_s": 5.2000323215300936e-05,
+      "t_min_s": 0.00038770100002238905
+    },
+    "caminos_total": {
+      "t_s": 0.016576196999994863,
+      "t_desv_s": 0.0007440669920114001,
+      "t_min_s": 0.015257066999993185
+    },
+    "triangulos_h2d": {
+      "t_s": 0.0007389099999727478,
+      "t_desv_s": 2.0614828820557185e-05,
+      "t_min_s": 0.0007003790000226218
+    },
+    "triangulos_kernel": {
+      "t_s": 0.05281512980000116,
+      "t_desv_s": 0.0027905659666646846,
+      "t_min_s": 0.04850991499995416
+    },
+    "triangulos_d2h": {
+      "t_s": 0.00061522259998128,
+      "t_desv_s": 3.392442249089937e-05,
+      "t_min_s": 0.0005812020000348639
+    },
+    "triangulos_total": {
+      "t_s": 0.05416926239995519,
+      "t_desv_s": 0.0028094094427855163,
+      "t_min_s": 0.04983562099982919
+    },
+    "inducido": {
+      "t_s": 0.0008997424000199317,
+      "t_desv_s": 4.589953667811963e-05,
+      "t_min_s": 0.0008482040000217239
+    },
+    "preproceso_cpu": {
+      "t_s": 3.1329399550000288,
+      "t_desv_s": 0.19242766314116713,
+      "t_min_s": 2.9015724410000985
+    },
+    "carga": {
+      "t_s": 0.26465739139998734,
+      "t_desv_s": 0.06805343988783136,
+      "t_min_s": 0.2141172369999822
+    },
+    "preproceso_gpu": {
+      "t_s": 0.0,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.0
+    },
+    "preparacion": {
+      "t_s": 3.3975973464000164,
+      "t_desv_s": 0.23507477425871906,
+      "t_min_s": 3.1236129440000013
+    },
+    "calculo": {
+      "t_s": 0.06775420479998502,
+      "t_desv_s": 0.003406855133929245,
+      "t_min_s": 0.062253975999965405
+    },
+    "censo": {
+      "t_s": 0.07164520179996998,
+      "t_desv_s": 0.003468161382846331,
+      "t_min_s": 0.06594959099982134
+    },
+    "extremo": {
+      "t_s": 3.4692425481999862,
+      "t_desv_s": 0.23554203097514032,
+      "t_min_s": 3.1895625349998227
+    }
+  },
+  "lanzamientos": {
+    "caminos": 1,
+    "triangulos": 2
+  },
+  "totales": {
+    "W": 4255768195,
+    "T": 177820130,
+    "inducidos": 3722307805
+  },
+  "verificacion": {
+    "suma_no_inducido_igual_W": true,
+    "suma_triangulos_igual_T": true,
+    "suma_inducido_igual_W_menos_3T": true,
+    "repeticiones_identicas": true,
+    "T_igual_SNAP": true
+  },
+  "caminos_no_inducidos": [
+    {
+      "patron": "C -[a]- B -[a]- D",
+      "frecuencia": 18742639
+    },
+    {
+      "patron": "D -[a]- B -[b]- D",
+      "frecuencia": 18737328
+    },
+    {
+      "patron": "D -[a]- B -[b]- B",
+      "frecuencia": 18717391
+    },
+    {
+      "patron": "D -[a]- B -[b]- A",
+      "frecuencia": 18716828
+    },
+    {
+      "patron": "B -[a]- B -[a]- D",
+      "frecuencia": 18696737
+    },
+    {
+      "patron": "C -[a]- B -[b]- D",
+      "frecuencia": 18689955
+    },
+    {
+      "patron": "C -[a]- B -[b]- B",
+      "frecuencia": 18685345
+    },
+    {
+      "patron": "C -[a]- B -[b]- A",
+      "frecuencia": 18675241
+    },
+    {
+      "patron": "A -[b]- B -[b]- B",
+      "frecuencia": 18672989
+    },
+    {
+      "patron": "B -[a]- B -[a]- C",
+      "frecuencia": 18669004
+    },
+    {
+      "patron": "B -[a]- B -[b]- B",
+      "frecuencia": 18664961
+    },
+    {
+      "patron": "B -[b]- B -[b]- D",
+      "frecuencia": 18659347
+    },
+    {
+      "patron": "A -[b]- B -[b]- D",
+      "frecuencia": 18658261
+    },
+    {
+      "patron": "B -[a]- B -[b]- D",
+      "frecuencia": 18654120
+    },
+    {
+      "patron": "D -[a]- B -[b]- C",
+      "frecuencia": 18652064
+    },
+    {
+      "patron": "B -[a]- B -[b]- A",
+      "frecuencia": 18648158
+    },
+    {
+      "patron": "C -[a]- B -[b]- C",
+      "frecuencia": 18609512
+    },
+    {
+      "patron": "B -[b]- B -[b]- C",
+      "frecuencia": 18600005
+    },
+    {
+      "patron": "C -[b]- B -[b]- D",
+      "frecuencia": 18597863
+    },
+    {
+      "patron": "A -[b]- B -[b]- C",
+      "frecuencia": 18581401
+    },
+    {
+      "patron": "B -[a]- B -[b]- C",
+      "frecuencia": 18581217
+    },
+    {
+      "patron": "A -[a]- B -[a]- D",
+      "frecuencia": 18538572
+    },
+    {
+      "patron": "A -[a]- B -[a]- C",
+      "frecuencia": 18503393
+    },
+    {
+      "patron": "A -[a]- B -[b]- D",
+      "frecuencia": 18500688
+    },
+    {
+      "patron": "D -[a]- B -[a]- E",
+      "frecuencia": 18493057
+    },
+    {
+      "patron": "A -[a]- B -[b]- B",
+      "frecuencia": 18485882
+    },
+    {
+      "patron": "A -[a]- B -[b]- A",
+      "frecuencia": 18474139
+    },
+    {
+      "patron": "A -[a]- B -[a]- B",
+      "frecuencia": 18470279
+    },
+    {
+      "patron": "E -[a]- B -[b]- B",
+      "frecuencia": 18450873
+    },
+    {
+      "patron": "C -[a]- B -[a]- E",
+      "frecuencia": 18450032
+    },
+    {
+      "patron": "D -[a]- B -[b]- E",
+      "frecuencia": 18446800
+    },
+    {
+      "patron": "E -[a]- B -[b]- A",
+      "frecuencia": 18446754
+    },
+    {
+      "patron": "E -[a]- B -[b]- D",
+      "frecuencia": 18437209
+    },
+    {
+      "patron": "B -[a]- B -[a]- E",
+      "frecuencia": 18435216
+    },
+    {
+      "patron": "A -[a]- B -[b]- C",
+      "frecuencia": 18420369
+    },
+    {
+      "patron": "B -[b]- B -[b]- E",
+      "frecuencia": 18405385
+    },
+    {
+      "patron": "C -[a]- B -[b]- E",
+      "frecuencia": 18400721
+    },
+    {
+      "patron": "D -[b]- B -[b]- E",
+      "frecuencia": 18397373
+    },
+    {
+      "patron": "A -[b]- B -[b]- E",
+      "frecuencia": 18395401
+    },
+    {
+      "patron": "B -[a]- B -[b]- E",
+      "frecuencia": 18383937
+    },
+    {
+      "patron": "E -[a]- B -[b]- C",
+      "frecuencia": 18366502
+    },
+    {
+      "patron": "C -[b]- B -[b]- E",
+      "frecuencia": 18313291
+    },
+    {
+      "patron": "A -[a]- B -[a]- E",
+      "frecuencia": 18268885
+    },
+    {
+      "patron": "A -[a]- B -[b]- E",
+      "frecuencia": 18228336
+    },
+    {
+      "patron": "E -[a]- B -[b]- E",
+      "frecuencia": 18195330
+    },
+    {
+      "patron": "D -[a]- D -[b]- D",
+      "frecuencia": 18159389
+    },
+    {
+      "patron": "C -[a]- D -[a]- D",
+      "frecuencia": 18147883
+    },
+    {
+      "patron": "D -[a]- A -[b]- D",
+      "frecuencia": 18107238
+    },
+    {
+      "patron": "B -[a]- D -[a]- D",
+      "frecuencia": 18043757
+    },
+    {
+      "patron": "C -[a]- D -[b]- D",
+      "frecuencia": 18042422
+    },
+    {
+      "patron": "D -[a]- D -[b]- C",
+      "frecuencia": 18003176
+    },
+    {
+      "patron": "D -[a]- D -[b]- A",
+      "frecuencia": 17989896
+    },
+    {
+      "patron": "D -[a]- D -[b]- B",
+      "frecuencia": 17985576
+    },
+    {
+      "patron": "C -[b]- A -[b]- D",
+      "frecuencia": 17966183
+    },
+    {
+      "patron": "D -[a]- D -[b]- E",
+      "frecuencia": 17964800
+    },
+    {
+      "patron": "C -[a]- A -[b]- D",
+      "frecuencia": 17950471
+    },
+    {
+      "patron": "D -[a]- A -[b]- C",
+      "frecuencia": 17945768
+    },
+    {
+      "patron": "B -[a]- D -[a]- C",
+      "frecuencia": 17940373
+    },
+    {
+      "patron": "C -[a]- A -[a]- D",
+      "frecuencia": 17938445
+    },
+    {
+      "patron": "B -[a]- D -[b]- D",
+      "frecuencia": 17936633
+    },
+    {
+      "patron": "A -[a]- D -[a]- D",
+      "frecuencia": 17935549
+    },
+    {
+      "patron": "B -[b]- A -[b]- D",
+      "frecuencia": 17906717
+    },
+    {
+      "patron": "B -[a]- A -[b]- D",
+      "frecuencia": 17898943
+    },
+    {
+      "patron": "D -[a]- A -[b]- B",
+      "frecuencia": 17898528
+    },
+    {
+      "patron": "B -[b]- D -[b]- D",
+      "frecuencia": 17896063
+    },
+    {
+      "patron": "C -[b]- D -[b]- D",
+      "frecuencia": 17892439
+    },
+    {
+      "patron": "B -[a]- A -[a]- D",
+      "frecuencia": 17892228
+    },
+    {
+      "patron": "C -[a]- D -[b]- B",
+      "frecuencia": 17889056
+    },
+    {
+      "patron": "C -[a]- D -[b]- C",
+      "frecuencia": 17882498
+    },
+    {
+      "patron": "C -[a]- D -[b]- A",
+      "frecuencia": 17880599
+    },
+    {
+      "patron": "A -[b]- D -[b]- D",
+      "frecuencia": 17880338
+    },
+    {
+      "patron": "C -[a]- D -[b]- E",
+      "frecuencia": 17868947
+    },
+    {
+      "patron": "D -[b]- D -[b]- E",
+      "frecuencia": 17858635
+    },
+    {
+      "patron": "D -[a]- D -[a]- E",
+      "frecuencia": 17856247
+    },
+    {
+      "patron": "A -[a]- A -[b]- D",
+      "frecuencia": 17843954
+    },
+    {
+      "patron": "A -[a]- D -[a]- C",
+      "frecuencia": 17836484
+    },
+    {
+      "patron": "A -[a]- D -[b]- D",
+      "frecuencia": 17833337
+    },
+    {
+      "patron": "A -[a]- A -[a]- D",
+      "frecuencia": 17831977
+    },
+    {
+      "patron": "A -[b]- A -[b]- D",
+      "frecuencia": 17822732
+    },
+    {
+      "patron": "D -[a]- A -[b]- A",
+      "frecuencia": 17814671
+    },
+    {
+      "patron": "C -[a]- A -[b]- C",
+      "frecuencia": 17802111
+    },
+    {
+      "patron": "B -[a]- D -[b]- B",
+      "frecuencia": 17798789
+    },
+    {
+      "patron": "B -[a]- D -[b]- C",
+      "frecuencia": 17791017
+    },
+    {
+      "patron": "B -[a]- D -[b]- A",
+      "frecuencia": 17778622
+    },
+    {
+      "patron": "B -[a]- D -[b]- E",
+      "frecuencia": 17769090
+    },
+    {
+      "patron": "B -[b]- A -[b]- C",
+      "frecuencia": 17764593
+    },
+    {
+      "patron": "C -[a]- A -[b]- B",
+      "frecuencia": 17758301
+    },
+    {
+      "patron": "B -[a]- A -[b]- C",
+      "frecuencia": 17757720
+    },
+    {
+      "patron": "C -[a]- D -[a]- E",
+      "frecuencia": 17752137
+    },
+    {
+      "patron": "B -[b]- D -[b]- C",
+      "frecuencia": 17746174
+    },
+    {
+      "patron": "A -[b]- D -[b]- C",
+      "frecuencia": 17745909
+    },
+    {
+      "patron": "E -[a]- D -[b]- D",
+      "frecuencia": 17744650
+    },
+    {
+      "patron": "B -[a]- A -[a]- C",
+      "frecuencia": 17741028
+    },
+    {
+      "patron": "A -[b]- D -[b]- B",
+      "frecuencia": 17739669
+    },
+    {
+      "patron": "A -[a]- D -[a]- B",
+      "frecuencia": 17728107
+    },
+    {
+      "patron": "A -[b]- D -[b]- E",
+      "frecuencia": 17721267
+    },
+    {
+      "patron": "B -[a]- A -[b]- B",
+      "frecuencia": 17720067
+    },
+    {
+      "patron": "B -[b]- D -[b]- E",
+      "frecuencia": 17717638
+    },
+    {
+      "patron": "C -[b]- D -[b]- E",
+      "frecuencia": 17717323
+    },
+    {
+      "patron": "A -[a]- D -[b]- C",
+      "frecuencia": 17685174
+    },
+    {
+      "patron": "A -[a]- A -[a]- C",
+      "frecuencia": 17684435
+    },
+    {
+      "patron": "A -[a]- A -[b]- C",
+      "frecuencia": 17683330
+    },
+    {
+      "patron": "A -[a]- D -[b]- B",
+      "frecuencia": 17678718
+    },
+    {
+      "patron": "E -[a]- A -[b]- D",
+      "frecuencia": 17678484
+    },
+    {
+      "patron": "A -[a]- D -[b]- A",
+      "frecuencia": 17677050
+    },
+    {
+      "patron": "A -[b]- A -[b]- C",
+      "frecuencia": 17672141
+    },
+    {
+      "patron": "A -[a]- D -[b]- E",
+      "frecuencia": 17663713
+    },
+    {
+      "patron": "D -[a]- A -[a]- E",
+      "frecuencia": 17661345
+    },
+    {
+      "patron": "B -[a]- D -[a]- E",
+      "frecuencia": 17656259
+    },
+    {
+      "patron": "C -[a]- A -[b]- A",
+      "frecuencia": 17653358
+    },
+    {
+      "patron": "A -[a]- A -[b]- B",
+      "frecuencia": 17648327
+    },
+    {
+      "patron": "D -[b]- A -[b]- E",
+      "frecuencia": 17647642
+    },
+    {
+      "patron": "A -[a]- A -[a]- B",
+      "frecuencia": 17642567
+    },
+    {
+      "patron": "D -[a]- A -[b]- E",
+      "frecuencia": 17637184
+    },
+    {
+      "patron": "A -[b]- A -[b]- B",
+      "frecuencia": 17630861
+    },
+    {
+      "patron": "B -[a]- A -[b]- A",
+      "frecuencia": 17627910
+    },
+    {
+      "patron": "E -[a]- D -[b]- C",
+      "frecuencia": 17610450
+    },
+    {
+      "patron": "E -[a]- D -[b]- A",
+      "frecuencia": 17607798
+    },
+    {
+      "patron": "E -[a]- D -[b]- B",
+      "frecuencia": 17603920
+    },
+    {
+      "patron": "E -[a]- D -[b]- E",
+      "frecuencia": 17595405
+    },
+    {
+      "patron": "A -[a]- A -[b]- A",
+      "frecuencia": 17562540
+    },
+    {
+      "patron": "A -[a]- D -[a]- E",
+      "frecuencia": 17553331
+    },
+    {
+      "patron": "E -[a]- A -[b]- C",
+      "frecuencia": 17528320
+    },
+    {
+      "patron": "C -[a]- A -[a]- E",
+      "frecuencia": 17523523
+    },
+    {
+      "patron": "C -[b]- A -[b]- E",
+      "frecuencia": 17502439
+    },
+    {
+      "patron": "B -[a]- A -[a]- E",
+      "frecuencia": 17494295
+    },
+    {
+      "patron": "E -[a]- A -[b]- B",
+      "frecuencia": 17489833
+    },
+    {
+      "patron": "C -[a]- A -[b]- E",
+      "frecuencia": 17487289
+    },
+    {
+      "patron": "B -[a]- A -[b]- E",
+      "frecuencia": 17461431
+    },
+    {
+      "patron": "B -[b]- A -[b]- E",
+      "frecuencia": 17460623
+    },
+    {
+      "patron": "A -[a]- A -[a]- E",
+      "frecuencia": 17430318
+    },
+    {
+      "patron": "E -[a]- A -[b]- A",
+      "frecuencia": 17402684
+    },
+    {
+      "patron": "A -[a]- A -[b]- E",
+      "frecuencia": 17395082
+    },
+    {
+      "patron": "A -[b]- A -[b]- E",
+      "frecuencia": 17381046
+    },
+    {
+      "patron": "E -[a]- A -[b]- E",
+      "frecuencia": 17255323
+    },
+    {
+      "patron": "D -[a]- C -[b]- D",
+      "frecuencia": 15861413
+    },
+    {
+      "patron": "D -[a]- C -[b]- B",
+      "frecuencia": 15826570
+    },
+    {
+      "patron": "C -[a]- C -[a]- D",
+      "frecuencia": 15824456
+    },
+    {
+      "patron": "B -[a]- C -[a]- D",
+      "frecuencia": 15819050
+    },
+    {
+      "patron": "D -[a]- C -[b]- C",
+      "frecuencia": 15805351
+    },
+    {
+      "patron": "C -[a]- C -[b]- D",
+      "frecuencia": 15773705
+    },
+    {
+      "patron": "B -[b]- C -[b]- D",
+      "frecuencia": 15768901
+    },
+    {
+      "patron": "D -[a]- C -[b]- A",
+      "frecuencia": 15766959
+    },
+    {
+      "patron": "B -[a]- C -[b]- D",
+      "frecuencia": 15757665
+    },
+    {
+      "patron": "C -[a]- C -[b]- B",
+      "frecuencia": 15748402
+    },
+    {
+      "patron": "B -[a]- C -[a]- C",
+      "frecuencia": 15746143
+    },
+    {
+      "patron": "A -[a]- C -[a]- D",
+      "frecuencia": 15744943
+    },
+    {
+      "patron": "B -[a]- C -[b]- B",
+      "frecuencia": 15742108
+    },
+    {
+      "patron": "C -[b]- C -[b]- D",
+      "frecuencia": 15741437
+    },
+    {
+      "patron": "C -[a]- C -[b]- C",
+      "frecuencia": 15720934
+    },
+    {
+      "patron": "B -[b]- C -[b]- C",
+      "frecuencia": 15716848
+    },
+    {
+      "patron": "A -[b]- C -[b]- D",
+      "frecuencia": 15712286
+    },
+    {
+      "patron": "B -[a]- C -[b]- C",
+      "frecuencia": 15707289
+    },
+    {
+      "patron": "D -[a]- E -[b]- D",
+      "frecuencia": 15700770
+    },
+    {
+      "patron": "A -[a]- C -[b]- D",
+      "frecuencia": 15693276
+    },
+    {
+      "patron": "C -[a]- C -[b]- A",
+      "frecuencia": 15686050
+    },
+    {
+      "patron": "A -[b]- C -[b]- B",
+      "frecuencia": 15683604
+    },
+    {
+      "patron": "B -[a]- C -[b]- A",
+      "frecuencia": 15675542
+    },
+    {
+      "patron": "A -[a]- C -[b]- B",
+      "frecuencia": 15660579
+    },
+    {
+      "patron": "A -[b]- C -[b]- C",
+      "frecuencia": 15660360
+    },
+    {
+      "patron": "A -[a]- C -[a]- C",
+      "frecuencia": 15656959
+    },
+    {
+      "patron": "C -[a]- E -[b]- D",
+      "frecuencia": 15656907
+    },
+    {
+      "patron": "D -[a]- C -[b]- E",
+      "frecuencia": 15656190
+    },
+    {
+      "patron": "A -[a]- C -[a]- B",
+      "frecuencia": 15649198
+    },
+    {
+      "patron": "C -[a]- E -[a]- D",
+      "frecuencia": 15638641
+    },
+    {
+      "patron": "A -[a]- C -[b]- C",
+      "frecuencia": 15628005
+    },
+    {
+      "patron": "C -[b]- E -[b]- D",
+      "frecuencia": 15620192
+    },
+    {
+      "patron": "D -[b]- C -[b]- E",
+      "frecuencia": 15603652
+    },
+    {
+      "patron": "D -[a]- E -[b]- C",
+      "frecuencia": 15599750
+    },
+    {
+      "patron": "A -[a]- C -[b]- A",
+      "frecuencia": 15592676
+    },
+    {
+      "patron": "B -[b]- E -[b]- D",
+      "frecuencia": 15590503
+    },
+    {
+      "patron": "B -[b]- C -[b]- E",
+      "frecuencia": 15575521
+    },
+    {
+      "patron": "C -[a]- C -[b]- E",
+      "frecuencia": 15571816
+    },
+    {
+      "patron": "B -[a]- C -[b]- E",
+      "frecuencia": 15563905
+    },
+    {
+      "patron": "C -[a]- E -[b]- C",
+      "frecuencia": 15561973
+    },
+    {
+      "patron": "B -[a]- E -[b]- D",
+      "frecuencia": 15561624
+    },
+    {
+      "patron": "D -[a]- E -[b]- B",
+      "frecuencia": 15559855
+    },
+    {
+      "patron": "C -[b]- C -[b]- E",
+      "frecuencia": 15550662
+    },
+    {
+      "patron": "D -[a]- C -[a]- E",
+      "frecuencia": 15549316
+    },
+    {
+      "patron": "A -[a]- E -[b]- D",
+      "frecuencia": 15548822
+    },
+    {
+      "patron": "A -[b]- E -[b]- D",
+      "frecuencia": 15546125
+    },
+    {
+      "patron": "B -[a]- E -[a]- D",
+      "frecuencia": 15544126
+    },
+    {
+      "patron": "C -[a]- E -[b]- B",
+      "frecuencia": 15542500
+    },
+    {
+      "patron": "A -[a]- E -[a]- D",
+      "frecuencia": 15524417
+    },
+    {
+      "patron": "B -[a]- E -[a]- C",
+      "frecuencia": 15523346
+    },
+    {
+      "patron": "A -[b]- C -[b]- E",
+      "frecuencia": 15521518
+    },
+    {
+      "patron": "D -[a]- E -[b]- A",
+      "frecuencia": 15517386
+    },
+    {
+      "patron": "E -[a]- C -[b]- D",
+      "frecuencia": 15501957
+    },
+    {
+      "patron": "B -[b]- E -[b]- C",
+      "frecuencia": 15500642
+    },
+    {
+      "patron": "A -[a]- C -[b]- E",
+      "frecuencia": 15496412
+    },
+    {
+      "patron": "A -[a]- E -[a]- C",
+      "frecuencia": 15490170
+    },
+    {
+      "patron": "C -[a]- E -[b]- A",
+      "frecuencia": 15484979
+    },
+    {
+      "patron": "B -[a]- E -[b]- C",
+      "frecuencia": 15476192
+    },
+    {
+      "patron": "C -[a]- C -[a]- E",
+      "frecuencia": 15475630
+    },
+    {
+      "patron": "E -[a]- C -[b]- B",
+      "frecuencia": 15474483
+    },
+    {
+      "patron": "B -[a]- C -[a]- E",
+      "frecuencia": 15468549
+    },
+    {
+      "patron": "B -[a]- E -[b]- B",
+      "frecuencia": 15467363
+    },
+    {
+      "patron": "A -[a]- E -[b]- C",
+      "frecuencia": 15448965
+    },
+    {
+      "patron": "A -[b]- E -[b]- C",
+      "frecuencia": 15448959
+    },
+    {
+      "patron": "E -[a]- C -[b]- C",
+      "frecuencia": 15442304
+    },
+    {
+      "patron": "A -[b]- E -[b]- B",
+      "frecuencia": 15424551
+    },
+    {
+      "patron": "A -[a]- E -[b]- B",
+      "frecuencia": 15422513
+    },
+    {
+      "patron": "E -[a]- C -[b]- A",
+      "frecuencia": 15421350
+    },
+    {
+      "patron": "A -[a]- E -[a]- B",
+      "frecuencia": 15409873
+    },
+    {
+      "patron": "B -[a]- E -[b]- A",
+      "frecuencia": 15404937
+    },
+    {
+      "patron": "E -[a]- E -[b]- D",
+      "frecuencia": 15403135
+    },
+    {
+      "patron": "D -[b]- E -[b]- E",
+      "frecuencia": 15400369
+    },
+    {
+      "patron": "A -[a]- C -[a]- E",
+      "frecuencia": 15400032
+    },
+    {
+      "patron": "D -[a]- E -[a]- E",
+      "frecuencia": 15380363
+    },
+    {
+      "patron": "A -[a]- E -[b]- A",
+      "frecuencia": 15380127
+    },
+    {
+      "patron": "D -[a]- E -[b]- E",
+      "frecuencia": 15377570
+    },
+    {
+      "patron": "C -[a]- E -[b]- E",
+      "frecuencia": 15358888
+    },
+    {
+      "patron": "C -[a]- E -[a]- E",
+      "frecuencia": 15351416
+    },
+    {
+      "patron": "E -[a]- C -[b]- E",
+      "frecuencia": 15322246
+    },
+    {
+      "patron": "C -[b]- E -[b]- E",
+      "frecuencia": 15313318
+    },
+    {
+      "patron": "E -[a]- E -[b]- C",
+      "frecuencia": 15311257
+    },
+    {
+      "patron": "B -[b]- E -[b]- E",
+      "frecuencia": 15303828
+    },
+    {
+      "patron": "E -[a]- E -[b]- B",
+      "frecuencia": 15291939
+    },
+    {
+      "patron": "B -[a]- E -[b]- E",
+      "frecuencia": 15291591
+    },
+    {
+      "patron": "B -[a]- E -[a]- E",
+      "frecuencia": 15278259
+    },
+    {
+      "patron": "A -[a]- E -[a]- E",
+      "frecuencia": 15262608
+    },
+    {
+      "patron": "A -[b]- E -[b]- E",
+      "frecuencia": 15260433
+    },
+    {
+      "patron": "A -[a]- E -[b]- E",
+      "frecuencia": 15258586
+    },
+    {
+      "patron": "E -[a]- E -[b]- A",
+      "frecuencia": 15252054
+    },
+    {
+      "patron": "E -[a]- E -[b]- E",
+      "frecuencia": 15140132
+    },
+    {
+      "patron": "D -[a]- B -[a]- D",
+      "frecuencia": 9390062
+    },
+    {
+      "patron": "C -[a]- B -[a]- C",
+      "frecuencia": 9351123
+    },
+    {
+      "patron": "D -[b]- B -[b]- D",
+      "frecuencia": 9347870
+    },
+    {
+      "patron": "B -[b]- B -[b]- B",
+      "frecuencia": 9344757
+    },
+    {
+      "patron": "A -[b]- B -[b]- A",
+      "frecuencia": 9328025
+    },
+    {
+      "patron": "B -[a]- B -[a]- B",
+      "frecuencia": 9326166
+    },
+    {
+      "patron": "C -[b]- B -[b]- C",
+      "frecuencia": 9254756
+    },
+    {
+      "patron": "A -[a]- B -[a]- A",
+      "frecuencia": 9158853
+    },
+    {
+      "patron": "D -[a]- D -[a]- D",
+      "frecuencia": 9132366
+    },
+    {
+      "patron": "E -[a]- B -[a]- E",
+      "frecuencia": 9117445
+    },
+    {
+      "patron": "E -[b]- B -[b]- E",
+      "frecuencia": 9064306
+    },
+    {
+      "patron": "D -[b]- A -[b]- D",
+      "frecuencia": 9059327
+    },
+    {
+      "patron": "D -[a]- A -[a]- D",
+      "frecuencia": 9052751
+    },
+    {
+      "patron": "D -[b]- D -[b]- D",
+      "frecuencia": 9028008
+    },
+    {
+      "patron": "C -[a]- D -[a]- C",
+      "frecuencia": 9021221
+    },
+    {
+      "patron": "B -[a]- D -[a]- B",
+      "frecuencia": 8920997
+    },
+    {
+      "patron": "C -[b]- A -[b]- C",
+      "frecuencia": 8907628
+    },
+    {
+      "patron": "C -[a]- A -[a]- C",
+      "frecuencia": 8887979
+    },
+    {
+      "patron": "C -[b]- D -[b]- C",
+      "frecuencia": 8873975
+    },
+    {
+      "patron": "B -[b]- D -[b]- B",
+      "frecuencia": 8873345
+    },
+    {
+      "patron": "B -[b]- A -[b]- B",
+      "frecuencia": 8867199
+    },
+    {
+      "patron": "A -[b]- D -[b]- A",
+      "frecuencia": 8866742
+    },
+    {
+      "patron": "B -[a]- A -[a]- B",
+      "frecuencia": 8858651
+    },
+    {
+      "patron": "E -[b]- D -[b]- E",
+      "frecuencia": 8856687
+    },
+    {
+      "patron": "A -[a]- D -[a]- A",
+      "frecuencia": 8814697
+    },
+    {
+      "patron": "A -[a]- A -[a]- A",
+      "frecuencia": 8791765
+    },
+    {
+      "patron": "A -[b]- A -[b]- A",
+      "frecuencia": 8769339
+    },
+    {
+      "patron": "E -[a]- D -[a]- E",
+      "frecuencia": 8738567
+    },
+    {
+      "patron": "E -[a]- A -[a]- E",
+      "frecuencia": 8637957
+    },
+    {
+      "patron": "E -[b]- A -[b]- E",
+      "frecuencia": 8609684
+    },
+    {
+      "patron": "D -[a]- C -[a]- D",
+      "frecuencia": 7958350
+    },
+    {
+      "patron": "D -[b]- C -[b]- D",
+      "frecuencia": 7911338
+    },
+    {
+      "patron": "B -[b]- C -[b]- B",
+      "frecuencia": 7878326
+    },
+    {
+      "patron": "C -[a]- C -[a]- C",
+      "frecuencia": 7873159
+    },
+    {
+      "patron": "B -[a]- C -[a]- B",
+      "frecuencia": 7867783
+    },
+    {
+      "patron": "D -[b]- E -[b]- D",
+      "frecuencia": 7859059
+    },
+    {
+      "patron": "C -[b]- C -[b]- C",
+      "frecuencia": 7838527
+    },
+    {
+      "patron": "D -[a]- E -[a]- D",
+      "frecuencia": 7835313
+    },
+    {
+      "patron": "A -[b]- C -[b]- A",
+      "frecuencia": 7809148
+    },
+    {
+      "patron": "C -[a]- E -[a]- C",
+      "frecuencia": 7804987
+    },
+    {
+      "patron": "A -[a]- C -[a]- A",
+      "frecuencia": 7783050
+    },
+    {
+      "patron": "C -[b]- E -[b]- C",
+      "frecuencia": 7758600
+    },
+    {
+      "patron": "B -[b]- E -[b]- B",
+      "frecuencia": 7742006
+    },
+    {
+      "patron": "B -[a]- E -[a]- B",
+      "frecuencia": 7726579
+    },
+    {
+      "patron": "E -[b]- C -[b]- E",
+      "frecuencia": 7711963
+    },
+    {
+      "patron": "A -[b]- E -[b]- A",
+      "frecuencia": 7688944
+    },
+    {
+      "patron": "A -[a]- E -[a]- A",
+      "frecuencia": 7687864
+    },
+    {
+      "patron": "E -[a]- C -[a]- E",
+      "frecuencia": 7616348
+    },
+    {
+      "patron": "E -[b]- E -[b]- E",
+      "frecuencia": 7571333
+    },
+    {
+      "patron": "E -[a]- E -[a]- E",
+      "frecuencia": 7565962
+    }
+  ],
+  "caminos_inducidos": [
+    {
+      "patron": "C -[a]- B -[a]- D",
+      "frecuencia": 16572755
+    },
+    {
+      "patron": "D -[a]- B -[b]- D",
+      "frecuencia": 16572203
+    },
+    {
+      "patron": "D -[a]- B -[b]- A",
+      "frecuencia": 16567110
+    },
+    {
+      "patron": "C -[a]- B -[b]- A",
+      "frecuencia": 16522290
+    },
+    {
+      "patron": "C -[a]- B -[b]- D",
+      "frecuencia": 16517808
+    },
+    {
+      "patron": "A -[b]- B -[b]- D",
+      "frecuencia": 16507725
+    },
+    {
+      "patron": "D -[a]- B -[b]- B",
+      "frecuencia": 16493076
+    },
+    {
+      "patron": "B -[a]- B -[a]- D",
+      "frecuencia": 16474290
+    },
+    {
+      "patron": "D -[a]- B -[b]- C",
+      "frecuencia": 16467662
+    },
+    {
+      "patron": "A -[b]- B -[b]- B",
+      "frecuencia": 16458730
+    },
+    {
+      "patron": "C -[a]- B -[b]- B",
+      "frecuencia": 16451423
+    },
+    {
+      "patron": "B -[b]- B -[b]- D",
+      "frecuencia": 16437508
+    },
+    {
+      "patron": "B -[a]- B -[b]- A",
+      "frecuencia": 16433668
+    },
+    {
+      "patron": "B -[a]- B -[a]- C",
+      "frecuencia": 16432949
+    },
+    {
+      "patron": "B -[a]- B -[b]- D",
+      "frecuencia": 16424759
+    },
+    {
+      "patron": "C -[a]- B -[b]- C",
+      "frecuencia": 16420694
+    },
+    {
+      "patron": "A -[b]- B -[b]- C",
+      "frecuencia": 16417288
+    },
+    {
+      "patron": "C -[b]- B -[b]- D",
+      "frecuencia": 16415105
+    },
+    {
+      "patron": "A -[a]- B -[a]- D",
+      "frecuencia": 16385210
+    },
+    {
+      "patron": "B -[a]- B -[b]- B",
+      "frecuencia": 16361479
+    },
+    {
+      "patron": "D -[a]- B -[a]- E",
+      "frecuencia": 16351655
+    },
+    {
+      "patron": "B -[b]- B -[b]- C",
+      "frecuencia": 16348745
+    },
+    {
+      "patron": "A -[a]- B -[a]- C",
+      "frecuencia": 16346672
+    },
+    {
+      "patron": "A -[a]- B -[b]- D",
+      "frecuencia": 16345061
+    },
+    {
+      "patron": "A -[a]- B -[b]- A",
+      "frecuencia": 16335099
+    },
+    {
+      "patron": "B -[a]- B -[b]- C",
+      "frecuencia": 16332240
+    },
+    {
+      "patron": "E -[a]- B -[b]- A",
+      "frecuencia": 16309367
+    },
+    {
+      "patron": "C -[a]- B -[a]- E",
+      "frecuencia": 16305097
+    },
+    {
+      "patron": "D -[a]- B -[b]- E",
+      "frecuencia": 16298336
+    },
+    {
+      "patron": "E -[a]- B -[b]- D",
+      "frecuencia": 16297930
+    },
+    {
+      "patron": "A -[a]- B -[b]- B",
+      "frecuencia": 16271399
+    },
+    {
+      "patron": "A -[a]- B -[a]- B",
+      "frecuencia": 16254249
+    },
+    {
+      "patron": "A -[b]- B -[b]- E",
+      "frecuencia": 16253626
+    },
+    {
+      "patron": "D -[b]- B -[b]- E",
+      "frecuencia": 16252559
+    },
+    {
+      "patron": "A -[a]- B -[b]- C",
+      "frecuencia": 16250482
+    },
+    {
+      "patron": "C -[a]- B -[b]- E",
+      "frecuencia": 16248813
+    },
+    {
+      "patron": "E -[a]- B -[b]- B",
+      "frecuencia": 16235349
+    },
+    {
+      "patron": "B -[a]- B -[a]- E",
+      "frecuencia": 16217633
+    },
+    {
+      "patron": "E -[a]- B -[b]- C",
+      "frecuencia": 16208704
+    },
+    {
+      "patron": "B -[b]- B -[b]- E",
+      "frecuencia": 16184509
+    },
+    {
+      "patron": "B -[a]- B -[b]- E",
+      "frecuencia": 16159860
+    },
+    {
+      "patron": "C -[b]- B -[b]- E",
+      "frecuencia": 16148423
+    },
+    {
+      "patron": "A -[a]- B -[a]- E",
+      "frecuencia": 16127951
+    },
+    {
+      "patron": "A -[a]- B -[b]- E",
+      "frecuencia": 16079731
+    },
+    {
+      "patron": "E -[a]- B -[b]- E",
+      "frecuencia": 16044941
+    },
+    {
+      "patron": "D -[a]- D -[b]- D",
+      "frecuencia": 16043245
+    },
+    {
+      "patron": "C -[a]- D -[a]- D",
+      "frecuencia": 16028924
+    },
+    {
+      "patron": "D -[a]- A -[b]- D",
+      "frecuencia": 16002970
+    },
+    {
+      "patron": "C -[a]- D -[b]- D",
+      "frecuencia": 15906677
+    },
+    {
+      "patron": "D -[a]- D -[b]- A",
+      "frecuencia": 15890575
+    },
+    {
+      "patron": "D -[a]- D -[b]- C",
+      "frecuencia": 15888435
+    },
+    {
+      "patron": "B -[a]- D -[a]- D",
+      "frecuencia": 15887714
+    },
+    {
+      "patron": "D -[a]- D -[b]- E",
+      "frecuencia": 15885417
+    },
+    {
+      "patron": "C -[a]- A -[b]- D",
+      "frecuencia": 15850561
+    },
+    {
+      "patron": "C -[b]- A -[b]- D",
+      "frecuencia": 15850109
+    },
+    {
+      "patron": "C -[a]- A -[a]- D",
+      "frecuencia": 15838757
+    },
+    {
+      "patron": "A -[a]- D -[a]- D",
+      "frecuencia": 15838380
+    },
+    {
+      "patron": "D -[a]- D -[b]- B",
+      "frecuencia": 15830609
+    },
+    {
+      "patron": "D -[a]- A -[b]- C",
+      "frecuencia": 15829718
+    },
+    {
+      "patron": "D -[a]- D -[a]- E",
+      "frecuencia": 15777928
+    },
+    {
+      "patron": "C -[a]- D -[b]- E",
+      "frecuencia": 15771131
+    },
+    {
+      "patron": "C -[a]- D -[b]- A",
+      "frecuencia": 15770105
+    },
+    {
+      "patron": "A -[b]- D -[b]- D",
+      "frecuencia": 15768657
+    },
+    {
+      "patron": "C -[b]- D -[b]- D",
+      "frecuencia": 15767124
+    },
+    {
+      "patron": "D -[b]- D -[b]- E",
+      "frecuencia": 15762627
+    },
+    {
+      "patron": "B -[a]- D -[b]- D",
+      "frecuencia": 15761985
+    },
+    {
+      "patron": "B -[a]- D -[a]- C",
+      "frecuencia": 15760749
+    },
+    {
+      "patron": "B -[b]- A -[b]- D",
+      "frecuencia": 15756406
+    },
+    {
+      "patron": "C -[a]- D -[b]- C",
+      "frecuencia": 15752272
+    },
+    {
+      "patron": "A -[a]- A -[b]- D",
+      "frecuencia": 15749229
+    },
+    {
+      "patron": "D -[a]- A -[b]- B",
+      "frecuencia": 15748585
+    },
+    {
+      "patron": "B -[a]- A -[b]- D",
+      "frecuencia": 15744879
+    },
+    {
+      "patron": "A -[a]- A -[a]- D",
+      "frecuencia": 15739990
+    },
+    {
+      "patron": "B -[a]- A -[a]- D",
+      "frecuencia": 15737303
+    },
+    {
+      "patron": "A -[b]- A -[b]- D",
+      "frecuencia": 15731926
+    },
+    {
+      "patron": "A -[a]- D -[a]- C",
+      "frecuencia": 15726014
+    },
+    {
+      "patron": "D -[a]- A -[b]- A",
+      "frecuencia": 15723397
+    },
+    {
+      "patron": "B -[b]- D -[b]- D",
+      "frecuencia": 15721597
+    },
+    {
+      "patron": "A -[a]- D -[b]- D",
+      "frecuencia": 15721194
+    },
+    {
+      "patron": "C -[a]- D -[b]- B",
+      "frecuencia": 15708892
+    },
+    {
+      "patron": "C -[a]- A -[b]- C",
+      "frecuencia": 15691596
+    },
+    {
+      "patron": "C -[a]- D -[a]- E",
+      "frecuencia": 15657381
+    },
+    {
+      "patron": "E -[a]- D -[b]- D",
+      "frecuencia": 15651696
+    },
+    {
+      "patron": "A -[b]- D -[b]- C",
+      "frecuencia": 15640419
+    },
+    {
+      "patron": "A -[b]- D -[b]- E",
+      "frecuencia": 15633102
+    },
+    {
+      "patron": "B -[a]- D -[b]- A",
+      "frecuencia": 15627231
+    },
+    {
+      "patron": "C -[b]- D -[b]- E",
+      "frecuencia": 15624880
+    },
+    {
+      "patron": "B -[a]- D -[b]- E",
+      "frecuencia": 15622036
+    },
+    {
+      "patron": "B -[a]- D -[b]- C",
+      "frecuencia": 15616355
+    },
+    {
+      "patron": "C -[a]- A -[b]- B",
+      "frecuencia": 15607393
+    },
+    {
+      "patron": "A -[a]- A -[a]- C",
+      "frecuencia": 15603874
+    },
+    {
+      "patron": "B -[b]- A -[b]- C",
+      "frecuencia": 15598437
+    },
+    {
+      "patron": "E -[a]- A -[b]- D",
+      "frecuencia": 15591648
+    },
+    {
+      "patron": "A -[a]- A -[b]- C",
+      "frecuencia": 15588487
+    },
+    {
+      "patron": "A -[b]- D -[b]- B",
+      "frecuencia": 15586685
+    },
+    {
+      "patron": "B -[a]- A -[b]- C",
+      "frecuencia": 15586647
+    },
+    {
+      "patron": "A -[a]- D -[b]- A",
+      "frecuencia": 15585885
+    },
+    {
+      "patron": "B -[a]- A -[a]- C",
+      "frecuencia": 15585493
+    },
+    {
+      "patron": "A -[a]- D -[b]- C",
+      "frecuencia": 15579906
+    },
+    {
+      "patron": "A -[a]- D -[b]- E",
+      "frecuencia": 15576704
+    },
+    {
+      "patron": "A -[a]- D -[a]- B",
+      "frecuencia": 15576418
+    },
+    {
+      "patron": "D -[a]- A -[a]- E",
+      "frecuencia": 15576098
+    },
+    {
+      "patron": "C -[a]- A -[b]- A",
+      "frecuencia": 15573769
+    },
+    {
+      "patron": "B -[a]- D -[b]- B",
+      "frecuencia": 15573639
+    },
+    {
+      "patron": "B -[b]- D -[b]- E",
+      "frecuencia": 15573197
+    },
+    {
+      "patron": "A -[b]- A -[b]- C",
+      "frecuencia": 15572898
+    },
+    {
+      "patron": "B -[b]- D -[b]- C",
+      "frecuencia": 15571433
+    },
+    {
+      "patron": "D -[b]- A -[b]- E",
+      "frecuencia": 15562879
+    },
+    {
+      "patron": "D -[a]- A -[b]- E",
+      "frecuencia": 15550045
+    },
+    {
+      "patron": "A -[a]- D -[b]- B",
+      "frecuencia": 15525539
+    },
+    {
+      "patron": "E -[a]- D -[b]- A",
+      "frecuencia": 15524364
+    },
+    {
+      "patron": "E -[a]- D -[b]- C",
+      "frecuencia": 15519668
+    },
+    {
+      "patron": "E -[a]- D -[b]- E",
+      "frecuencia": 15514837
+    },
+    {
+      "patron": "B -[a]- D -[a]- E",
+      "frecuencia": 15513447
+    },
+    {
+      "patron": "A -[a]- A -[b]- B",
+      "frecuencia": 15510912
+    },
+    {
+      "patron": "B -[a]- A -[b]- B",
+      "frecuencia": 15505572
+    },
+    {
+      "patron": "A -[a]- A -[a]- B",
+      "frecuencia": 15499282
+    },
+    {
+      "patron": "A -[b]- A -[b]- B",
+      "frecuencia": 15493116
+    },
+    {
+      "patron": "A -[a]- A -[b]- A",
+      "frecuencia": 15488540
+    },
+    {
+      "patron": "B -[a]- A -[b]- A",
+      "frecuencia": 15484983
+    },
+    {
+      "patron": "A -[a]- D -[a]- E",
+      "frecuencia": 15467954
+    },
+    {
+      "patron": "E -[a]- D -[b]- B",
+      "frecuencia": 15464268
+    },
+    {
+      "patron": "C -[a]- A -[a]- E",
+      "frecuencia": 15443415
+    },
+    {
+      "patron": "E -[a]- A -[b]- C",
+      "frecuencia": 15432605
+    },
+    {
+      "patron": "C -[a]- A -[b]- E",
+      "frecuencia": 15410590
+    },
+    {
+      "patron": "C -[b]- A -[b]- E",
+      "frecuencia": 15406756
+    },
+    {
+      "patron": "B -[a]- A -[a]- E",
+      "frecuencia": 15350508
+    },
+    {
+      "patron": "A -[a]- A -[a]- E",
+      "frecuencia": 15349331
+    },
+    {
+      "patron": "E -[a]- A -[b]- B",
+      "frecuencia": 15349257
+    },
+    {
+      "patron": "B -[b]- A -[b]- E",
+      "frecuencia": 15322037
+    },
+    {
+      "patron": "E -[a]- A -[b]- A",
+      "frecuencia": 15321415
+    },
+    {
+      "patron": "A -[a]- A -[b]- E",
+      "frecuencia": 15316997
+    },
+    {
+      "patron": "B -[a]- A -[b]- E",
+      "frecuencia": 15315679
+    },
+    {
+      "patron": "A -[b]- A -[b]- E",
+      "frecuencia": 15301461
+    },
+    {
+      "patron": "E -[a]- A -[b]- E",
+      "frecuencia": 15163293
+    },
+    {
+      "patron": "D -[a]- C -[b]- D",
+      "frecuencia": 13739277
+    },
+    {
+      "patron": "C -[a]- C -[a]- D",
+      "frecuencia": 13693905
+    },
+    {
+      "patron": "D -[a]- C -[b]- C",
+      "frecuencia": 13672748
+    },
+    {
+      "patron": "D -[a]- C -[b]- A",
+      "frecuencia": 13647845
+    },
+    {
+      "patron": "C -[a]- C -[b]- D",
+      "frecuencia": 13646648
+    },
+    {
+      "patron": "B -[a]- C -[a]- D",
+      "frecuencia": 13645554
+    },
+    {
+      "patron": "A -[a]- C -[a]- D",
+      "frecuencia": 13643093
+    },
+    {
+      "patron": "D -[a]- C -[b]- B",
+      "frecuencia": 13640278
+    },
+    {
+      "patron": "C -[b]- C -[b]- D",
+      "frecuencia": 13614282
+    },
+    {
+      "patron": "D -[a]- E -[b]- D",
+      "frecuencia": 13613945
+    },
+    {
+      "patron": "A -[b]- C -[b]- D",
+      "frecuencia": 13599276
+    },
+    {
+      "patron": "A -[a]- C -[b]- D",
+      "frecuencia": 13595528
+    },
+    {
+      "patron": "B -[a]- C -[b]- D",
+      "frecuencia": 13589130
+    },
+    {
+      "patron": "B -[b]- C -[b]- D",
+      "frecuencia": 13588033
+    },
+    {
+      "patron": "C -[a]- C -[b]- C",
+      "frecuencia": 13586068
+    },
+    {
+      "patron": "C -[a]- C -[b]- A",
+      "frecuencia": 13568471
+    },
+    {
+      "patron": "B -[a]- C -[a]- C",
+      "frecuencia": 13563717
+    },
+    {
+      "patron": "C -[a]- E -[b]- D",
+      "frecuencia": 13562471
+    },
+    {
+      "patron": "D -[a]- C -[b]- E",
+      "frecuencia": 13557325
+    },
+    {
+      "patron": "A -[a]- C -[a]- C",
+      "frecuencia": 13554970
+    },
+    {
+      "patron": "C -[a]- C -[b]- B",
+      "frecuencia": 13552722
+    },
+    {
+      "patron": "C -[a]- E -[a]- D",
+      "frecuencia": 13548409
+    },
+    {
+      "patron": "A -[b]- C -[b]- C",
+      "frecuencia": 13536162
+    },
+    {
+      "patron": "A -[a]- C -[b]- C",
+      "frecuencia": 13524497
+    },
+    {
+      "patron": "C -[b]- E -[b]- D",
+      "frecuencia": 13524369
+    },
+    {
+      "patron": "B -[a]- C -[b]- C",
+      "frecuencia": 13522475
+    },
+    {
+      "patron": "B -[b]- C -[b]- C",
+      "frecuencia": 13519986
+    },
+    {
+      "patron": "B -[a]- C -[b]- A",
+      "frecuencia": 13512151
+    },
+    {
+      "patron": "D -[b]- C -[b]- E",
+      "frecuencia": 13511388
+    },
+    {
+      "patron": "A -[b]- C -[b]- B",
+      "frecuencia": 13509766
+    },
+    {
+      "patron": "A -[a]- C -[b]- A",
+      "frecuencia": 13504522
+    },
+    {
+      "patron": "D -[a]- E -[b]- C",
+      "frecuencia": 13504444
+    },
+    {
+      "patron": "A -[a]- C -[a]- B",
+      "frecuencia": 13502917
+    },
+    {
+      "patron": "A -[a]- C -[b]- B",
+      "frecuencia": 13500417
+    },
+    {
+      "patron": "B -[a]- C -[b]- B",
+      "frecuencia": 13499737
+    },
+    {
+      "patron": "C -[a]- C -[b]- E",
+      "frecuencia": 13475962
+    },
+    {
+      "patron": "C -[a]- E -[b]- C",
+      "frecuencia": 13465415
+    },
+    {
+      "patron": "A -[a]- E -[b]- D",
+      "frecuencia": 13462427
+    },
+    {
+      "patron": "A -[b]- E -[b]- D",
+      "frecuencia": 13457346
+    },
+    {
+      "patron": "D -[a]- C -[a]- E",
+      "frecuencia": 13455609
+    },
+    {
+      "patron": "C -[b]- C -[b]- E",
+      "frecuencia": 13449812
+    },
+    {
+      "patron": "B -[b]- E -[b]- D",
+      "frecuencia": 13441543
+    },
+    {
+      "patron": "A -[a]- E -[a]- D",
+      "frecuencia": 13438729
+    },
+    {
+      "patron": "D -[a]- E -[b]- A",
+      "frecuencia": 13434263
+    },
+    {
+      "patron": "A -[b]- C -[b]- E",
+      "frecuencia": 13422719
+    },
+    {
+      "patron": "A -[a]- C -[b]- E",
+      "frecuencia": 13419644
+    },
+    {
+      "patron": "B -[a]- E -[b]- D",
+      "frecuencia": 13419089
+    },
+    {
+      "patron": "D -[a]- E -[b]- B",
+      "frecuencia": 13415537
+    },
+    {
+      "patron": "B -[a]- C -[b]- E",
+      "frecuencia": 13415270
+    },
+    {
+      "patron": "B -[b]- C -[b]- E",
+      "frecuencia": 13412671
+    },
+    {
+      "patron": "E -[a]- C -[b]- D",
+      "frecuencia": 13410996
+    },
+    {
+      "patron": "B -[a]- E -[a]- D",
+      "frecuencia": 13405980
+    },
+    {
+      "patron": "A -[a]- E -[a]- C",
+      "frecuencia": 13402197
+    },
+    {
+      "patron": "C -[a]- E -[b]- A",
+      "frecuencia": 13400314
+    },
+    {
+      "patron": "C -[a]- E -[b]- B",
+      "frecuencia": 13386205
+    },
+    {
+      "patron": "C -[a]- C -[a]- E",
+      "frecuencia": 13381752
+    },
+    {
+      "patron": "B -[a]- E -[a]- C",
+      "frecuencia": 13371617
+    },
+    {
+      "patron": "A -[b]- E -[b]- C",
+      "frecuencia": 13361242
+    },
+    {
+      "patron": "A -[a]- E -[b]- C",
+      "frecuencia": 13361115
+    },
+    {
+      "patron": "E -[a]- C -[b]- C",
+      "frecuencia": 13343844
+    },
+    {
+      "patron": "B -[b]- E -[b]- C",
+      "frecuencia": 13340161
+    },
+    {
+      "patron": "E -[a]- C -[b]- A",
+      "frecuencia": 13328751
+    },
+    {
+      "patron": "B -[a]- E -[b]- C",
+      "frecuencia": 13325188
+    },
+    {
+      "patron": "D -[b]- E -[b]- E",
+      "frecuencia": 13323471
+    },
+    {
+      "patron": "B -[a]- C -[a]- E",
+      "frecuencia": 13320341
+    },
+    {
+      "patron": "A -[a]- C -[a]- E",
+      "frecuencia": 13319993
+    },
+    {
+      "patron": "E -[a]- E -[b]- D",
+      "frecuencia": 13315167
+    },
+    {
+      "patron": "E -[a]- C -[b]- B",
+      "frecuencia": 13314667
+    },
+    {
+      "patron": "D -[a]- E -[b]- E",
+      "frecuencia": 13309094
+    },
+    {
+      "patron": "A -[a]- E -[b]- A",
+      "frecuencia": 13300063
+    },
+    {
+      "patron": "D -[a]- E -[a]- E",
+      "frecuencia": 13297305
+    },
+    {
+      "patron": "A -[a]- E -[b]- B",
+      "frecuencia": 13278510
+    },
+    {
+      "patron": "A -[b]- E -[b]- B",
+      "frecuencia": 13278174
+    },
+    {
+      "patron": "C -[a]- E -[b]- E",
+      "frecuencia": 13274502
+    },
+    {
+      "patron": "A -[a]- E -[a]- B",
+      "frecuencia": 13269513
+    },
+    {
+      "patron": "B -[a]- E -[b]- A",
+      "frecuencia": 13266976
+    },
+    {
+      "patron": "C -[a]- E -[a]- E",
+      "frecuencia": 13256842
+    },
+    {
+      "patron": "B -[a]- E -[b]- B",
+      "frecuencia": 13247464
+    },
+    {
+      "patron": "E -[a]- C -[b]- E",
+      "frecuencia": 13235188
+    },
+    {
+      "patron": "C -[b]- E -[b]- E",
+      "frecuencia": 13230162
+    },
+    {
+      "patron": "E -[a]- E -[b]- C",
+      "frecuencia": 13218521
+    },
+    {
+      "patron": "A -[b]- E -[b]- E",
+      "frecuencia": 13174636
+    },
+    {
+      "patron": "A -[a]- E -[b]- E",
+      "frecuencia": 13172701
+    },
+    {
+      "patron": "A -[a]- E -[a]- E",
+      "frecuencia": 13165017
+    },
+    {
+      "patron": "E -[a]- E -[b]- A",
+      "frecuencia": 13158223
+    },
+    {
+      "patron": "B -[b]- E -[b]- E",
+      "frecuencia": 13157995
+    },
+    {
+      "patron": "B -[a]- E -[b]- E",
+      "frecuencia": 13147018
+    },
+    {
+      "patron": "E -[a]- E -[b]- B",
+      "frecuencia": 13136175
+    },
+    {
+      "patron": "B -[a]- E -[a]- E",
+      "frecuencia": 13124967
+    },
+    {
+      "patron": "E -[a]- E -[b]- E",
+      "frecuencia": 13032136
+    },
+    {
+      "patron": "D -[a]- B -[a]- D",
+      "frecuencia": 8307279
+    },
+    {
+      "patron": "D -[b]- B -[b]- D",
+      "frecuencia": 8265716
+    },
+    {
+      "patron": "C -[a]- B -[a]- C",
+      "frecuencia": 8261912
+    },
+    {
+      "patron": "A -[b]- B -[b]- A",
+      "frecuencia": 8259965
+    },
+    {
+      "patron": "B -[b]- B -[b]- B",
+      "frecuencia": 8194108
+    },
+    {
+      "patron": "B -[a]- B -[a]- B",
+      "frecuencia": 8174610
+    },
+    {
+      "patron": "C -[b]- B -[b]- C",
+      "frecuencia": 8152894
+    },
+    {
+      "patron": "A -[a]- B -[a]- A",
+      "frecuencia": 8085267
+    },
+    {
+      "patron": "D -[a]- D -[a]- D",
+      "frecuencia": 8080013
+    },
+    {
+      "patron": "E -[a]- B -[a]- E",
+      "frecuencia": 8043707
+    },
+    {
+      "patron": "D -[b]- A -[b]- D",
+      "frecuencia": 8005960
+    },
+    {
+      "patron": "D -[a]- A -[a]- D",
+      "frecuencia": 8000229
+    },
+    {
+      "patron": "E -[b]- B -[b]- E",
+      "frecuencia": 7988702
+    },
+    {
+      "patron": "D -[b]- D -[b]- D",
+      "frecuencia": 7962728
+    },
+    {
+      "patron": "C -[a]- D -[a]- C",
+      "frecuencia": 7954757
+    },
+    {
+      "patron": "C -[b]- A -[b]- C",
+      "frecuencia": 7841997
+    },
+    {
+      "patron": "C -[a]- A -[a]- C",
+      "frecuencia": 7840488
+    },
+    {
+      "patron": "A -[b]- D -[b]- A",
+      "frecuencia": 7819559
+    },
+    {
+      "patron": "E -[b]- D -[b]- E",
+      "frecuencia": 7814538
+    },
+    {
+      "patron": "C -[b]- D -[b]- C",
+      "frecuencia": 7811982
+    },
+    {
+      "patron": "B -[a]- D -[a]- B",
+      "frecuencia": 7810191
+    },
+    {
+      "patron": "A -[a]- D -[a]- A",
+      "frecuencia": 7768649
+    },
+    {
+      "patron": "B -[b]- D -[b]- B",
+      "frecuencia": 7760320
+    },
+    {
+      "patron": "B -[b]- A -[b]- B",
+      "frecuencia": 7760072
+    },
+    {
+      "patron": "A -[a]- A -[a]- A",
+      "frecuencia": 7754273
+    },
+    {
+      "patron": "B -[a]- A -[a]- B",
+      "frecuencia": 7750642
+    },
+    {
+      "patron": "A -[b]- A -[b]- A",
+      "frecuencia": 7733904
+    },
+    {
+      "patron": "E -[a]- D -[a]- E",
+      "frecuencia": 7703084
+    },
+    {
+      "patron": "E -[a]- A -[a]- E",
+      "frecuencia": 7592234
+    },
+    {
+      "patron": "E -[b]- A -[b]- E",
+      "frecuencia": 7565885
+    },
+    {
+      "patron": "D -[a]- C -[a]- D",
+      "frecuencia": 6892066
+    },
+    {
+      "patron": "D -[b]- C -[b]- D",
+      "frecuencia": 6852378
+    },
+    {
+      "patron": "D -[b]- E -[b]- D",
+      "frecuencia": 6814776
+    },
+    {
+      "patron": "C -[a]- C -[a]- C",
+      "frecuencia": 6806461
+    },
+    {
+      "patron": "D -[a]- E -[a]- D",
+      "frecuencia": 6793089
+    },
+    {
+      "patron": "C -[b]- C -[b]- C",
+      "frecuencia": 6769660
+    },
+    {
+      "patron": "C -[a]- E -[a]- C",
+      "frecuencia": 6757097
+    },
+    {
+      "patron": "A -[b]- C -[b]- A",
+      "frecuencia": 6756182
+    },
+    {
+      "patron": "B -[a]- C -[a]- B",
+      "frecuencia": 6753980
+    },
+    {
+      "patron": "B -[b]- C -[b]- B",
+      "frecuencia": 6749393
+    },
+    {
+      "patron": "A -[a]- C -[a]- A",
+      "frecuencia": 6747052
+    },
+    {
+      "patron": "C -[b]- E -[b]- C",
+      "frecuencia": 6708527
+    },
+    {
+      "patron": "E -[b]- C -[b]- E",
+      "frecuencia": 6667546
+    },
+    {
+      "patron": "A -[b]- E -[b]- A",
+      "frecuencia": 6650141
+    },
+    {
+      "patron": "A -[a]- E -[a]- A",
+      "frecuencia": 6646768
+    },
+    {
+      "patron": "B -[b]- E -[b]- B",
+      "frecuencia": 6629479
+    },
+    {
+      "patron": "B -[a]- E -[a]- B",
+      "frecuencia": 6619975
+    },
+    {
+      "patron": "E -[a]- C -[a]- E",
+      "frecuencia": 6570397
+    },
+    {
+      "patron": "E -[b]- E -[b]- E",
+      "frecuencia": 6523558
+    },
+    {
+      "patron": "E -[a]- E -[a]- E",
+      "frecuencia": 6508569
+    }
+  ],
+  "triangulos": [
+    {
+      "patron": "B -[b]- C -[a]- B -[a]- B",
+      "frecuencia": 1122141
+    },
+    {
+      "patron": "B -[b]- B -[a]- C -[b]- B",
+      "frecuencia": 1120230
+    },
+    {
+      "patron": "B -[b]- D -[a]- B -[a]- B",
+      "frecuencia": 1113955
+    },
+    {
+      "patron": "B -[b]- E -[a]- B -[a]- B",
+      "frecuencia": 1111291
+    },
+    {
+      "patron": "B -[b]- B -[a]- D -[b]- B",
+      "frecuencia": 1111195
+    },
+    {
+      "patron": "B -[b]- B -[a]- E -[b]- B",
+      "frecuencia": 1108608
+    },
+    {
+      "patron": "A -[b]- B -[a]- B -[a]- A",
+      "frecuencia": 1107998
+    },
+    {
+      "patron": "B -[b]- A -[a]- B -[b]- B",
+      "frecuencia": 1106497
+    },
+    {
+      "patron": "C -[b]- B -[a]- C -[b]- C",
+      "frecuencia": 1094598
+    },
+    {
+      "patron": "B -[b]- C -[a]- C -[a]- B",
+      "frecuencia": 1094220
+    },
+    {
+      "patron": "B -[b]- C -[a]- D -[a]- B",
+      "frecuencia": 1093207
+    },
+    {
+      "patron": "B -[b]- C -[a]- D -[b]- B",
+      "frecuencia": 1093085
+    },
+    {
+      "patron": "C -[b]- B -[a]- D -[b]- C",
+      "frecuencia": 1091195
+    },
+    {
+      "patron": "B -[b]- C -[b]- D -[b]- B",
+      "frecuencia": 1089673
+    },
+    {
+      "patron": "C -[b]- A -[a]- B -[b]- C",
+      "frecuencia": 1087379
+    },
+    {
+      "patron": "B -[b]- D -[a]- C -[a]- B",
+      "frecuencia": 1087079
+    },
+    {
+      "patron": "D -[b]- B -[a]- D -[b]- D",
+      "frecuencia": 1086562
+    },
+    {
+      "patron": "A -[b]- B -[b]- C -[b]- A",
+      "frecuencia": 1086459
+    },
+    {
+      "patron": "B -[a]- C -[a]- D -[a]- B",
+      "frecuencia": 1086417
+    },
+    {
+      "patron": "D -[b]- B -[a]- C -[b]- D",
+      "frecuencia": 1085068
+    },
+    {
+      "patron": "A -[b]- C -[a]- B -[a]- A",
+      "frecuencia": 1083694
+    },
+    {
+      "patron": "C -[b]- D -[a]- B -[a]- C",
+      "frecuencia": 1083467
+    },
+    {
+      "patron": "B -[b]- C -[b]- E -[b]- B",
+      "frecuencia": 1083458
+    },
+    {
+      "patron": "B -[b]- C -[a]- A -[a]- B",
+      "frecuencia": 1082508
+    },
+    {
+      "patron": "B -[b]- C -[a]- E -[b]- B",
+      "frecuencia": 1081410
+    },
+    {
+      "patron": "A -[b]- B -[a]- C -[b]- A",
+      "frecuencia": 1079697
+    },
+    {
+      "patron": "C -[b]- B -[a]- E -[b]- C",
+      "frecuencia": 1079392
+    },
+    {
+      "patron": "B -[b]- D -[a]- D -[a]- B",
+      "frecuencia": 1078563
+    },
+    {
+      "patron": "B -[b]- C -[a]- E -[a]- B",
+      "frecuencia": 1078406
+    },
+    {
+      "patron": "B -[b]- D -[a]- A -[a]- B",
+      "frecuencia": 1078163
+    },
+    {
+      "patron": "B -[b]- E -[a]- E -[a]- B",
+      "frecuencia": 1077870
+    },
+    {
+      "patron": "B -[b]- A -[a]- C -[b]- B",
+      "frecuencia": 1077654
+    },
+    {
+      "patron": "D -[b]- A -[a]- B -[b]- D",
+      "frecuencia": 1077464
+    },
+    {
+      "patron": "E -[b]- B -[a]- C -[b]- E",
+      "frecuencia": 1077023
+    },
+    {
+      "patron": "A -[a]- B -[a]- D -[a]- A",
+      "frecuencia": 1076762
+    },
+    {
+      "patron": "A -[b]- D -[a]- B -[a]- A",
+      "frecuencia": 1076600
+    },
+    {
+      "patron": "E -[b]- A -[a]- B -[b]- E",
+      "frecuencia": 1075619
+    },
+    {
+      "patron": "A -[b]- B -[b]- D -[b]- A",
+      "frecuencia": 1075520
+    },
+    {
+      "patron": "E -[b]- B -[a]- D -[b]- E",
+      "frecuencia": 1075367
+    },
+    {
+      "patron": "B -[b]- A -[a]- D -[b]- B",
+      "frecuencia": 1075016
+    },
+    {
+      "patron": "A -[b]- B -[a]- D -[a]- A",
+      "frecuencia": 1074927
+    },
+    {
+      "patron": "B -[b]- E -[a]- C -[a]- B",
+      "frecuencia": 1074885
+    },
+    {
+      "patron": "A -[b]- B -[a]- D -[b]- A",
+      "frecuencia": 1074791
+    },
+    {
+      "patron": "B -[b]- D -[b]- E -[b]- B",
+      "frecuencia": 1073593
+    },
+    {
+      "patron": "B -[a]- C -[a]- E -[a]- B",
+      "frecuencia": 1073323
+    },
+    {
+      "patron": "A -[b]- B -[a]- C -[a]- A",
+      "frecuencia": 1073254
+    },
+    {
+      "patron": "B -[b]- E -[a]- D -[a]- B",
+      "frecuencia": 1073097
+    },
+    {
+      "patron": "A -[a]- B -[a]- C -[a]- A",
+      "frecuencia": 1073027
+    },
+    {
+      "patron": "B -[b]- E -[a]- A -[a]- B",
+      "frecuencia": 1072986
+    },
+    {
+      "patron": "E -[b]- B -[a]- E -[b]- E",
+      "frecuencia": 1072519
+    },
+    {
+      "patron": "D -[b]- E -[a]- B -[a]- D",
+      "frecuencia": 1071687
+    },
+    {
+      "patron": "C -[b]- E -[a]- B -[a]- C",
+      "frecuencia": 1071612
+    },
+    {
+      "patron": "B -[b]- D -[a]- E -[b]- B",
+      "frecuencia": 1071221
+    },
+    {
+      "patron": "B -[b]- A -[a]- E -[b]- B",
+      "frecuencia": 1071017
+    },
+    {
+      "patron": "D -[b]- B -[a]- E -[b]- D",
+      "frecuencia": 1070848
+    },
+    {
+      "patron": "A -[a]- B -[a]- E -[a]- A",
+      "frecuencia": 1070801
+    },
+    {
+      "patron": "A -[b]- B -[b]- E -[b]- A",
+      "frecuencia": 1070758
+    },
+    {
+      "patron": "A -[b]- E -[a]- B -[a]- A",
+      "frecuencia": 1070133
+    },
+    {
+      "patron": "A -[b]- A -[a]- B -[b]- A",
+      "frecuencia": 1069835
+    },
+    {
+      "patron": "B -[a]- D -[a]- E -[a]- B",
+      "frecuencia": 1069715
+    },
+    {
+      "patron": "A -[b]- B -[a]- E -[a]- A",
+      "frecuencia": 1069559
+    },
+    {
+      "patron": "A -[b]- B -[a]- A -[a]- A",
+      "frecuencia": 1069205
+    },
+    {
+      "patron": "B -[b]- D -[a]- E -[a]- B",
+      "frecuencia": 1068431
+    },
+    {
+      "patron": "A -[b]- B -[a]- E -[b]- A",
+      "frecuencia": 1067828
+    },
+    {
+      "patron": "C -[b]- D -[a]- C -[a]- C",
+      "frecuencia": 1065295
+    },
+    {
+      "patron": "D -[b]- C -[a]- D -[b]- D",
+      "frecuencia": 1065033
+    },
+    {
+      "patron": "C -[b]- C -[a]- D -[b]- C",
+      "frecuencia": 1064931
+    },
+    {
+      "patron": "A -[b]- C -[a]- D -[b]- A",
+      "frecuencia": 1059667
+    },
+    {
+      "patron": "A -[b]- C -[a]- D -[a]- A",
+      "frecuencia": 1059447
+    },
+    {
+      "patron": "C -[b]- D -[a]- D -[a]- C",
+      "frecuencia": 1057103
+    },
+    {
+      "patron": "C -[b]- A -[a]- D -[b]- C",
+      "frecuencia": 1056603
+    },
+    {
+      "patron": "A -[b]- C -[b]- D -[b]- A",
+      "frecuencia": 1056407
+    },
+    {
+      "patron": "C -[b]- A -[a]- C -[b]- C",
+      "frecuencia": 1055890
+    },
+    {
+      "patron": "D -[b]- A -[a]- D -[b]- D",
+      "frecuencia": 1055081
+    },
+    {
+      "patron": "A -[b]- C -[a]- C -[a]- A",
+      "frecuencia": 1054625
+    },
+    {
+      "patron": "A -[a]- C -[a]- D -[a]- A",
+      "frecuencia": 1051023
+    },
+    {
+      "patron": "A -[b]- D -[a]- C -[a]- A",
+      "frecuencia": 1050827
+    },
+    {
+      "patron": "E -[b]- C -[a]- D -[b]- E",
+      "frecuencia": 1050103
+    },
+    {
+      "patron": "C -[b]- A -[a]- E -[b]- C",
+      "frecuencia": 1049491
+    },
+    {
+      "patron": "C -[b]- C -[a]- E -[b]- C",
+      "frecuencia": 1049322
+    },
+    {
+      "patron": "A -[b]- C -[b]- E -[b]- A",
+      "frecuencia": 1049308
+    },
+    {
+      "patron": "A -[b]- D -[a]- D -[a]- A",
+      "frecuencia": 1049187
+    },
+    {
+      "patron": "D -[b]- A -[a]- C -[b]- D",
+      "frecuencia": 1049083
+    },
+    {
+      "patron": "A -[b]- E -[a]- E -[a]- A",
+      "frecuencia": 1048989
+    },
+    {
+      "patron": "C -[b]- E -[a]- D -[a]- C",
+      "frecuencia": 1048762
+    },
+    {
+      "patron": "C -[b]- D -[a]- A -[a]- C",
+      "frecuencia": 1048665
+    },
+    {
+      "patron": "D -[b]- E -[a]- C -[a]- D",
+      "frecuencia": 1047713
+    },
+    {
+      "patron": "D -[b]- D -[a]- E -[b]- D",
+      "frecuencia": 1047416
+    },
+    {
+      "patron": "C -[b]- E -[a]- C -[a]- C",
+      "frecuencia": 1047236
+    },
+    {
+      "patron": "D -[b]- C -[a]- E -[b]- D",
+      "frecuencia": 1046723
+    },
+    {
+      "patron": "C -[b]- D -[a]- E -[b]- C",
+      "frecuencia": 1046544
+    },
+    {
+      "patron": "A -[b]- C -[a]- E -[b]- A",
+      "frecuencia": 1046375
+    },
+    {
+      "patron": "A -[b]- C -[a]- E -[a]- A",
+      "frecuencia": 1046224
+    },
+    {
+      "patron": "C -[a]- D -[a]- E -[a]- C",
+      "frecuencia": 1045994
+    },
+    {
+      "patron": "C -[b]- E -[a]- E -[a]- C",
+      "frecuencia": 1045976
+    },
+    {
+      "patron": "A -[b]- D -[a]- A -[a]- A",
+      "frecuencia": 1045891
+    },
+    {
+      "patron": "C -[b]- D -[b]- E -[b]- C",
+      "frecuencia": 1045720
+    },
+    {
+      "patron": "A -[b]- A -[a]- D -[b]- A",
+      "frecuencia": 1045274
+    },
+    {
+      "patron": "A -[b]- A -[a]- C -[b]- A",
+      "frecuencia": 1044625
+    },
+    {
+      "patron": "E -[b]- A -[a]- D -[b]- E",
+      "frecuencia": 1044533
+    },
+    {
+      "patron": "A -[b]- D -[b]- E -[b]- A",
+      "frecuencia": 1044246
+    },
+    {
+      "patron": "C -[b]- D -[a]- E -[a]- C",
+      "frecuencia": 1044238
+    },
+    {
+      "patron": "D -[b]- A -[a]- E -[b]- D",
+      "frecuencia": 1043919
+    },
+    {
+      "patron": "A -[b]- C -[a]- A -[a]- A",
+      "frecuencia": 1043529
+    },
+    {
+      "patron": "E -[b]- A -[a]- E -[b]- E",
+      "frecuencia": 1043041
+    },
+    {
+      "patron": "A -[b]- D -[a]- E -[a]- A",
+      "frecuencia": 1042917
+    },
+    {
+      "patron": "D -[b]- E -[a]- E -[a]- D",
+      "frecuencia": 1042812
+    },
+    {
+      "patron": "A -[a]- D -[a]- E -[a]- A",
+      "frecuencia": 1042771
+    },
+    {
+      "patron": "A -[b]- E -[a]- D -[a]- A",
+      "frecuencia": 1042606
+    },
+    {
+      "patron": "D -[b]- E -[a]- A -[a]- D",
+      "frecuencia": 1042476
+    },
+    {
+      "patron": "A -[a]- C -[a]- E -[a]- A",
+      "frecuencia": 1041749
+    },
+    {
+      "patron": "E -[b]- C -[a]- E -[b]- E",
+      "frecuencia": 1041082
+    },
+    {
+      "patron": "A -[b]- D -[a]- E -[b]- A",
+      "frecuencia": 1040517
+    },
+    {
+      "patron": "A -[b]- A -[a]- E -[b]- A",
+      "frecuencia": 1040215
+    },
+    {
+      "patron": "A -[b]- E -[a]- A -[a]- A",
+      "frecuencia": 1039849
+    },
+    {
+      "patron": "D -[b]- E -[a]- D -[a]- D",
+      "frecuencia": 1039409
+    },
+    {
+      "patron": "E -[b]- A -[a]- C -[b]- E",
+      "frecuencia": 1038409
+    },
+    {
+      "patron": "C -[b]- E -[a]- A -[a]- C",
+      "frecuencia": 1038359
+    },
+    {
+      "patron": "A -[b]- E -[a]- C -[a]- A",
+      "frecuencia": 1038290
+    },
+    {
+      "patron": "E -[b]- D -[a]- E -[b]- E",
+      "frecuencia": 1037756
+    },
+    {
+      "patron": "B -[b]- B -[a]- B -[a]- B",
+      "frecuencia": 576864
+    },
+    {
+      "patron": "B -[b]- B -[a]- B -[b]- B",
+      "frecuencia": 574877
+    },
+    {
+      "patron": "B -[b]- B -[b]- C -[b]- B",
+      "frecuencia": 565515
+    },
+    {
+      "patron": "C -[b]- B -[a]- B -[b]- C",
+      "frecuencia": 563418
+    },
+    {
+      "patron": "D -[b]- B -[a]- B -[b]- D",
+      "frecuencia": 557703
+    },
+    {
+      "patron": "B -[a]- B -[a]- C -[a]- B",
+      "frecuencia": 556957
+    },
+    {
+      "patron": "B -[b]- B -[a]- C -[a]- B",
+      "frecuencia": 556846
+    },
+    {
+      "patron": "B -[b]- B -[a]- D -[a]- B",
+      "frecuencia": 556560
+    },
+    {
+      "patron": "E -[b]- B -[a]- B -[b]- E",
+      "frecuencia": 556393
+    },
+    {
+      "patron": "B -[b]- B -[b]- E -[b]- B",
+      "frecuencia": 556134
+    },
+    {
+      "patron": "B -[b]- B -[b]- D -[b]- B",
+      "frecuencia": 555322
+    },
+    {
+      "patron": "B -[a]- B -[a]- D -[a]- B",
+      "frecuencia": 554246
+    },
+    {
+      "patron": "A -[a]- B -[a]- B -[a]- A",
+      "frecuencia": 554016
+    },
+    {
+      "patron": "B -[b]- B -[a]- A -[a]- B",
+      "frecuencia": 553993
+    },
+    {
+      "patron": "A -[b]- B -[b]- B -[b]- A",
+      "frecuencia": 553881
+    },
+    {
+      "patron": "B -[b]- B -[a]- E -[a]- B",
+      "frecuencia": 553458
+    },
+    {
+      "patron": "A -[b]- B -[a]- B -[b]- A",
+      "frecuencia": 553246
+    },
+    {
+      "patron": "B -[a]- B -[a]- E -[a]- B",
+      "frecuencia": 553146
+    },
+    {
+      "patron": "B -[b]- C -[b]- C -[b]- B",
+      "frecuencia": 551132
+    },
+    {
+      "patron": "B -[b]- C -[a]- C -[b]- B",
+      "frecuencia": 550730
+    },
+    {
+      "patron": "C -[b]- C -[a]- B -[a]- C",
+      "frecuencia": 545108
+    },
+    {
+      "patron": "B -[a]- C -[a]- C -[a]- B",
+      "frecuencia": 544103
+    },
+    {
+      "patron": "D -[b]- D -[a]- B -[a]- D",
+      "frecuencia": 544043
+    },
+    {
+      "patron": "B -[b]- D -[b]- D -[b]- B",
+      "frecuencia": 543952
+    },
+    {
+      "patron": "B -[b]- E -[a]- E -[b]- B",
+      "frecuencia": 538947
+    },
+    {
+      "patron": "B -[a]- D -[a]- D -[a]- B",
+      "frecuencia": 538740
+    },
+    {
+      "patron": "B -[b]- D -[a]- D -[b]- B",
+      "frecuencia": 538202
+    },
+    {
+      "patron": "B -[a]- E -[a]- E -[a]- B",
+      "frecuencia": 537711
+    },
+    {
+      "patron": "A -[a]- A -[a]- B -[a]- A",
+      "frecuencia": 537040
+    },
+    {
+      "patron": "B -[b]- E -[b]- E -[b]- B",
+      "frecuencia": 536657
+    },
+    {
+      "patron": "A -[b]- A -[a]- B -[a]- A",
+      "frecuencia": 536546
+    },
+    {
+      "patron": "E -[b]- E -[a]- B -[a]- E",
+      "frecuencia": 536027
+    },
+    {
+      "patron": "D -[b]- D -[a]- C -[a]- D",
+      "frecuencia": 535356
+    },
+    {
+      "patron": "A -[b]- C -[b]- C -[b]- A",
+      "frecuencia": 534154
+    },
+    {
+      "patron": "B -[b]- A -[a]- A -[b]- B",
+      "frecuencia": 534105
+    },
+    {
+      "patron": "A -[b]- A -[b]- B -[b]- A",
+      "frecuencia": 533955
+    },
+    {
+      "patron": "C -[b]- C -[a]- C -[b]- C",
+      "frecuencia": 533934
+    },
+    {
+      "patron": "C -[b]- C -[a]- D -[a]- C",
+      "frecuencia": 533836
+    },
+    {
+      "patron": "C -[b]- C -[a]- C -[a]- C",
+      "frecuencia": 533499
+    },
+    {
+      "patron": "C -[a]- C -[a]- D -[a]- C",
+      "frecuencia": 532628
+    },
+    {
+      "patron": "A -[b]- C -[a]- C -[b]- A",
+      "frecuencia": 531477
+    },
+    {
+      "patron": "C -[b]- C -[b]- D -[b]- C",
+      "frecuencia": 531112
+    },
+    {
+      "patron": "C -[a]- D -[a]- D -[a]- C",
+      "frecuencia": 530928
+    },
+    {
+      "patron": "D -[b]- C -[a]- C -[b]- D",
+      "frecuencia": 530881
+    },
+    {
+      "patron": "D -[b]- D -[a]- D -[b]- D",
+      "frecuencia": 530434
+    },
+    {
+      "patron": "C -[b]- D -[b]- D -[b]- C",
+      "frecuencia": 530141
+    },
+    {
+      "patron": "C -[b]- D -[a]- D -[b]- C",
+      "frecuencia": 528819
+    },
+    {
+      "patron": "D -[b]- D -[a]- A -[a]- D",
+      "frecuencia": 528531
+    },
+    {
+      "patron": "E -[b]- E -[a]- E -[a]- E",
+      "frecuencia": 528418
+    },
+    {
+      "patron": "A -[b]- D -[b]- D -[b]- A",
+      "frecuencia": 528300
+    },
+    {
+      "patron": "D -[b]- D -[a]- D -[a]- D",
+      "frecuencia": 527638
+    },
+    {
+      "patron": "A -[b]- A -[b]- C -[b]- A",
+      "frecuencia": 527309
+    },
+    {
+      "patron": "C -[b]- C -[b]- E -[b]- C",
+      "frecuencia": 525764
+    },
+    {
+      "patron": "C -[b]- A -[a]- A -[b]- C",
+      "frecuencia": 525657
+    },
+    {
+      "patron": "E -[b]- E -[a]- E -[b]- E",
+      "frecuencia": 525580
+    },
+    {
+      "patron": "A -[b]- D -[a]- D -[b]- A",
+      "frecuencia": 525067
+    },
+    {
+      "patron": "C -[b]- C -[a]- E -[a]- C",
+      "frecuencia": 524569
+    },
+    {
+      "patron": "D -[b]- A -[a]- A -[b]- D",
+      "frecuencia": 524417
+    },
+    {
+      "patron": "E -[b]- C -[a]- C -[b]- E",
+      "frecuencia": 524309
+    },
+    {
+      "patron": "A -[a]- E -[a]- E -[a]- A",
+      "frecuencia": 524301
+    },
+    {
+      "patron": "C -[a]- E -[a]- E -[a]- C",
+      "frecuencia": 524299
+    },
+    {
+      "patron": "D -[b]- D -[b]- E -[b]- D",
+      "frecuencia": 524296
+    },
+    {
+      "patron": "A -[a]- D -[a]- D -[a]- A",
+      "frecuencia": 523991
+    },
+    {
+      "patron": "C -[b]- C -[a]- A -[a]- C",
+      "frecuencia": 523809
+    },
+    {
+      "patron": "A -[a]- C -[a]- C -[a]- A",
+      "frecuencia": 523682
+    },
+    {
+      "patron": "C -[b]- E -[a]- E -[b]- C",
+      "frecuencia": 523380
+    },
+    {
+      "patron": "C -[a]- C -[a]- E -[a]- C",
+      "frecuencia": 523321
+    },
+    {
+      "patron": "A -[a]- A -[a]- D -[a]- A",
+      "frecuencia": 523048
+    },
+    {
+      "patron": "A -[b]- A -[a]- D -[a]- A",
+      "frecuencia": 523000
+    },
+    {
+      "patron": "D -[b]- D -[a]- E -[a]- D",
+      "frecuencia": 522769
+    },
+    {
+      "patron": "A -[b]- A -[b]- D -[b]- A",
+      "frecuencia": 522766
+    },
+    {
+      "patron": "D -[b]- E -[a]- E -[b]- D",
+      "frecuencia": 522578
+    },
+    {
+      "patron": "A -[b]- E -[a]- E -[b]- A",
+      "frecuencia": 522421
+    },
+    {
+      "patron": "E -[b]- E -[a]- C -[a]- E",
+      "frecuencia": 521652
+    },
+    {
+      "patron": "E -[b]- E -[a]- A -[a]- E",
+      "frecuencia": 521422
+    },
+    {
+      "patron": "A -[b]- E -[b]- E -[b]- A",
+      "frecuencia": 521378
+    },
+    {
+      "patron": "C -[b]- E -[b]- E -[b]- C",
+      "frecuencia": 521037
+    },
+    {
+      "patron": "A -[a]- A -[a]- E -[a]- A",
+      "frecuencia": 520569
+    },
+    {
+      "patron": "A -[b]- A -[a]- E -[a]- A",
+      "frecuencia": 520527
+    },
+    {
+      "patron": "D -[a]- E -[a]- E -[a]- D",
+      "frecuencia": 520123
+    },
+    {
+      "patron": "E -[b]- D -[a]- D -[b]- E",
+      "frecuencia": 519987
+    },
+    {
+      "patron": "A -[b]- A -[b]- E -[b]- A",
+      "frecuencia": 519685
+    },
+    {
+      "patron": "D -[b]- E -[b]- E -[b]- D",
+      "frecuencia": 519571
+    },
+    {
+      "patron": "D -[a]- D -[a]- E -[a]- D",
+      "frecuencia": 519455
+    },
+    {
+      "patron": "E -[b]- A -[a]- A -[b]- E",
+      "frecuencia": 519118
+    },
+    {
+      "patron": "A -[b]- A -[a]- A -[b]- A",
+      "frecuencia": 518649
+    },
+    {
+      "patron": "A -[a]- A -[a]- C -[a]- A",
+      "frecuencia": 518516
+    },
+    {
+      "patron": "A -[b]- A -[a]- A -[a]- A",
+      "frecuencia": 518351
+    },
+    {
+      "patron": "A -[b]- A -[a]- C -[a]- A",
+      "frecuencia": 517482
+    },
+    {
+      "patron": "E -[b]- E -[a]- D -[a]- E",
+      "frecuencia": 515360
+    },
+    {
+      "patron": "B -[b]- B -[b]- B -[b]- B",
+      "frecuencia": 191924
+    },
+    {
+      "patron": "B -[a]- B -[a]- B -[a]- B",
+      "frecuencia": 191564
+    },
+    {
+      "patron": "C -[b]- C -[b]- C -[b]- C",
+      "frecuencia": 178311
+    },
+    {
+      "patron": "D -[b]- D -[b]- D -[b]- D",
+      "frecuencia": 178282
+    },
+    {
+      "patron": "C -[a]- C -[a]- C -[a]- C",
+      "frecuencia": 177733
+    },
+    {
+      "patron": "E -[a]- E -[a]- E -[a]- E",
+      "frecuencia": 176325
+    },
+    {
+      "patron": "D -[a]- D -[a]- D -[a]- D",
+      "frecuencia": 174905
+    },
+    {
+      "patron": "E -[b]- E -[b]- E -[b]- E",
+      "frecuencia": 174065
+    },
+    {
+      "patron": "A -[a]- A -[a]- A -[a]- A",
+      "frecuencia": 173047
+    },
+    {
+      "patron": "A -[b]- A -[b]- A -[b]- A",
+      "frecuencia": 172262
+    }
+  ]
+}

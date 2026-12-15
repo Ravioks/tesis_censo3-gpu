@@ -1,0 +1,49 @@
+{
+  "grafo": "com-LiveJournal",
+  "n": 3997962,
+  "m": 34681189,
+  "L": 5,
+  "E": 2,
+  "t_carga_s": 2.214530405000005,
+  "propio": {
+    "censo_s": 0.06976071999943087,
+    "censo_sd_s": 0.0009165895551519627,
+    "extremo_s": 0.2800802247993488,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "global",
+      "bloque_caminos": 128,
+      "chunk": 64,
+      "estrategia_tri": "arista",
+      "memoria_tri": "global",
+      "bloque_tri": 512,
+      "chunk_tri": 256
+    },
+    "dispositivo": "gpu"
+  },
+  "W": 4255768195,
+  "T": 177820130,
+  "subgrafos_inducidos": 3900127935,
+  "njit_1": {
+    "censo_s": 11.7523850030002,
+    "censo_sd_s": 0.0
+  },
+  "njit_todos": {
+    "censo_s": 2.879157148199556,
+    "censo_sd_s": 0.13840624619071157
+  },
+  "t_exportar_s": 70.50622492299954,
+  "fanmod": {
+    "enumeracion_s": 2680.92,
+    "pared_s": 2878.597665522,
+    "timeout": false,
+    "dif_inducidos": 0,
+    "dif_triangulos": 0,
+    "identico": true,
+    "patrones": [
+      275,
+      220
+    ]
+  },
+  "aceleracion_vs_fanmod": 38430.22262416259
+}

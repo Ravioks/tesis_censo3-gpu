@@ -1,0 +1,73 @@
+{
+  "grafo": "ogbn-products",
+  "n": 2400608,
+  "m": 61859012,
+  "dmax": 17481,
+  "L": 47,
+  "E": 1,
+  "propio_gpu_sin_etiquetas": {
+    "censo_s": 0.2067819256004441,
+    "censo_sd_s": 0.0023252378715161435,
+    "kernels_s": 0.2048401133997686,
+    "kernels_sd_s": 0.002165892035185847,
+    "extremo_s": 0.5281741804006742,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "global",
+      "bloque_caminos": 256,
+      "chunk": 64,
+      "estrategia_tri": "binaria",
+      "memoria_tri": "global",
+      "bloque_tri": 256,
+      "chunk_tri": 256
+    }
+  },
+  "propio_gpu_etiquetado": {
+    "censo_s": 0.2922673991997726,
+    "censo_sd_s": 0.005884365226958266,
+    "kernels_s": 0.21605100199958543,
+    "kernels_sd_s": 0.0055255954444380076,
+    "extremo_s": 0.6209263059990917,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "global",
+      "bloque_caminos": 128,
+      "chunk": 64,
+      "estrategia_tri": "binaria",
+      "memoria_tri": "global",
+      "bloque_tri": 256,
+      "chunk_tri": 256
+    }
+  },
+  "propio_cpu_sin_etiquetas": {
+    "censo_s": 8.847726068800693,
+    "censo_sd_s": 0.3832539996126553
+  },
+  "W": 14325877518,
+  "T": 621082120,
+  "caminos_inducidos": 12462631158,
+  "g2miner_gpu": {
+    "tiempo_s": 0.1943072,
+    "tiempo_sd_s": 0.0001240635321115731,
+    "pared_s": 1.5719414216000587,
+    "cuentas": [
+      621082120,
+      12462631158
+    ],
+    "correcto": true
+  },
+  "aceleracion_gpu_kernels": 0.9485798302639463,
+  "aceleracion_gpu_censo": 0.9396720696733019,
+  "g2miner_cpu": {
+    "tiempo_s": 6.085148,
+    "tiempo_sd_s": 0.8113753450875865,
+    "pared_s": 6.796813937999832,
+    "cuentas": [
+      621082120,
+      12462631158
+    ],
+    "correcto": true,
+    "hilos": 6
+  },
+  "aceleracion_cpu": 0.6877640596783124
+}

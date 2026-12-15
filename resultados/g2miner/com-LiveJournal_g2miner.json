@@ -1,0 +1,73 @@
+{
+  "grafo": "com-LiveJournal",
+  "n": 3997962,
+  "m": 34681189,
+  "dmax": 14815,
+  "L": 5,
+  "E": 2,
+  "propio_gpu_sin_etiquetas": {
+    "censo_s": 0.05802029479964403,
+    "censo_sd_s": 0.0002792132765700954,
+    "kernels_s": 0.056027557200650335,
+    "kernels_sd_s": 8.733871305655053e-05,
+    "extremo_s": 0.2780036968004424,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "global",
+      "bloque_caminos": 256,
+      "chunk": 64,
+      "estrategia_tri": "binaria",
+      "memoria_tri": "global",
+      "bloque_tri": 256,
+      "chunk_tri": 256
+    }
+  },
+  "propio_gpu_etiquetado": {
+    "censo_s": 0.07380691339931218,
+    "censo_sd_s": 0.002083382364511471,
+    "kernels_s": 0.07029829639977833,
+    "kernels_sd_s": 0.0019856616597370316,
+    "extremo_s": 0.29394266859962953,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "global",
+      "bloque_caminos": 128,
+      "chunk": 64,
+      "estrategia_tri": "arista",
+      "memoria_tri": "global",
+      "bloque_tri": 512,
+      "chunk_tri": 256
+    }
+  },
+  "propio_cpu_sin_etiquetas": {
+    "censo_s": 2.8119410962004623,
+    "censo_sd_s": 0.08031032992776899
+  },
+  "W": 4255768195,
+  "T": 177820130,
+  "caminos_inducidos": 3722307805,
+  "g2miner_gpu": {
+    "tiempo_s": 0.058636200000000006,
+    "tiempo_sd_s": 0.0001647584899178189,
+    "pared_s": 0.9955231111998728,
+    "cuentas": [
+      177820130,
+      3722307805
+    ],
+    "correcto": true
+  },
+  "aceleracion_gpu_kernels": 1.0465599952895928,
+  "aceleracion_gpu_censo": 1.0106153407610703,
+  "g2miner_cpu": {
+    "tiempo_s": 1.255306,
+    "tiempo_sd_s": 0.033519594627620435,
+    "pared_s": 1.477145274400391,
+    "cuentas": [
+      177820130,
+      3722307805
+    ],
+    "correcto": true,
+    "hilos": 6
+  },
+  "aceleracion_cpu": 0.4464197353551213
+}

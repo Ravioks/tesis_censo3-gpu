@@ -1,0 +1,1204 @@
+{
+  "grafo": "ogbn-mag",
+  "n": 1939743,
+  "nnz": 42182144,
+  "fecha": "2026-11-19T02:03:47",
+  "commit": "69f3686",
+  "config_gpu": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "hash",
+    "bloque_caminos": 128,
+    "chunk": 64,
+    "estrategia_tri": "binaria",
+    "memoria_tri": "global",
+    "bloque_tri": 256,
+    "chunk_tri": 256
+  },
+  "hilos_cpu": 6,
+  "parametros": {
+    "rondas": 3,
+    "duracion": 30.0,
+    "reps_min": 3,
+    "reposo": 20.0,
+    "enfriamiento": 15.0,
+    "modos": [
+      "gpu_censo",
+      "gpu_extremo",
+      "cpu6_censo",
+      "cpu6_extremo",
+      "cpu1_censo"
+    ]
+  },
+  "medidores": {
+    "descripcion": {
+      "cpu": {
+        "fuente": "lhm",
+        "url": "http://172.23.16.1:8085/data.json",
+        "sensor": {
+          "camino": [
+            "Sensor",
+            "DESKTOP-LM9E6J5",
+            "Intel Core i5-9400",
+            "Powers",
+            "CPU Package"
+          ],
+          "texto": "CPU Package",
+          "valor": "16,1 W",
+          "id": "/intelcpu/0/power/0",
+          "tipo": "Power"
+        }
+      },
+      "gpu": {
+        "fuente": "nvml_energia"
+      },
+      "gpu_lhm": {
+        "fuente": "lhm",
+        "url": "http://172.23.16.1:8085/data.json",
+        "sensor": {
+          "camino": [
+            "Sensor",
+            "DESKTOP-LM9E6J5",
+            "NVIDIA GeForce RTX 5060",
+            "Powers",
+            "GPU Package"
+          ],
+          "texto": "GPU Package",
+          "valor": "12,2 W",
+          "id": "/gpu-nvidia/0/power/0",
+          "tipo": "Power"
+        }
+      }
+    },
+    "muestreadores": {
+      "cpu": {
+        "fuente": "lhm_cpu",
+        "muestras": 7970,
+        "hz": 7.685054409198145,
+        "errores": 0,
+        "ultimo_error": null
+      },
+      "gpu_lhm": {
+        "fuente": "lhm_gpu",
+        "muestras": 7974,
+        "hz": 7.688867901229829,
+        "errores": 0,
+        "ultimo_error": null
+      }
+    },
+    "contadores": {
+      "gpu": "nvml_energia"
+    }
+  },
+  "t_inicio_monotonic": 151547.441876102,
+  "mediciones": [
+    {
+      "modo": "gpu_censo",
+      "ronda": 0,
+      "reps": 108,
+      "duracion_s": 30.018583835015306,
+      "reposo_s": 20.002526530006435,
+      "tiempo_por_corrida": {
+        "media": 0.13043228402373777,
+        "desv": 0.001207718080689128,
+        "min": 0.1277403779386077,
+        "max": 0.13431762997061014,
+        "n": 108
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 810.4553021552797,
+          "watts_bucle": 26.99845224576919,
+          "watts_reposo": 14.840742009007917,
+          "julios_por_corrida": 7.5042157606970346,
+          "julios_dinamicos_por_corrida": 3.379233740592982,
+          "muestras_bucle": 238,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 1270.902999999933,
+          "watts_bucle": 42.3372076728023,
+          "watts_reposo": 12.632403063382515,
+          "julios_por_corrida": 11.76762037036975,
+          "julios_dinamicos_por_corrida": 8.256445829667415,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1298.6839054212628,
+          "watts_bucle": 43.26266397372175,
+          "watts_reposo": 12.31001644842981,
+          "julios_por_corrida": 12.024850976122805,
+          "julios_dinamicos_por_corrida": 8.603283746793103,
+          "muestras_bucle": 239,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 19.271836131066785,
+      "total_julios_dinamicos_por_corrida": 11.635679570260397,
+      "watts_total_bucle": 69.3356599185715,
+      "watts_total_reposo": 27.47314507239043
+    },
+    {
+      "modo": "gpu_extremo",
+      "ronda": 0,
+      "reps": 51,
+      "duracion_s": 30.482521116005955,
+      "reposo_s": 20.008340221014805,
+      "tiempo_por_corrida": {
+        "media": 0.447367618798607,
+        "desv": 0.007605049721574056,
+        "min": 0.4367862069630064,
+        "max": 0.4855348359851632,
+        "n": 51
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 731.1773333087135,
+          "watts_bucle": 23.986773617776066,
+          "watts_reposo": 15.087921208089684,
+          "julios_por_corrida": 14.336810457033598,
+          "julios_dinamicos_por_corrida": 5.318812872284032,
+          "muestras_bucle": 277,
+          "muestras_reposo": 195
+        },
+        "gpu": {
+          "julios_bucle": 1284.893999999389,
+          "watts_bucle": 42.15182769620457,
+          "watts_reposo": 12.718244478747952,
+          "julios_por_corrida": 25.19399999998802,
+          "julios_dinamicos_por_corrida": 17.59234988465546,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1317.4033029264092,
+          "watts_bucle": 43.218318390162906,
+          "watts_reposo": 12.515437385314131,
+          "julios_por_corrida": 25.83143731228253,
+          "julios_dinamicos_por_corrida": 18.351004285343546,
+          "muestras_bucle": 278,
+          "muestras_reposo": 195
+        }
+      },
+      "total_julios_por_corrida": 39.530810457021616,
+      "total_julios_dinamicos_por_corrida": 22.91116275693949,
+      "watts_total_bucle": 66.13860131398064,
+      "watts_total_reposo": 27.806165686837637
+    },
+    {
+      "modo": "cpu6_censo",
+      "ronda": 0,
+      "reps": 17,
+      "duracion_s": 30.782466283009853,
+      "reposo_s": 20.004102598002646,
+      "tiempo_por_corrida": {
+        "media": 1.8103614987665102,
+        "desv": 0.08984267865554808,
+        "min": 1.715187710011378,
+        "max": 1.9956516179663595,
+        "n": 17
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1405.7082259748856,
+          "watts_bucle": 45.66587397679554,
+          "watts_reposo": 14.458901033272438,
+          "julios_por_corrida": 82.68871917499327,
+          "julios_dinamicos_por_corrida": 56.50750543698826,
+          "muestras_bucle": 286,
+          "muestras_reposo": 180
+        },
+        "gpu": {
+          "julios_bucle": 392.456999999471,
+          "watts_bucle": 12.749368263039095,
+          "watts_reposo": 12.83901606176851,
+          "julios_por_corrida": 23.085705882321825,
+          "julios_dinamicos_por_corrida": -0.16232817817294679,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 383.16809131267655,
+          "watts_bucle": 12.447608576579949,
+          "watts_reposo": 12.569288443833447,
+          "julios_por_corrida": 22.539299488980973,
+          "julios_dinamicos_por_corrida": -0.22032978888540478,
+          "muestras_bucle": 285,
+          "muestras_reposo": 181
+        }
+      },
+      "total_julios_por_corrida": 105.77442505731509,
+      "total_julios_dinamicos_por_corrida": 56.34517725881531,
+      "watts_total_bucle": 58.41524223983463,
+      "watts_total_reposo": 27.297917095040948
+    },
+    {
+      "modo": "cpu6_extremo",
+      "ronda": 0,
+      "reps": 9,
+      "duracion_s": 30.156768222979736,
+      "reposo_s": 20.01710307900794,
+      "tiempo_por_corrida": {
+        "media": 3.2931469489962586,
+        "desv": 0.09027117078816467,
+        "min": 3.201280946028419,
+        "max": 3.5310298319964204,
+        "n": 9
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1125.4452863724775,
+          "watts_bucle": 37.31982412873001,
+          "watts_reposo": 13.81637481482999,
+          "julios_por_corrida": 125.04947626360861,
+          "julios_dinamicos_por_corrida": 78.75423037775944,
+          "muestras_bucle": 163,
+          "muestras_reposo": 180
+        },
+        "gpu": {
+          "julios_bucle": 385.7829999998212,
+          "watts_bucle": 12.792584313478374,
+          "watts_reposo": 12.63544428933428,
+          "julios_por_corrida": 42.86477777775791,
+          "julios_dinamicos_por_corrida": 0.5265372413327074,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 377.69130092714477,
+          "watts_bucle": 12.524263148308462,
+          "watts_reposo": 12.433446364359225,
+          "julios_por_corrida": 41.96570010301608,
+          "julios_dinamicos_por_corrida": 0.3043045227015063,
+          "muestras_bucle": 162,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 167.91425404136652,
+      "total_julios_dinamicos_por_corrida": 79.28076761909215,
+      "watts_total_bucle": 50.112408442208384,
+      "watts_total_reposo": 26.451819104164272
+    },
+    {
+      "modo": "cpu1_censo",
+      "ronda": 0,
+      "reps": 6,
+      "duracion_s": 31.681236775009893,
+      "reposo_s": 20.00534271998913,
+      "tiempo_por_corrida": {
+        "media": 5.27980796234139,
+        "desv": 0.017981415517083738,
+        "min": 5.248922467028024,
+        "max": 5.3023683009669185,
+        "n": 6
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 769.529239014947,
+          "watts_bucle": 24.28974741358426,
+          "watts_reposo": 14.342230346644468,
+          "julios_por_corrida": 128.25487316915783,
+          "julios_dinamicos_por_corrida": 52.5249405868619,
+          "muestras_bucle": 3,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 405.26800000015646,
+          "watts_bucle": 12.792051787049376,
+          "watts_reposo": 12.795779701525465,
+          "julios_por_corrida": 67.54466666669275,
+          "julios_dinamicos_por_corrida": -0.019687740789530988,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 397.46695637235416,
+          "watts_bucle": 12.545815657230763,
+          "watts_reposo": 12.568217841811213,
+          "julios_por_corrida": 66.24449272872569,
+          "julios_dinamicos_por_corrida": -0.1182881523284512,
+          "muestras_bucle": 3,
+          "muestras_reposo": 178
+        }
+      },
+      "total_julios_por_corrida": 195.79953983585057,
+      "total_julios_dinamicos_por_corrida": 52.50525284607237,
+      "watts_total_bucle": 37.08179920063363,
+      "watts_total_reposo": 27.13801004816993
+    },
+    {
+      "modo": "cpu1_censo",
+      "ronda": 1,
+      "reps": 6,
+      "duracion_s": 31.795919181982754,
+      "reposo_s": 20.009732953010825,
+      "tiempo_por_corrida": {
+        "media": 5.298442267162803,
+        "desv": 0.023590852977035535,
+        "min": 5.268530725006713,
+        "max": 5.339615743985632,
+        "n": 6
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 765.4557243063394,
+          "watts_bucle": 24.07402408860339,
+          "watts_reposo": 14.917948363499058,
+          "julios_por_corrida": 127.57595405105657,
+          "julios_dinamicos_por_corrida": 48.52097396325525,
+          "muestras_bucle": 2,
+          "muestras_reposo": 184
+        },
+        "gpu": {
+          "julios_bucle": 396.1940000001341,
+          "watts_bucle": 12.460529930714346,
+          "watts_reposo": 12.66608361092408,
+          "julios_por_corrida": 66.03233333335568,
+          "julios_dinamicos_por_corrida": -1.0892951408407043,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 391.403349813426,
+          "watts_bucle": 12.309861135740206,
+          "watts_reposo": 12.491585888099738,
+          "julios_por_corrida": 65.233891635571,
+          "julios_dinamicos_por_corrida": -0.9630175898982524,
+          "muestras_bucle": 3,
+          "muestras_reposo": 187
+        }
+      },
+      "total_julios_por_corrida": 193.60828738441225,
+      "total_julios_dinamicos_por_corrida": 47.43167882241455,
+      "watts_total_bucle": 36.53455401931774,
+      "watts_total_reposo": 27.584031974423137
+    },
+    {
+      "modo": "cpu6_extremo",
+      "ronda": 1,
+      "reps": 9,
+      "duracion_s": 30.044452667993028,
+      "reposo_s": 20.009890029003145,
+      "tiempo_por_corrida": {
+        "media": 3.2815869518995493,
+        "desv": 0.05563523549642902,
+        "min": 3.2236713010061067,
+        "max": 3.390706212987425,
+        "n": 9
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1093.8166556840906,
+          "watts_bucle": 36.40660949198639,
+          "watts_reposo": 13.778050335128793,
+          "julios_por_corrida": 121.53518396489896,
+          "julios_dinamicos_por_corrida": 75.54029717034312,
+          "muestras_bucle": 177,
+          "muestras_reposo": 196
+        },
+        "gpu": {
+          "julios_bucle": 374.70999999996275,
+          "watts_bucle": 12.471853224258481,
+          "watts_reposo": 12.400866970852665,
+          "julios_por_corrida": 41.634444444440305,
+          "julios_dinamicos_por_corrida": 0.23697102801130793,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 366.27843336286605,
+          "watts_bucle": 12.19121670846978,
+          "watts_reposo": 12.217009104388204,
+          "julios_por_corrida": 40.69760370698512,
+          "julios_dinamicos_por_corrida": -0.08610204648502734,
+          "muestras_bucle": 179,
+          "muestras_reposo": 195
+        }
+      },
+      "total_julios_por_corrida": 163.16962840933928,
+      "total_julios_dinamicos_por_corrida": 75.77726819835443,
+      "watts_total_bucle": 48.87846271624487,
+      "watts_total_reposo": 26.178917305981457
+    },
+    {
+      "modo": "cpu6_censo",
+      "ronda": 1,
+      "reps": 17,
+      "duracion_s": 31.015995230991393,
+      "reposo_s": 20.002265340008307,
+      "tiempo_por_corrida": {
+        "media": 1.8243396253520212,
+        "desv": 0.07108432842769682,
+        "min": 1.737709912005812,
+        "max": 1.9974553779757116,
+        "n": 17
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1385.059430674823,
+          "watts_bucle": 44.65629493297259,
+          "watts_reposo": 13.968522509386416,
+          "julios_por_corrida": 81.47408415734253,
+          "julios_dinamicos_por_corrida": 55.98892959645282,
+          "muestras_bucle": 305,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 386.464999999851,
+          "watts_bucle": 12.46018401178789,
+          "watts_reposo": 12.533130013899187,
+          "julios_por_corrida": 22.73323529410888,
+          "julios_dinamicos_por_corrida": -0.1330882788612538,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 377.3214491636478,
+          "watts_bucle": 12.165382614794371,
+          "watts_reposo": 12.213467799005153,
+          "julios_por_corrida": 22.195379362567518,
+          "julios_dinamicos_por_corrida": -0.08772999083311775,
+          "muestras_bucle": 289,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 104.20731945145141,
+      "total_julios_dinamicos_por_corrida": 55.85584131759157,
+      "watts_total_bucle": 57.11647894476048,
+      "watts_total_reposo": 26.501652523285603
+    },
+    {
+      "modo": "gpu_extremo",
+      "ronda": 1,
+      "reps": 51,
+      "duracion_s": 30.30516960300156,
+      "reposo_s": 20.017396504001226,
+      "tiempo_por_corrida": {
+        "media": 0.4452166292073397,
+        "desv": 0.005210194834001245,
+        "min": 0.43415156708215363,
+        "max": 0.4627634510397911,
+        "n": 51
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 720.8204581783605,
+          "watts_bucle": 23.78539594468949,
+          "watts_reposo": 16.091683322950043,
+          "julios_por_corrida": 14.1337344740855,
+          "julios_dinamicos_por_corrida": 4.571750311344465,
+          "muestras_bucle": 266,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 1261.626000000164,
+          "watts_bucle": 41.630719433046785,
+          "watts_reposo": 12.328125198633737,
+          "julios_por_corrida": 24.737764705885567,
+          "julios_dinamicos_por_corrida": 17.4121583327163,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1288.6160899221968,
+          "watts_bucle": 42.52132909345495,
+          "watts_reposo": 12.127186112696682,
+          "julios_por_corrida": 25.266982155337192,
+          "julios_dinamicos_por_corrida": 18.06077760725017,
+          "muestras_bucle": 265,
+          "muestras_reposo": 179
+        }
+      },
+      "total_julios_por_corrida": 38.87149917997107,
+      "total_julios_dinamicos_por_corrida": 21.98390864406076,
+      "watts_total_bucle": 65.41611537773628,
+      "watts_total_reposo": 28.419808521583782
+    },
+    {
+      "modo": "gpu_censo",
+      "ronda": 1,
+      "reps": 110,
+      "duracion_s": 30.25397380400682,
+      "reposo_s": 20.01391375399544,
+      "tiempo_por_corrida": {
+        "media": 0.1302675125731515,
+        "desv": 0.0011364387930022782,
+        "min": 0.1282300220336765,
+        "max": 0.1345000769942999,
+        "n": 110
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 693.5882463705348,
+          "watts_bucle": 22.92552544878175,
+          "watts_reposo": 14.812455396368899,
+          "julios_por_corrida": 6.305347694277589,
+          "julios_dinamicos_por_corrida": 2.2313873530524604,
+          "muestras_bucle": 228,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 1300.9259999999776,
+          "watts_bucle": 43.00016929721916,
+          "watts_reposo": 12.486759833267023,
+          "julios_por_corrida": 11.826599999999797,
+          "julios_dinamicos_por_corrida": 8.39228995552175,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1326.8422623381123,
+          "watts_bucle": 43.856792860790605,
+          "watts_reposo": 12.291032648156431,
+          "julios_por_corrida": 12.062202384891929,
+          "julios_dinamicos_por_corrida": 8.681724387059955,
+          "muestras_bucle": 235,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 18.131947694277386,
+      "total_julios_dinamicos_por_corrida": 10.62367730857421,
+      "watts_total_bucle": 65.92569474600091,
+      "watts_total_reposo": 27.29921522963592
+    },
+    {
+      "modo": "gpu_censo",
+      "ronda": 2,
+      "reps": 110,
+      "duracion_s": 30.206676672998583,
+      "reposo_s": 20.00166723600705,
+      "tiempo_por_corrida": {
+        "media": 0.13058534937921318,
+        "desv": 0.0010020783641125806,
+        "min": 0.12864018796244636,
+        "max": 0.13345508198835887,
+        "n": 110
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 666.300541843145,
+          "watts_bucle": 22.058055212632635,
+          "watts_reposo": 14.085253987707704,
+          "julios_por_corrida": 6.0572776531195,
+          "julios_dinamicos_por_corrida": 2.189380261630858,
+          "muestras_bucle": 221,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 1313.0389999998733,
+          "watts_bucle": 43.468502947583445,
+          "watts_reposo": 13.039212544668308,
+          "julios_por_corrida": 11.93671818181703,
+          "julios_dinamicos_por_corrida": 8.356070205387006,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1338.4994346387348,
+          "watts_bucle": 44.311376889573715,
+          "watts_reposo": 12.580409250965161,
+          "julios_por_corrida": 12.168176678533953,
+          "julios_dinamicos_por_corrida": 8.713518908916635,
+          "muestras_bucle": 236,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 17.99399583493653,
+      "total_julios_dinamicos_por_corrida": 10.545450467017865,
+      "watts_total_bucle": 65.52655816021608,
+      "watts_total_reposo": 27.12446653237601
+    },
+    {
+      "modo": "gpu_extremo",
+      "ronda": 2,
+      "reps": 51,
+      "duracion_s": 30.40374253198388,
+      "reposo_s": 20.00117378300638,
+      "tiempo_por_corrida": {
+        "media": 0.44635928620175713,
+        "desv": 0.004035089669671378,
+        "min": 0.4381585070223082,
+        "max": 0.4567906240117736,
+        "n": 51
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 698.2398091228612,
+          "watts_bucle": 22.965587489380052,
+          "watts_reposo": 14.632371624565264,
+          "julios_por_corrida": 13.690976649467865,
+          "julios_dinamicos_por_corrida": 4.967861757201415,
+          "muestras_bucle": 282,
+          "muestras_reposo": 180
+        },
+        "gpu": {
+          "julios_bucle": 1302.1009999997914,
+          "watts_bucle": 42.82699776721582,
+          "watts_reposo": 12.823247009296493,
+          "julios_por_corrida": 25.531392156858654,
+          "julios_dinamicos_por_corrida": 17.886790186374675,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 1343.2157640467194,
+          "watts_bucle": 44.17929018553207,
+          "watts_reposo": 12.591933781579518,
+          "julios_por_corrida": 26.337564000916068,
+          "julios_dinamicos_por_corrida": 18.830859830819325,
+          "muestras_bucle": 282,
+          "muestras_reposo": 195
+        }
+      },
+      "total_julios_por_corrida": 39.22236880632652,
+      "total_julios_dinamicos_por_corrida": 22.85465194357609,
+      "watts_total_bucle": 65.79258525659587,
+      "watts_total_reposo": 27.455618633861757
+    },
+    {
+      "modo": "cpu6_censo",
+      "ronda": 2,
+      "reps": 17,
+      "duracion_s": 30.512313530023675,
+      "reposo_s": 20.00289140600944,
+      "tiempo_por_corrida": {
+        "media": 1.7947105102888172,
+        "desv": 0.036394835332272134,
+        "min": 1.7473068039689679,
+        "max": 1.889779760997044,
+        "n": 17
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1389.8325730118743,
+          "watts_bucle": 45.54989157555356,
+          "watts_reposo": 14.96179517394172,
+          "julios_por_corrida": 81.7548572359926,
+          "julios_dinamicos_por_corrida": 54.900799276033496,
+          "muestras_bucle": 299,
+          "muestras_reposo": 179
+        },
+        "gpu": {
+          "julios_bucle": 391.0139999995008,
+          "watts_bucle": 12.814957639884312,
+          "watts_reposo": 12.915281404829772,
+          "julios_por_corrida": 23.0008235293824,
+          "julios_dinamicos_por_corrida": -0.18006562077351873,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 385.633612965302,
+          "watts_bucle": 12.638622521554916,
+          "watts_reposo": 12.735956711276193,
+          "julios_por_corrida": 22.68433017442953,
+          "julios_dinamicos_por_corrida": -0.17469948905684707,
+          "muestras_bucle": 299,
+          "muestras_reposo": 179
+        }
+      },
+      "total_julios_por_corrida": 104.755680765375,
+      "total_julios_dinamicos_por_corrida": 54.72073365525998,
+      "watts_total_bucle": 58.36484921543787,
+      "watts_total_reposo": 27.877076578771494
+    },
+    {
+      "modo": "cpu6_extremo",
+      "ronda": 2,
+      "reps": 10,
+      "duracion_s": 33.000182234012755,
+      "reposo_s": 20.009006406995468,
+      "tiempo_por_corrida": {
+        "media": 3.2425691194075625,
+        "desv": 0.027255172823657543,
+        "min": 3.2121342770406045,
+        "max": 3.3100219450425357,
+        "n": 10
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 1142.217888142449,
+          "watts_bucle": 34.61247213856848,
+          "watts_reposo": 13.916560169897645,
+          "julios_por_corrida": 114.2217888142449,
+          "julios_dinamicos_por_corrida": 68.29688664652232,
+          "muestras_bucle": 180,
+          "muestras_reposo": 196
+        },
+        "gpu": {
+          "julios_bucle": 424.1239999998361,
+          "watts_bucle": 12.852171453386962,
+          "watts_reposo": 12.65550076989748,
+          "julios_por_corrida": 42.412399999983606,
+          "julios_dinamicos_por_corrida": 0.649016833053048,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 413.9357687882613,
+          "watts_bucle": 12.543438877183666,
+          "watts_reposo": 12.491209347607064,
+          "julios_por_corrida": 41.39357687882613,
+          "julios_dinamicos_por_corrida": 0.17235839940246364,
+          "muestras_bucle": 183,
+          "muestras_reposo": 180
+        }
+      },
+      "total_julios_por_corrida": 156.6341888142285,
+      "total_julios_dinamicos_por_corrida": 68.94590347957538,
+      "watts_total_bucle": 47.464643591955436,
+      "watts_total_reposo": 26.572060939795126
+    },
+    {
+      "modo": "cpu1_censo",
+      "ronda": 2,
+      "reps": 6,
+      "duracion_s": 31.91140743502183,
+      "reposo_s": 20.007152951002354,
+      "tiempo_por_corrida": {
+        "media": 5.317381060502764,
+        "desv": 0.053674870925816506,
+        "min": 5.27090625197161,
+        "max": 5.434375987009844,
+        "n": 6
+      },
+      "iguales_a_referencia": true,
+      "componentes": {
+        "cpu": {
+          "julios_bucle": 777.1828016296331,
+          "watts_bucle": 24.35438810438357,
+          "watts_reposo": 15.923582838882743,
+          "julios_por_corrida": 129.53046693827218,
+          "julios_dinamicos_por_corrida": 44.83981030545406,
+          "muestras_bucle": 2,
+          "muestras_reposo": 180
+        },
+        "gpu": {
+          "julios_bucle": 397.6389999995008,
+          "watts_bucle": 12.460716545906697,
+          "watts_reposo": 12.479086423594914,
+          "julios_por_corrida": 66.27316666658346,
+          "julios_dinamicos_por_corrida": -0.09770188011431931,
+          "muestras_bucle": 2,
+          "muestras_reposo": 2
+        },
+        "gpu_lhm": {
+          "julios_bucle": 392.25548217092006,
+          "watts_bucle": 12.292014476943164,
+          "watts_reposo": 12.237261871168634,
+          "julios_por_corrida": 65.37591369515334,
+          "julios_dinamicos_por_corrida": 0.2912054518333586,
+          "muestras_bucle": 3,
+          "muestras_reposo": 181
+        }
+      },
+      "total_julios_por_corrida": 195.80363360485563,
+      "total_julios_dinamicos_por_corrida": 44.74210842533974,
+      "watts_total_bucle": 36.815104650290266,
+      "watts_total_reposo": 28.40266926247766
+    }
+  ],
+  "resumen": {
+    "gpu_censo": {
+      "rondas": 3,
+      "tiempo_por_corrida_s": {
+        "media": 0.27586404246263374,
+        "desv": 0.0014852979990949947,
+        "min": 0.2746061515727144,
+        "max": 0.2779498503242158,
+        "n": 3
+      },
+      "julios_por_corrida": {
+        "media": 18.4659265534269,
+        "desv": 0.5726402968546498,
+        "min": 17.99399583493653,
+        "max": 19.271836131066785,
+        "n": 3
+      },
+      "julios_dinamicos_por_corrida": {
+        "media": 10.934935781950825,
+        "desv": 0.4965287855541434,
+        "min": 10.545450467017865,
+        "max": 11.635679570260397,
+        "n": 3
+      },
+      "watts_total_bucle": {
+        "media": 66.92930427492949,
+        "desv": 1.7093347860681085,
+        "min": 65.52655816021608,
+        "max": 69.3356599185715,
+        "n": 3
+      },
+      "watts_total_reposo": {
+        "media": 27.29894227813412,
+        "desv": 0.1423475487285453,
+        "min": 27.12446653237601,
+        "max": 27.47314507239043,
+        "n": 3
+      },
+      "watts_cpu_bucle": {
+        "media": 23.994010969061193,
+        "desv": 2.15377601613867,
+        "min": 22.058055212632635,
+        "max": 26.99845224576919,
+        "n": 3
+      },
+      "watts_gpu_bucle": {
+        "media": 42.9352933058683,
+        "desv": 0.4641220531827478,
+        "min": 42.3372076728023,
+        "max": 43.468502947583445,
+        "n": 3
+      },
+      "julios_cpu_por_corrida": {
+        "media": 6.622280369364707,
+        "desv": 0.6317922718707589,
+        "min": 6.0572776531195,
+        "max": 7.5042157606970346,
+        "n": 3
+      },
+      "julios_gpu_por_corrida": {
+        "media": 11.843646184062193,
+        "desv": 0.07007827410537332,
+        "min": 11.76762037036975,
+        "max": 11.93671818181703,
+        "n": 3
+      },
+      "todas_iguales": true,
+      "watts_gpu_lhm_bucle": {
+        "media": 43.810277908028695,
+        "desv": 0.4293968060675464,
+        "min": 43.26266397372175,
+        "max": 44.311376889573715,
+        "n": 3
+      }
+    },
+    "gpu_extremo": {
+      "rondas": 3,
+      "tiempo_por_corrida_s": {
+        "media": 0.5960224395489634,
+        "desv": 0.001422619952220539,
+        "min": 0.59421901182356,
+        "max": 0.597696492470705,
+        "n": 3
+      },
+      "julios_por_corrida": {
+        "media": 39.20822614777307,
+        "desv": 0.26934841266127896,
+        "min": 38.87149917997107,
+        "max": 39.530810457021616,
+        "n": 3
+      },
+      "julios_dinamicos_por_corrida": {
+        "media": 22.58324111485878,
+        "desv": 0.4244195455139423,
+        "min": 21.98390864406076,
+        "max": 22.91116275693949,
+        "n": 3
+      },
+      "watts_total_bucle": {
+        "media": 65.78243398277094,
+        "desv": 0.2950409782701684,
+        "min": 65.41611537773628,
+        "max": 66.13860131398064,
+        "n": 3
+      },
+      "watts_total_reposo": {
+        "media": 27.89386428076106,
+        "desv": 0.39848364034044664,
+        "min": 27.455618633861757,
+        "max": 28.419808521583782,
+        "n": 3
+      },
+      "watts_cpu_bucle": {
+        "media": 23.579252350615203,
+        "desv": 0.4416459088761105,
+        "min": 22.965587489380052,
+        "max": 23.986773617776066,
+        "n": 3
+      },
+      "watts_gpu_bucle": {
+        "media": 42.203181632155726,
+        "desv": 0.4897267151203264,
+        "min": 41.630719433046785,
+        "max": 42.82699776721582,
+        "n": 3
+      },
+      "julios_cpu_por_corrida": {
+        "media": 14.053840526862322,
+        "desv": 0.2696449626835111,
+        "min": 13.690976649467865,
+        "max": 14.336810457033598,
+        "n": 3
+      },
+      "julios_gpu_por_corrida": {
+        "media": 25.154385620910745,
+        "desv": 0.3252056856890916,
+        "min": 24.737764705885567,
+        "max": 25.531392156858654,
+        "n": 3
+      },
+      "todas_iguales": true,
+      "watts_gpu_lhm_bucle": {
+        "media": 43.30631255638331,
+        "desv": 0.679713653277125,
+        "min": 42.52132909345495,
+        "max": 44.17929018553207,
+        "n": 3
+      }
+    },
+    "cpu6_censo": {
+      "rondas": 3,
+      "tiempo_por_corrida_s": {
+        "media": 1.8100151969416653,
+        "desv": 0.012106371036668007,
+        "min": 1.7948419723543338,
+        "max": 1.824470307705376,
+        "n": 3
+      },
+      "julios_por_corrida": {
+        "media": 104.9124750913805,
+        "desv": 0.6493039044407358,
+        "min": 104.20731945145141,
+        "max": 105.77442505731509,
+        "n": 3
+      },
+      "julios_dinamicos_por_corrida": {
+        "media": 55.640584077222286,
+        "desv": 0.6804194857740382,
+        "min": 54.72073365525998,
+        "max": 56.34517725881531,
+        "n": 3
+      },
+      "watts_total_bucle": {
+        "media": 57.965523466677666,
+        "desv": 0.6007175233974476,
+        "min": 57.11647894476048,
+        "max": 58.41524223983463,
+        "n": 3
+      },
+      "watts_total_reposo": {
+        "media": 27.22554873236602,
+        "desv": 0.563841418627319,
+        "min": 26.501652523285603,
+        "max": 27.877076578771494,
+        "n": 3
+      },
+      "watts_cpu_bucle": {
+        "media": 45.29068682844056,
+        "desv": 0.4510748549306404,
+        "min": 44.65629493297259,
+        "max": 45.66587397679554,
+        "n": 3
+      },
+      "watts_gpu_bucle": {
+        "media": 12.674836638237098,
+        "desv": 0.1541261477273164,
+        "min": 12.46018401178789,
+        "max": 12.814957639884312,
+        "n": 3
+      },
+      "julios_cpu_por_corrida": {
+        "media": 81.97255352277614,
+        "desv": 0.519216275737034,
+        "min": 81.47408415734253,
+        "max": 82.68871917499327,
+        "n": 3
+      },
+      "julios_gpu_por_corrida": {
+        "media": 22.939921568604365,
+        "desv": 0.15020134377728156,
+        "min": 22.73323529410888,
+        "max": 23.085705882321825,
+        "n": 3
+      },
+      "todas_iguales": true,
+      "watts_gpu_lhm_bucle": {
+        "media": 12.417204570976411,
+        "desv": 0.1943918808408028,
+        "min": 12.165382614794371,
+        "max": 12.638622521554916,
+        "n": 3
+      }
+    },
+    "cpu6_extremo": {
+      "rondas": 3,
+      "tiempo_por_corrida_s": {
+        "media": 3.329680922280898,
+        "desv": 0.021584582411256152,
+        "min": 3.3000182234012754,
+        "max": 3.350752024775526,
+        "n": 3
+      },
+      "julios_por_corrida": {
+        "media": 162.57269042164478,
+        "desv": 4.624371604372253,
+        "min": 156.6341888142285,
+        "max": 167.91425404136652,
+        "n": 3
+      },
+      "julios_dinamicos_por_corrida": {
+        "media": 74.66797976567399,
+        "desv": 4.29148341219571,
+        "min": 68.94590347957538,
+        "max": 79.28076761909215,
+        "n": 3
+      },
+      "watts_total_bucle": {
+        "media": 48.8185049168029,
+        "desv": 1.0817765877925676,
+        "min": 47.464643591955436,
+        "max": 50.112408442208384,
+        "n": 3
+      },
+      "watts_total_reposo": {
+        "media": 26.400932449980285,
+        "desv": 0.16448417934578488,
+        "min": 26.178917305981457,
+        "max": 26.572060939795126,
+        "n": 3
+      },
+      "watts_cpu_bucle": {
+        "media": 36.11296858642829,
+        "desv": 1.124605837829604,
+        "min": 34.61247213856848,
+        "max": 37.31982412873001,
+        "n": 3
+      },
+      "watts_gpu_bucle": {
+        "media": 12.705536330374606,
+        "desv": 0.1670199636244747,
+        "min": 12.471853224258481,
+        "max": 12.852171453386962,
+        "n": 3
+      },
+      "julios_cpu_por_corrida": {
+        "media": 120.26881634758416,
+        "desv": 4.510171399693125,
+        "min": 114.2217888142449,
+        "max": 125.04947626360861,
+        "n": 3
+      },
+      "julios_gpu_por_corrida": {
+        "media": 42.30387407406061,
+        "desv": 0.5081098537496159,
+        "min": 41.634444444440305,
+        "max": 42.86477777775791,
+        "n": 3
+      },
+      "todas_iguales": true,
+      "watts_gpu_lhm_bucle": {
+        "media": 12.419639577987303,
+        "desv": 0.16170896209639163,
+        "min": 12.19121670846978,
+        "max": 12.543438877183666,
+        "n": 3
+      }
+    },
+    "cpu1_censo": {
+      "rondas": 3,
+      "tiempo_por_corrida_s": {
+        "media": 5.299364632889693,
+        "desv": 0.01566116173865879,
+        "min": 5.280206129168316,
+        "max": 5.3185679058369715,
+        "n": 3
+      },
+      "julios_por_corrida": {
+        "media": 195.07048694170615,
+        "desv": 1.0339325731558529,
+        "min": 193.60828738441225,
+        "max": 195.80363360485563,
+        "n": 3
+      },
+      "julios_dinamicos_por_corrida": {
+        "media": 48.22634669794221,
+        "desv": 3.2187187511580664,
+        "min": 44.74210842533974,
+        "max": 52.50525284607237,
+        "n": 3
+      },
+      "watts_total_bucle": {
+        "media": 36.810485956747215,
+        "desv": 0.22343577953690993,
+        "min": 36.53455401931774,
+        "max": 37.08179920063363,
+        "n": 3
+      },
+      "watts_total_reposo": {
+        "media": 27.708237095023577,
+        "desv": 0.5237116993606861,
+        "min": 27.13801004816993,
+        "max": 28.40266926247766,
+        "n": 3
+      },
+      "watts_cpu_bucle": {
+        "media": 24.23938653552374,
+        "desv": 0.11986981512003483,
+        "min": 24.07402408860339,
+        "max": 24.35438810438357,
+        "n": 3
+      },
+      "watts_gpu_bucle": {
+        "media": 12.571099421223472,
+        "desv": 0.15623693476971695,
+        "min": 12.460529930714346,
+        "max": 12.792051787049376,
+        "n": 3
+      },
+      "julios_cpu_por_corrida": {
+        "media": 128.45376471949552,
+        "desv": 0.8102257064833964,
+        "min": 127.57595405105657,
+        "max": 129.53046693827218,
+        "n": 3
+      },
+      "julios_gpu_por_corrida": {
+        "media": 66.61672222221063,
+        "desv": 0.6634811439834195,
+        "min": 66.03233333335568,
+        "max": 67.54466666669275,
+        "n": 3
+      },
+      "todas_iguales": true,
+      "watts_gpu_lhm_bucle": {
+        "media": 12.382563756638044,
+        "desv": 0.11566622409013994,
+        "min": 12.292014476943164,
+        "max": 12.545815657230763,
+        "n": 3
+      }
+    }
+  },
+  "razones": {
+    "cpu6_censo/gpu_censo": {
+      "energia": 5.6814086630227,
+      "energia_dinamica": 5.08833203840689,
+      "tiempo": 6.561258150151392
+    },
+    "cpu1_censo/gpu_censo": {
+      "energia": 10.5638071492007,
+      "energia_dinamica": 4.410299946849664,
+      "tiempo": 19.210059366861852
+    },
+    "cpu6_extremo/gpu_extremo": {
+      "energia": 4.146392387376048,
+      "energia_dinamica": 3.306344708711707,
+      "tiempo": 5.586502623627083
+    }
+  }
+}

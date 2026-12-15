@@ -1,0 +1,233 @@
+{
+  "grafo": {
+    "nombre": "ogbn-mag",
+    "nodos": 1939743,
+    "aristas": 21091072,
+    "grado_max": 736389,
+    "grado_salida_max": 1023,
+    "aristas_orientadas": 21091072,
+    "L": 4,
+    "E": 4,
+    "P_caminos": 1024,
+    "P_triangulos": 4096,
+    "t_carga_s": 9.056328892002057
+  },
+  "commit": "60431f2",
+  "config": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "shared",
+    "bloque_caminos": 256,
+    "chunk": 64,
+    "estrategia_tri": "arista",
+    "memoria_tri": "global",
+    "bloque_tri": 256,
+    "chunk_tri": 256
+  },
+  "preproceso": "gpu",
+  "reps": 1,
+  "t_primera_s": 2.4280423070013057,
+  "t_jit_s": 1.7490320750039245,
+  "tiempos": {
+    "caminos_h2d": {
+      "t_s": 0.0006274799998209346,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.0006274799998209346
+    },
+    "caminos_kernel": {
+      "t_s": 0.11713749500268023,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.11713749500268023
+    },
+    "caminos_d2h": {
+      "t_s": 0.00037378499837359414,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.00037378499837359414
+    },
+    "caminos_total": {
+      "t_s": 0.11813876000087475,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.11813876000087475
+    },
+    "triangulos_h2d": {
+      "t_s": 0.0006788239988964051,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.0006788239988964051
+    },
+    "triangulos_kernel": {
+      "t_s": 0.01995148599962704,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.01995148599962704
+    },
+    "triangulos_d2h": {
+      "t_s": 0.0003067680008825846,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.0003067680008825846
+    },
+    "triangulos_total": {
+      "t_s": 0.02093707799940603,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.02093707799940603
+    },
+    "inducido": {
+      "t_s": 4.550700032268651e-05,
+      "t_desv_s": 0.0,
+      "t_min_s": 4.550700032268651e-05
+    },
+    "preproceso_cpu": {
+      "t_s": 0.0378425029994105,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.0378425029994105
+    },
+    "carga": {
+      "t_s": 0.07097409799825982,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.07097409799825982
+    },
+    "preproceso_gpu": {
+      "t_s": 0.2272843959981401,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.2272843959981401
+    },
+    "preparacion": {
+      "t_s": 0.3361009969958104,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.3361009969958104
+    },
+    "calculo": {
+      "t_s": 0.13708898100230726,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.13708898100230726
+    },
+    "censo": {
+      "t_s": 0.13912134500060347,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.13912134500060347
+    },
+    "extremo": {
+      "t_s": 0.4752223419964139,
+      "t_desv_s": 0.0,
+      "t_min_s": 0.4752223419964139
+    }
+  },
+  "lanzamientos": {
+    "caminos": 1,
+    "triangulos": 2
+  },
+  "totales": {
+    "W": 340015177350,
+    "T": 42694704,
+    "inducidos": 339887093238
+  },
+  "verificacion": {
+    "suma_no_inducido_igual_W": true,
+    "suma_triangulos_igual_T": true,
+    "suma_inducido_igual_W_menos_3T": true,
+    "repeticiones_identicas": true
+  },
+  "caminos_no_inducidos": [
+    {
+      "patron": "paper -[has_topic]- field_of_study -[has_topic]- paper",
+      "frecuencia": 333668762584
+    },
+    {
+      "patron": "author -[writes]- paper -[writes]- author",
+      "frecuencia": 3688096840
+    },
+    {
+      "patron": "author -[affiliated_with]- institution -[affiliated_with]- author",
+      "frecuencia": 1488719241
+    },
+    {
+      "patron": "paper -[writes]- author -[writes]- paper",
+      "frecuencia": 426419255
+    },
+    {
+      "patron": "paper -[cites]- paper -[cites]- paper",
+      "frecuencia": 301114424
+    },
+    {
+      "patron": "paper -[cites]- paper -[writes]- author",
+      "frecuencia": 208797060
+    },
+    {
+      "patron": "paper -[cites]- paper -[has_topic]- field_of_study",
+      "frecuencia": 111224187
+    },
+    {
+      "patron": "field_of_study -[has_topic]- paper -[writes]- author",
+      "frecuencia": 72848895
+    },
+    {
+      "patron": "field_of_study -[has_topic]- paper -[has_topic]- field_of_study",
+      "frecuencia": 35393753
+    },
+    {
+      "patron": "institution -[affiliated_with]- author -[writes]- paper",
+      "frecuencia": 13435193
+    },
+    {
+      "patron": "institution -[affiliated_with]- author -[affiliated_with]- institution",
+      "frecuencia": 365918
+    }
+  ],
+  "caminos_inducidos": [
+    {
+      "patron": "paper -[has_topic]- field_of_study -[has_topic]- paper",
+      "frecuencia": 333648460008
+    },
+    {
+      "patron": "author -[writes]- paper -[writes]- author",
+      "frecuencia": 3688096840
+    },
+    {
+      "patron": "author -[affiliated_with]- institution -[affiliated_with]- author",
+      "frecuencia": 1488719241
+    },
+    {
+      "patron": "paper -[writes]- author -[writes]- paper",
+      "frecuencia": 413710393
+    },
+    {
+      "patron": "paper -[cites]- paper -[cites]- paper",
+      "frecuencia": 272064626
+    },
+    {
+      "patron": "paper -[cites]- paper -[writes]- author",
+      "frecuencia": 183379336
+    },
+    {
+      "patron": "field_of_study -[has_topic]- paper -[writes]- author",
+      "frecuencia": 72848895
+    },
+    {
+      "patron": "paper -[cites]- paper -[has_topic]- field_of_study",
+      "frecuencia": 70619035
+    },
+    {
+      "patron": "field_of_study -[has_topic]- paper -[has_topic]- field_of_study",
+      "frecuencia": 35393753
+    },
+    {
+      "patron": "institution -[affiliated_with]- author -[writes]- paper",
+      "frecuencia": 13435193
+    },
+    {
+      "patron": "institution -[affiliated_with]- author -[affiliated_with]- institution",
+      "frecuencia": 365918
+    }
+  ],
+  "triangulos": [
+    {
+      "patron": "field_of_study -[has_topic]- paper -[cites]- paper -[has_topic]- field_of_study",
+      "frecuencia": 20302576
+    },
+    {
+      "patron": "author -[writes]- paper -[cites]- paper -[writes]- author",
+      "frecuencia": 12708862
+    },
+    {
+      "patron": "paper -[cites]- paper -[cites]- paper -[cites]- paper",
+      "frecuencia": 9683266
+    }
+  ]
+}

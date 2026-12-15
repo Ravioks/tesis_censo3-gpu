@@ -1,0 +1,14 @@
+{
+  "config": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "shared",
+    "bloque_caminos": 128,
+    "chunk": 64,
+    "estrategia_tri": "binaria",
+    "memoria_tri": "global",
+    "bloque_tri": 128,
+    "chunk_tri": 256
+  },
+  "grafo": "ba_np_n1000000_k8_L3_E2",
+  "criterio": "total"
+}

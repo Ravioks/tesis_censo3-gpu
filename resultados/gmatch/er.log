@@ -1,0 +1,8 @@
+aleatorio_np_n100000_m5000000_L3_E2: n=100,000 m=5,000,000 L=3, sin etiquetas de arista | 28 patrones = 28 consultas a gMatch
+Censo propio (gpu): 11.459 ms, kernels 9.637 ms
+  10/28 consultas
+  20/28 consultas
+  28/28 consultas
+gMatch, suma de 28 consultas: procesamiento 114.493 ms (GPU 105.836 ms), con carga y filtrado 489.342 ms, pared 10.046 s
+Patrones distintos del censo propio: 0 | consultas fallidas: 0
+gMatch / propio: 10.0x (procesamiento vs censo), 225.1x (pared vs extremo a extremo)

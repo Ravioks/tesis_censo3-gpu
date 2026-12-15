@@ -1,0 +1,762 @@
+{
+  "grafo": "ogbn-products",
+  "n": 2400608,
+  "nnz": 123718024,
+  "L": 47,
+  "E": 1,
+  "reps": 5,
+  "fecha": "2026-11-18T17:15:47",
+  "commit": "ae6ca3c",
+  "versiones": {
+    "numpy": "2.4.6",
+    "numba": "0.64.0",
+    "numba_cuda": "0.30.4",
+    "cupy": "14.2.0",
+    "cudf": "26.10.02",
+    "cugraph": "26.10.00",
+    "pylibcugraph": "26.10.00",
+    "rmm": "26.10.00",
+    "nvidia_smi": "NVIDIA GeForce RTX 5060, 610.88, 1075 MiB, 8151 MiB"
+  },
+  "rmm_en_cupy": true,
+  "memoria_inicial": {
+    "libre_mb": null,
+    "total_mb": null
+  },
+  "modos": {
+    "host": {
+      "tiempos": {
+        "preproceso_cpu": {
+          "media": 0.01868803900142666,
+          "desv": 0.0005264840235407208,
+          "min": 0.018210966009064578,
+          "max": 0.01962557199294679,
+          "n": 5
+        },
+        "carga": {
+          "media": 0.18522380880021955,
+          "desv": 0.00597669072675925,
+          "min": 0.1785468710004352,
+          "max": 0.19263954799680505,
+          "n": 5
+        },
+        "preproceso_gpu": {
+          "media": 0.09553529840195552,
+          "desv": 0.0014092629897379549,
+          "min": 0.09476192700094543,
+          "max": 0.09835166200355161,
+          "n": 5
+        },
+        "preparacion": {
+          "media": 0.29944714620360174,
+          "desv": 0.00643469557089825,
+          "min": 0.29221633200359065,
+          "max": 0.3081622010067804,
+          "n": 5
+        },
+        "inducido": {
+          "media": 0.0383015334024094,
+          "desv": 0.0024304277471586403,
+          "min": 0.03511676700145472,
+          "max": 0.04242715399595909,
+          "n": 5
+        },
+        "censo": {
+          "media": 0.27447330360300837,
+          "desv": 0.0028050846320160786,
+          "min": 0.2711308139987523,
+          "max": 0.2794823220028775,
+          "n": 5
+        },
+        "extremo": {
+          "media": 0.5739204498066102,
+          "desv": 0.008126416983634114,
+          "min": 0.5659282860142412,
+          "max": 0.5876445230096579,
+          "n": 5
+        },
+        "calculo": {
+          "media": 0.2041895114001818,
+          "desv": 7.482038649764994e-05,
+          "min": 0.20407745300326496,
+          "max": 0.20428700699994806,
+          "n": 5
+        },
+        "caminos_h2d": {
+          "media": 0.001225193406571634,
+          "desv": 4.8000420513810284e-05,
+          "min": 0.001166542002465576,
+          "max": 0.0013130080042174086,
+          "n": 5
+        },
+        "caminos_kernel": {
+          "media": 0.0179883802018594,
+          "desv": 3.687187986264778e-05,
+          "min": 0.01795843499712646,
+          "max": 0.01804636300948914,
+          "n": 5
+        },
+        "caminos_d2h": {
+          "media": 0.020110249597928488,
+          "desv": 0.0002578138307253515,
+          "min": 0.019899653998436406,
+          "max": 0.02058981500158552,
+          "n": 5
+        },
+        "caminos_total": {
+          "media": 0.03932382320635952,
+          "desv": 0.00032219554757331867,
+          "min": 0.03906602400820702,
+          "max": 0.03994918601529207,
+          "n": 5
+        },
+        "triangulos_h2d": {
+          "media": 0.0013671489985426887,
+          "desv": 0.00017990841128037136,
+          "min": 0.0011936959926970303,
+          "max": 0.0017064120038412511,
+          "n": 5
+        },
+        "triangulos_kernel": {
+          "media": 0.1862011311983224,
+          "desv": 5.4785291594772645e-05,
+          "min": 0.18611800100188702,
+          "max": 0.1862773710017791,
+          "n": 5
+        },
+        "triangulos_d2h": {
+          "media": 0.009279666797374376,
+          "desv": 8.924807402868693e-05,
+          "min": 0.00915892599732615,
+          "max": 0.009416135988431051,
+          "n": 5
+        },
+        "triangulos_total": {
+          "media": 0.19684794699423946,
+          "desv": 0.00016688334121752474,
+          "min": 0.19661707899649628,
+          "max": 0.19710598199162632,
+          "n": 5
+        }
+      },
+      "calentamiento": {
+        "preproceso_cpu_s": 0.050743644998874515,
+        "carga_s": 0.20358337700599805,
+        "preproceso_gpu_s": 0.93343801300216,
+        "preparacion_s": 1.1877650350070326,
+        "inducido_s": 0.035478731006151065,
+        "censo_s": 1.3268543230224168,
+        "extremo_s": 2.5146193580294494,
+        "calculo_s": 1.2542987910128431
+      },
+      "exceso_jit_s": 1.9406989082228392,
+      "W": 14325877518,
+      "T": 621082120,
+      "config": {
+        "estrategia_caminos": "combinatorio",
+        "memoria_caminos": "global",
+        "bloque_caminos": 128,
+        "chunk": 64,
+        "estrategia_tri": "binaria",
+        "memoria_tri": "global",
+        "bloque_tri": 256,
+        "chunk_tri": 256
+      },
+      "lanzamientos": {
+        "caminos": 1,
+        "triangulos": 12
+      },
+      "adaptador": null,
+      "iguales_a_referencia": true,
+      "invariantes": true
+    },
+    "cudf": {
+      "tiempos": {
+        "adaptador": {
+          "media": 0.7555230626050615,
+          "desv": 0.019325278817272896,
+          "min": 0.742585311003495,
+          "max": 0.7937437830114504,
+          "n": 5
+        },
+        "preproceso_cpu": {
+          "media": 0.02039972639759071,
+          "desv": 0.002642178416397367,
+          "min": 0.017790953002986498,
+          "max": 0.024178344989195466,
+          "n": 5
+        },
+        "carga": {
+          "media": 0.0,
+          "desv": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5
+        },
+        "preproceso_gpu": {
+          "media": 0.09505550719914027,
+          "desv": 0.0006488907708647271,
+          "min": 0.09429430699674413,
+          "max": 0.09580308699514717,
+          "n": 5
+        },
+        "preparacion": {
+          "media": 0.8709782962017926,
+          "desv": 0.020744874653296927,
+          "min": 0.8563512860127958,
+          "max": 0.91221643499739,
+          "n": 5
+        },
+        "inducido": {
+          "media": 0.03544838959933259,
+          "desv": 0.0010125485947601498,
+          "min": 0.03443054600211326,
+          "max": 0.03728661499917507,
+          "n": 5
+        },
+        "censo": {
+          "media": 0.2784652571950573,
+          "desv": 0.002068147788831541,
+          "min": 0.27481200799229555,
+          "max": 0.28052952299185563,
+          "n": 5
+        },
+        "extremo": {
+          "media": 1.14944355339685,
+          "desv": 0.020384120445653964,
+          "min": 1.1366749149892712,
+          "max": 1.1899274820025312,
+          "n": 5
+        },
+        "calculo": {
+          "media": 0.2112563129980117,
+          "desv": 8.848710694313037e-05,
+          "min": 0.21112623800581787,
+          "max": 0.21140391800145153,
+          "n": 5
+        },
+        "caminos_h2d": {
+          "media": 0.0012960253981873393,
+          "desv": 0.00022107822269187025,
+          "min": 0.0011480299872346222,
+          "max": 0.0017333580035483465,
+          "n": 5
+        },
+        "caminos_kernel": {
+          "media": 0.018025825801305472,
+          "desv": 6.08567802747315e-05,
+          "min": 0.017928622997715138,
+          "max": 0.01809059399238322,
+          "n": 5
+        },
+        "caminos_d2h": {
+          "media": 0.020664009198662826,
+          "desv": 0.001603318669707386,
+          "min": 0.01836726799956523,
+          "max": 0.022552770999027416,
+          "n": 5
+        },
+        "caminos_total": {
+          "media": 0.03998586039815564,
+          "desv": 0.0014712349895885787,
+          "min": 0.03814200700435322,
+          "max": 0.041762417007703334,
+          "n": 5
+        },
+        "triangulos_h2d": {
+          "media": 0.0011948519997531549,
+          "desv": 0.00011669312558595192,
+          "min": 0.0010660789994290099,
+          "max": 0.0014119819970801473,
+          "n": 5
+        },
+        "triangulos_kernel": {
+          "media": 0.19323048719670624,
+          "desv": 6.121400048929886e-05,
+          "min": 0.19315267399360891,
+          "max": 0.193322270992212,
+          "n": 5
+        },
+        "triangulos_d2h": {
+          "media": 0.008605668001109734,
+          "desv": 0.0004767757003441509,
+          "min": 0.007906925995484926,
+          "max": 0.00920132000464946,
+          "n": 5
+        },
+        "triangulos_total": {
+          "media": 0.2030310071975691,
+          "desv": 0.00045509350626996643,
+          "min": 0.20223945498582907,
+          "max": 0.20353893299761694,
+          "n": 5
+        }
+      },
+      "calentamiento": {
+        "adaptador_s": 1.148481210009777,
+        "preproceso_cpu_s": 0.021763722994364798,
+        "carga_s": 0.0,
+        "preproceso_gpu_s": 0.09734807000495493,
+        "preparacion_s": 1.2675930030090967,
+        "inducido_s": 0.03160147200105712,
+        "censo_s": 0.27080475400725845,
+        "extremo_s": 1.5383977570163552,
+        "calculo_s": 0.21144088299479336
+      },
+      "exceso_jit_s": 0.3889542036195053,
+      "W": 14325877518,
+      "T": 621082120,
+      "config": {
+        "estrategia_caminos": "combinatorio",
+        "memoria_caminos": "global",
+        "bloque_caminos": 128,
+        "chunk": 64,
+        "estrategia_tri": "binaria",
+        "memoria_tri": "global",
+        "bloque_tri": 256,
+        "chunk_tri": 256
+      },
+      "lanzamientos": {
+        "caminos": 1,
+        "triangulos": 12
+      },
+      "adaptador": {
+        "n": 2400608,
+        "nnz": 123718024,
+        "reordenado": false,
+        "sin_copia": {
+          "offsets": true,
+          "indices": true,
+          "et_nodo": true,
+          "et_arista": true
+        },
+        "desordenadas": 0,
+        "repetidas": 0,
+        "lazos": 0,
+        "simetrico": true,
+        "lazos_quitados": 0,
+        "repetidas_quitadas": 0,
+        "aristas": 61859012,
+        "t_construccion_csr_s": 0.6758183979982277
+      },
+      "iguales_a_referencia": true,
+      "invariantes": true
+    },
+    "cugraph": {
+      "tiempos": {
+        "adaptador": {
+          "media": 0.78088708500145,
+          "desv": 0.028854063661729656,
+          "min": 0.7496388769941404,
+          "max": 0.8341851250152104,
+          "n": 5
+        },
+        "preproceso_cpu": {
+          "media": 0.018576294597005473,
+          "desv": 0.0007543535750853006,
+          "min": 0.01786948199151084,
+          "max": 0.01966454100329429,
+          "n": 5
+        },
+        "carga": {
+          "media": 0.0,
+          "desv": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5
+        },
+        "preproceso_gpu": {
+          "media": 0.09564815320190974,
+          "desv": 0.0011522320955748486,
+          "min": 0.09383170198998414,
+          "max": 0.0971562500053551,
+          "n": 5
+        },
+        "preparacion": {
+          "media": 0.8951115328003653,
+          "desv": 0.029035492926143575,
+          "min": 0.864109167989227,
+          "max": 0.9486109120189212,
+          "n": 5
+        },
+        "inducido": {
+          "media": 0.039654486600193196,
+          "desv": 0.0035078983100995447,
+          "min": 0.034528809002949856,
+          "max": 0.045489418000215665,
+          "n": 5
+        },
+        "censo": {
+          "media": 0.3713610460079508,
+          "desv": 0.07579166701261755,
+          "min": 0.2781153729883954,
+          "max": 0.4389316629967652,
+          "n": 5
+        },
+        "extremo": {
+          "media": 1.266472578808316,
+          "desv": 0.09829593358011467,
+          "min": 1.1432923760003177,
+          "max": 1.3875425750156865,
+          "n": 5
+        },
+        "calculo": {
+          "media": 0.3006589712022105,
+          "desv": 0.07544389838677251,
+          "min": 0.20813501998782158,
+          "max": 0.3632561520062154,
+          "n": 5
+        },
+        "caminos_h2d": {
+          "media": 0.0013654184032930062,
+          "desv": 0.00017848265239964103,
+          "min": 0.0011940980039071292,
+          "max": 0.001629293998121284,
+          "n": 5
+        },
+        "caminos_kernel": {
+          "media": 0.11039465340145398,
+          "desv": 0.07544820167702719,
+          "min": 0.017967863997910172,
+          "max": 0.1730263890058268,
+          "n": 5
+        },
+        "caminos_d2h": {
+          "media": 0.019307705402025022,
+          "desv": 0.0006101225723269681,
+          "min": 0.018599518996779807,
+          "max": 0.020405969000421464,
+          "n": 5
+        },
+        "caminos_total": {
+          "media": 0.131067777206772,
+          "desv": 0.07508165333179806,
+          "min": 0.038592033000895754,
+          "max": 0.19315438100602478,
+          "n": 5
+        },
+        "triangulos_h2d": {
+          "media": 0.0012900456000352277,
+          "desv": 0.00020063752859897566,
+          "min": 0.0010622059926390648,
+          "max": 0.001591384003404528,
+          "n": 5
+        },
+        "triangulos_kernel": {
+          "media": 0.19026431780075653,
+          "desv": 6.710140993113344e-05,
+          "min": 0.1901671559899114,
+          "max": 0.19037184500484727,
+          "n": 5
+        },
+        "triangulos_d2h": {
+          "media": 0.009084418800193816,
+          "desv": 0.0007440743838980824,
+          "min": 0.007980702997883782,
+          "max": 0.010283727999194525,
+          "n": 5
+        },
+        "triangulos_total": {
+          "media": 0.20063878220098558,
+          "desv": 0.000720563890452805,
+          "min": 0.1998519550106721,
+          "max": 0.20199155301088467,
+          "n": 5
+        }
+      },
+      "calentamiento": {
+        "adaptador_s": 1.2176987589919008,
+        "preproceso_cpu_s": 0.05118925300484989,
+        "carga_s": 0.0,
+        "preproceso_gpu_s": 0.0964501980051864,
+        "preparacion_s": 1.3653382100019371,
+        "inducido_s": 0.0348066759906942,
+        "censo_s": 0.4415754669753369,
+        "extremo_s": 1.806913676977274,
+        "calculo_s": 0.364648231989122
+      },
+      "exceso_jit_s": 0.540441098168958,
+      "W": 14325877518,
+      "T": 621082120,
+      "config": {
+        "estrategia_caminos": "combinatorio",
+        "memoria_caminos": "global",
+        "bloque_caminos": 128,
+        "chunk": 64,
+        "estrategia_tri": "binaria",
+        "memoria_tri": "global",
+        "bloque_tri": 256,
+        "chunk_tri": 256
+      },
+      "lanzamientos": {
+        "caminos": 1,
+        "triangulos": 12
+      },
+      "adaptador": {
+        "n": 2400608,
+        "nnz": 123718024,
+        "reordenado": false,
+        "sin_copia": {
+          "offsets": true,
+          "indices": true,
+          "et_nodo": true,
+          "et_arista": true
+        },
+        "desordenadas": 0,
+        "repetidas": 0,
+        "lazos": 0,
+        "simetrico": true,
+        "t_vista_s": 2.1952990209683776e-05,
+        "simetrizado": true,
+        "t_simetrizar_s": 0.6861782880005194,
+        "lazos_quitados": 0,
+        "repetidas_quitadas": 0,
+        "aristas": 61859012
+      },
+      "iguales_a_referencia": true,
+      "invariantes": true,
+      "vista_primera_llamada_s": 0.1363678549969336
+    },
+    "cugraph_dirigido": {
+      "tiempos": {
+        "adaptador": {
+          "media": 0.12182680939731654,
+          "desv": 0.002091749072230899,
+          "min": 0.1201109789981274,
+          "max": 0.12590406599338166,
+          "n": 5
+        },
+        "preproceso_cpu": {
+          "media": 0.019809538402478212,
+          "desv": 0.0029456565182010654,
+          "min": 0.017875960998935625,
+          "max": 0.02567363000707701,
+          "n": 5
+        },
+        "carga": {
+          "media": 0.0,
+          "desv": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5
+        },
+        "preproceso_gpu": {
+          "media": 0.09593838080472779,
+          "desv": 0.001623385483782128,
+          "min": 0.09459702100139111,
+          "max": 0.09910633500840049,
+          "n": 5
+        },
+        "preparacion": {
+          "media": 0.23757472860452253,
+          "desv": 0.006577651036715623,
+          "min": 0.2332611660094699,
+          "max": 0.25068403100885917,
+          "n": 5
+        },
+        "inducido": {
+          "media": 0.036548367998329924,
+          "desv": 0.001760100507427689,
+          "min": 0.03429089600103907,
+          "max": 0.03901903399673756,
+          "n": 5
+        },
+        "censo": {
+          "media": 0.2759771535842447,
+          "desv": 0.00264026598394237,
+          "min": 0.2729389070009347,
+          "max": 0.28007848098059185,
+          "n": 5
+        },
+        "extremo": {
+          "media": 0.5135518821887672,
+          "desv": 0.00873410156813471,
+          "min": 0.5074434950074647,
+          "max": 0.530762511989451,
+          "n": 5
+        },
+        "calculo": {
+          "media": 0.20774948520120234,
+          "desv": 9.124149215973858e-05,
+          "min": 0.20762656700389925,
+          "max": 0.20787283199024387,
+          "n": 5
+        },
+        "caminos_h2d": {
+          "media": 0.0014549901941791176,
+          "desv": 0.0005594467451936768,
+          "min": 0.0011367049883119762,
+          "max": 0.002572932993643917,
+          "n": 5
+        },
+        "caminos_kernel": {
+          "media": 0.01832674060424324,
+          "desv": 0.00010256101930526688,
+          "min": 0.018205569009296596,
+          "max": 0.01850844699947629,
+          "n": 5
+        },
+        "caminos_d2h": {
+          "media": 0.0202726355928462,
+          "desv": 0.0021676094706371118,
+          "min": 0.018537514988565817,
+          "max": 0.02430072099377867,
+          "n": 5
+        },
+        "caminos_total": {
+          "media": 0.04005436639126856,
+          "desv": 0.0027881907336363733,
+          "min": 0.0379257280001184,
+          "max": 0.04538210098689888,
+          "n": 5
+        },
+        "triangulos_h2d": {
+          "media": 0.0012994251999771222,
+          "desv": 8.483721685386147e-05,
+          "min": 0.0012241119984537363,
+          "max": 0.0014536079979734495,
+          "n": 5
+        },
+        "triangulos_kernel": {
+          "media": 0.1894227445969591,
+          "desv": 6.780433815850035e-05,
+          "min": 0.18936225099605508,
+          "max": 0.1895254789997125,
+          "n": 5
+        },
+        "triangulos_d2h": {
+          "media": 0.008652249397709966,
+          "desv": 0.0006644242506974703,
+          "min": 0.007960082992212847,
+          "max": 0.009812819000217132,
+          "n": 5
+        },
+        "triangulos_total": {
+          "media": 0.19937441919464619,
+          "desv": 0.000591852378111627,
+          "min": 0.19879332098935265,
+          "max": 0.2004054839926539,
+          "n": 5
+        }
+      },
+      "calentamiento": {
+        "adaptador_s": 0.4808171350014163,
+        "preproceso_cpu_s": 0.03697644599014893,
+        "carga_s": 0.0,
+        "preproceso_gpu_s": 0.09553955101000611,
+        "preparacion_s": 0.6133331320015714,
+        "inducido_s": 0.04184457600058522,
+        "censo_s": 0.29048657398379873,
+        "extremo_s": 0.9038197059853701,
+        "calculo_s": 0.20761246200709138
+      },
+      "exceso_jit_s": 0.39026782379660285,
+      "W": 14325877518,
+      "T": 621082120,
+      "config": {
+        "estrategia_caminos": "combinatorio",
+        "memoria_caminos": "global",
+        "bloque_caminos": 128,
+        "chunk": 64,
+        "estrategia_tri": "binaria",
+        "memoria_tri": "global",
+        "bloque_tri": 256,
+        "chunk_tri": 256
+      },
+      "lanzamientos": {
+        "caminos": 1,
+        "triangulos": 12
+      },
+      "adaptador": {
+        "n": 2400608,
+        "nnz": 123718024,
+        "reordenado": false,
+        "sin_copia": {
+          "offsets": false,
+          "indices": true,
+          "et_nodo": true,
+          "et_arista": false
+        },
+        "desordenadas": 0,
+        "repetidas": 0,
+        "lazos": 0,
+        "simetrico": true,
+        "t_vista_s": 2.2868000087328255e-05,
+        "simetrizado": false,
+        "t_simetrizar_s": 0.03238378500100225
+      },
+      "iguales_a_referencia": true,
+      "invariantes": true
+    }
+  },
+  "extra": {
+    "subida_tabla_aristas_s": 0.21741861499322113,
+    "aristas_tabla": 61859012,
+    "memoria_con_tabla": {
+      "libre_mb": null,
+      "total_mb": null
+    },
+    "construccion_cugraph_s": 1.540901970001869,
+    "memoria_antes_cugraph": {
+      "libre_mb": null,
+      "total_mb": null
+    },
+    "memoria_con_cugraph": {
+      "libre_mb": null,
+      "total_mb": null
+    },
+    "triangle_count_cugraph": {
+      "calentamiento_s": 2.7547275989927584,
+      "tiempos": {
+        "media": 2.6379168801999184,
+        "desv": 0.005935128547510106,
+        "min": 2.6317619729961734,
+        "max": 2.6473908920015674,
+        "n": 5
+      },
+      "suma_counts": 1863246360,
+      "coincide_con_T": true
+    },
+    "censo_sin_etiquetas": {
+      "error": "ValueError('La lista de adyacencia no es simétrica (grafo no dirigido con ambas direcciones)')"
+    },
+    "construccion_cugraph_dirigido_s": 1.0049957930023083,
+    "comparacion_cudf": {
+      "carga_host_s": 0.18522380880021955,
+      "adaptador_s": 0.7555230626050615,
+      "preparacion_host_s": 0.29944714620360174,
+      "preparacion_residente_s": 0.8709782962017926,
+      "censo_host_s": 0.27447330360300837,
+      "censo_residente_s": 0.2784652571950573,
+      "extremo_host_s": 0.5739204498066102,
+      "extremo_residente_s": 1.14944355339685,
+      "ahorro_extremo_s": -0.5755231035902397
+    },
+    "comparacion_cugraph": {
+      "carga_host_s": 0.18522380880021955,
+      "adaptador_s": 0.78088708500145,
+      "preparacion_host_s": 0.29944714620360174,
+      "preparacion_residente_s": 0.8951115328003653,
+      "censo_host_s": 0.27447330360300837,
+      "censo_residente_s": 0.3713610460079508,
+      "extremo_host_s": 0.5739204498066102,
+      "extremo_residente_s": 1.266472578808316,
+      "ahorro_extremo_s": -0.6925521290017058
+    },
+    "comparacion_cugraph_dirigido": {
+      "carga_host_s": 0.18522380880021955,
+      "adaptador_s": 0.12182680939731654,
+      "preparacion_host_s": 0.29944714620360174,
+      "preparacion_residente_s": 0.23757472860452253,
+      "censo_host_s": 0.27447330360300837,
+      "censo_residente_s": 0.2759771535842447,
+      "extremo_host_s": 0.5739204498066102,
+      "extremo_residente_s": 0.5135518821887672,
+      "ahorro_extremo_s": 0.06036856761784293
+    }
+  },
+  "memoria_final": {
+    "libre_mb": null,
+    "total_mb": null
+  }
+}

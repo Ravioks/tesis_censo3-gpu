@@ -1,0 +1,496 @@
+tipo,patron,no_inducido,inducido
+camino,C -[a]- B -[a]- D,18742639,16572755
+camino,D -[a]- B -[b]- D,18737328,16572203
+camino,D -[a]- B -[b]- B,18717391,16493076
+camino,D -[a]- B -[b]- A,18716828,16567110
+camino,B -[a]- B -[a]- D,18696737,16474290
+camino,C -[a]- B -[b]- D,18689955,16517808
+camino,C -[a]- B -[b]- B,18685345,16451423
+camino,C -[a]- B -[b]- A,18675241,16522290
+camino,A -[b]- B -[b]- B,18672989,16458730
+camino,B -[a]- B -[a]- C,18669004,16432949
+camino,B -[a]- B -[b]- B,18664961,16361479
+camino,B -[b]- B -[b]- D,18659347,16437508
+camino,A -[b]- B -[b]- D,18658261,16507725
+camino,B -[a]- B -[b]- D,18654120,16424759
+camino,D -[a]- B -[b]- C,18652064,16467662
+camino,B -[a]- B -[b]- A,18648158,16433668
+camino,C -[a]- B -[b]- C,18609512,16420694
+camino,B -[b]- B -[b]- C,18600005,16348745
+camino,C -[b]- B -[b]- D,18597863,16415105
+camino,A -[b]- B -[b]- C,18581401,16417288
+camino,B -[a]- B -[b]- C,18581217,16332240
+camino,A -[a]- B -[a]- D,18538572,16385210
+camino,A -[a]- B -[a]- C,18503393,16346672
+camino,A -[a]- B -[b]- D,18500688,16345061
+camino,D -[a]- B -[a]- E,18493057,16351655
+camino,A -[a]- B -[b]- B,18485882,16271399
+camino,A -[a]- B -[b]- A,18474139,16335099
+camino,A -[a]- B -[a]- B,18470279,16254249
+camino,E -[a]- B -[b]- B,18450873,16235349
+camino,C -[a]- B -[a]- E,18450032,16305097
+camino,D -[a]- B -[b]- E,18446800,16298336
+camino,E -[a]- B -[b]- A,18446754,16309367
+camino,E -[a]- B -[b]- D,18437209,16297930
+camino,B -[a]- B -[a]- E,18435216,16217633
+camino,A -[a]- B -[b]- C,18420369,16250482
+camino,B -[b]- B -[b]- E,18405385,16184509
+camino,C -[a]- B -[b]- E,18400721,16248813
+camino,D -[b]- B -[b]- E,18397373,16252559
+camino,A -[b]- B -[b]- E,18395401,16253626
+camino,B -[a]- B -[b]- E,18383937,16159860
+camino,E -[a]- B -[b]- C,18366502,16208704
+camino,C -[b]- B -[b]- E,18313291,16148423
+camino,A -[a]- B -[a]- E,18268885,16127951
+camino,A -[a]- B -[b]- E,18228336,16079731
+camino,E -[a]- B -[b]- E,18195330,16044941
+camino,D -[a]- D -[b]- D,18159389,16043245
+camino,C -[a]- D -[a]- D,18147883,16028924
+camino,D -[a]- A -[b]- D,18107238,16002970
+camino,B -[a]- D -[a]- D,18043757,15887714
+camino,C -[a]- D -[b]- D,18042422,15906677
+camino,D -[a]- D -[b]- C,18003176,15888435
+camino,D -[a]- D -[b]- A,17989896,15890575
+camino,D -[a]- D -[b]- B,17985576,15830609
+camino,C -[b]- A -[b]- D,17966183,15850109
+camino,D -[a]- D -[b]- E,17964800,15885417
+camino,C -[a]- A -[b]- D,17950471,15850561
+camino,D -[a]- A -[b]- C,17945768,15829718
+camino,B -[a]- D -[a]- C,17940373,15760749
+camino,C -[a]- A -[a]- D,17938445,15838757
+camino,B -[a]- D -[b]- D,17936633,15761985
+camino,A -[a]- D -[a]- D,17935549,15838380
+camino,B -[b]- A -[b]- D,17906717,15756406
+camino,B -[a]- A -[b]- D,17898943,15744879
+camino,D -[a]- A -[b]- B,17898528,15748585
+camino,B -[b]- D -[b]- D,17896063,15721597
+camino,C -[b]- D -[b]- D,17892439,15767124
+camino,B -[a]- A -[a]- D,17892228,15737303
+camino,C -[a]- D -[b]- B,17889056,15708892
+camino,C -[a]- D -[b]- C,17882498,15752272
+camino,C -[a]- D -[b]- A,17880599,15770105
+camino,A -[b]- D -[b]- D,17880338,15768657
+camino,C -[a]- D -[b]- E,17868947,15771131
+camino,D -[b]- D -[b]- E,17858635,15762627
+camino,D -[a]- D -[a]- E,17856247,15777928
+camino,A -[a]- A -[b]- D,17843954,15749229
+camino,A -[a]- D -[a]- C,17836484,15726014
+camino,A -[a]- D -[b]- D,17833337,15721194
+camino,A -[a]- A -[a]- D,17831977,15739990
+camino,A -[b]- A -[b]- D,17822732,15731926
+camino,D -[a]- A -[b]- A,17814671,15723397
+camino,C -[a]- A -[b]- C,17802111,15691596
+camino,B -[a]- D -[b]- B,17798789,15573639
+camino,B -[a]- D -[b]- C,17791017,15616355
+camino,B -[a]- D -[b]- A,17778622,15627231
+camino,B -[a]- D -[b]- E,17769090,15622036
+camino,B -[b]- A -[b]- C,17764593,15598437
+camino,C -[a]- A -[b]- B,17758301,15607393
+camino,B -[a]- A -[b]- C,17757720,15586647
+camino,C -[a]- D -[a]- E,17752137,15657381
+camino,B -[b]- D -[b]- C,17746174,15571433
+camino,A -[b]- D -[b]- C,17745909,15640419
+camino,E -[a]- D -[b]- D,17744650,15651696
+camino,B -[a]- A -[a]- C,17741028,15585493
+camino,A -[b]- D -[b]- B,17739669,15586685
+camino,A -[a]- D -[a]- B,17728107,15576418
+camino,A -[b]- D -[b]- E,17721267,15633102
+camino,B -[a]- A -[b]- B,17720067,15505572
+camino,B -[b]- D -[b]- E,17717638,15573197
+camino,C -[b]- D -[b]- E,17717323,15624880
+camino,A -[a]- D -[b]- C,17685174,15579906
+camino,A -[a]- A -[a]- C,17684435,15603874
+camino,A -[a]- A -[b]- C,17683330,15588487
+camino,A -[a]- D -[b]- B,17678718,15525539
+camino,E -[a]- A -[b]- D,17678484,15591648
+camino,A -[a]- D -[b]- A,17677050,15585885
+camino,A -[b]- A -[b]- C,17672141,15572898
+camino,A -[a]- D -[b]- E,17663713,15576704
+camino,D -[a]- A -[a]- E,17661345,15576098
+camino,B -[a]- D -[a]- E,17656259,15513447
+camino,C -[a]- A -[b]- A,17653358,15573769
+camino,A -[a]- A -[b]- B,17648327,15510912
+camino,D -[b]- A -[b]- E,17647642,15562879
+camino,A -[a]- A -[a]- B,17642567,15499282
+camino,D -[a]- A -[b]- E,17637184,15550045
+camino,A -[b]- A -[b]- B,17630861,15493116
+camino,B -[a]- A -[b]- A,17627910,15484983
+camino,E -[a]- D -[b]- C,17610450,15519668
+camino,E -[a]- D -[b]- A,17607798,15524364
+camino,E -[a]- D -[b]- B,17603920,15464268
+camino,E -[a]- D -[b]- E,17595405,15514837
+camino,A -[a]- A -[b]- A,17562540,15488540
+camino,A -[a]- D -[a]- E,17553331,15467954
+camino,E -[a]- A -[b]- C,17528320,15432605
+camino,C -[a]- A -[a]- E,17523523,15443415
+camino,C -[b]- A -[b]- E,17502439,15406756
+camino,B -[a]- A -[a]- E,17494295,15350508
+camino,E -[a]- A -[b]- B,17489833,15349257
+camino,C -[a]- A -[b]- E,17487289,15410590
+camino,B -[a]- A -[b]- E,17461431,15315679
+camino,B -[b]- A -[b]- E,17460623,15322037
+camino,A -[a]- A -[a]- E,17430318,15349331
+camino,E -[a]- A -[b]- A,17402684,15321415
+camino,A -[a]- A -[b]- E,17395082,15316997
+camino,A -[b]- A -[b]- E,17381046,15301461
+camino,E -[a]- A -[b]- E,17255323,15163293
+camino,D -[a]- C -[b]- D,15861413,13739277
+camino,D -[a]- C -[b]- B,15826570,13640278
+camino,C -[a]- C -[a]- D,15824456,13693905
+camino,B -[a]- C -[a]- D,15819050,13645554
+camino,D -[a]- C -[b]- C,15805351,13672748
+camino,C -[a]- C -[b]- D,15773705,13646648
+camino,B -[b]- C -[b]- D,15768901,13588033
+camino,D -[a]- C -[b]- A,15766959,13647845
+camino,B -[a]- C -[b]- D,15757665,13589130
+camino,C -[a]- C -[b]- B,15748402,13552722
+camino,B -[a]- C -[a]- C,15746143,13563717
+camino,A -[a]- C -[a]- D,15744943,13643093
+camino,B -[a]- C -[b]- B,15742108,13499737
+camino,C -[b]- C -[b]- D,15741437,13614282
+camino,C -[a]- C -[b]- C,15720934,13586068
+camino,B -[b]- C -[b]- C,15716848,13519986
+camino,A -[b]- C -[b]- D,15712286,13599276
+camino,B -[a]- C -[b]- C,15707289,13522475
+camino,D -[a]- E -[b]- D,15700770,13613945
+camino,A -[a]- C -[b]- D,15693276,13595528
+camino,C -[a]- C -[b]- A,15686050,13568471
+camino,A -[b]- C -[b]- B,15683604,13509766
+camino,B -[a]- C -[b]- A,15675542,13512151
+camino,A -[a]- C -[b]- B,15660579,13500417
+camino,A -[b]- C -[b]- C,15660360,13536162
+camino,A -[a]- C -[a]- C,15656959,13554970
+camino,C -[a]- E -[b]- D,15656907,13562471
+camino,D -[a]- C -[b]- E,15656190,13557325
+camino,A -[a]- C -[a]- B,15649198,13502917
+camino,C -[a]- E -[a]- D,15638641,13548409
+camino,A -[a]- C -[b]- C,15628005,13524497
+camino,C -[b]- E -[b]- D,15620192,13524369
+camino,D -[b]- C -[b]- E,15603652,13511388
+camino,D -[a]- E -[b]- C,15599750,13504444
+camino,A -[a]- C -[b]- A,15592676,13504522
+camino,B -[b]- E -[b]- D,15590503,13441543
+camino,B -[b]- C -[b]- E,15575521,13412671
+camino,C -[a]- C -[b]- E,15571816,13475962
+camino,B -[a]- C -[b]- E,15563905,13415270
+camino,C -[a]- E -[b]- C,15561973,13465415
+camino,B -[a]- E -[b]- D,15561624,13419089
+camino,D -[a]- E -[b]- B,15559855,13415537
+camino,C -[b]- C -[b]- E,15550662,13449812
+camino,D -[a]- C -[a]- E,15549316,13455609
+camino,A -[a]- E -[b]- D,15548822,13462427
+camino,A -[b]- E -[b]- D,15546125,13457346
+camino,B -[a]- E -[a]- D,15544126,13405980
+camino,C -[a]- E -[b]- B,15542500,13386205
+camino,A -[a]- E -[a]- D,15524417,13438729
+camino,B -[a]- E -[a]- C,15523346,13371617
+camino,A -[b]- C -[b]- E,15521518,13422719
+camino,D -[a]- E -[b]- A,15517386,13434263
+camino,E -[a]- C -[b]- D,15501957,13410996
+camino,B -[b]- E -[b]- C,15500642,13340161
+camino,A -[a]- C -[b]- E,15496412,13419644
+camino,A -[a]- E -[a]- C,15490170,13402197
+camino,C -[a]- E -[b]- A,15484979,13400314
+camino,B -[a]- E -[b]- C,15476192,13325188
+camino,C -[a]- C -[a]- E,15475630,13381752
+camino,E -[a]- C -[b]- B,15474483,13314667
+camino,B -[a]- C -[a]- E,15468549,13320341
+camino,B -[a]- E -[b]- B,15467363,13247464
+camino,A -[a]- E -[b]- C,15448965,13361115
+camino,A -[b]- E -[b]- C,15448959,13361242
+camino,E -[a]- C -[b]- C,15442304,13343844
+camino,A -[b]- E -[b]- B,15424551,13278174
+camino,A -[a]- E -[b]- B,15422513,13278510
+camino,E -[a]- C -[b]- A,15421350,13328751
+camino,A -[a]- E -[a]- B,15409873,13269513
+camino,B -[a]- E -[b]- A,15404937,13266976
+camino,E -[a]- E -[b]- D,15403135,13315167
+camino,D -[b]- E -[b]- E,15400369,13323471
+camino,A -[a]- C -[a]- E,15400032,13319993
+camino,D -[a]- E -[a]- E,15380363,13297305
+camino,A -[a]- E -[b]- A,15380127,13300063
+camino,D -[a]- E -[b]- E,15377570,13309094
+camino,C -[a]- E -[b]- E,15358888,13274502
+camino,C -[a]- E -[a]- E,15351416,13256842
+camino,E -[a]- C -[b]- E,15322246,13235188
+camino,C -[b]- E -[b]- E,15313318,13230162
+camino,E -[a]- E -[b]- C,15311257,13218521
+camino,B -[b]- E -[b]- E,15303828,13157995
+camino,E -[a]- E -[b]- B,15291939,13136175
+camino,B -[a]- E -[b]- E,15291591,13147018
+camino,B -[a]- E -[a]- E,15278259,13124967
+camino,A -[a]- E -[a]- E,15262608,13165017
+camino,A -[b]- E -[b]- E,15260433,13174636
+camino,A -[a]- E -[b]- E,15258586,13172701
+camino,E -[a]- E -[b]- A,15252054,13158223
+camino,E -[a]- E -[b]- E,15140132,13032136
+camino,D -[a]- B -[a]- D,9390062,8307279
+camino,C -[a]- B -[a]- C,9351123,8261912
+camino,D -[b]- B -[b]- D,9347870,8265716
+camino,B -[b]- B -[b]- B,9344757,8194108
+camino,A -[b]- B -[b]- A,9328025,8259965
+camino,B -[a]- B -[a]- B,9326166,8174610
+camino,C -[b]- B -[b]- C,9254756,8152894
+camino,A -[a]- B -[a]- A,9158853,8085267
+camino,D -[a]- D -[a]- D,9132366,8080013
+camino,E -[a]- B -[a]- E,9117445,8043707
+camino,E -[b]- B -[b]- E,9064306,7988702
+camino,D -[b]- A -[b]- D,9059327,8005960
+camino,D -[a]- A -[a]- D,9052751,8000229
+camino,D -[b]- D -[b]- D,9028008,7962728
+camino,C -[a]- D -[a]- C,9021221,7954757
+camino,B -[a]- D -[a]- B,8920997,7810191
+camino,C -[b]- A -[b]- C,8907628,7841997
+camino,C -[a]- A -[a]- C,8887979,7840488
+camino,C -[b]- D -[b]- C,8873975,7811982
+camino,B -[b]- D -[b]- B,8873345,7760320
+camino,B -[b]- A -[b]- B,8867199,7760072
+camino,A -[b]- D -[b]- A,8866742,7819559
+camino,B -[a]- A -[a]- B,8858651,7750642
+camino,E -[b]- D -[b]- E,8856687,7814538
+camino,A -[a]- D -[a]- A,8814697,7768649
+camino,A -[a]- A -[a]- A,8791765,7754273
+camino,A -[b]- A -[b]- A,8769339,7733904
+camino,E -[a]- D -[a]- E,8738567,7703084
+camino,E -[a]- A -[a]- E,8637957,7592234
+camino,E -[b]- A -[b]- E,8609684,7565885
+camino,D -[a]- C -[a]- D,7958350,6892066
+camino,D -[b]- C -[b]- D,7911338,6852378
+camino,B -[b]- C -[b]- B,7878326,6749393
+camino,C -[a]- C -[a]- C,7873159,6806461
+camino,B -[a]- C -[a]- B,7867783,6753980
+camino,D -[b]- E -[b]- D,7859059,6814776
+camino,C -[b]- C -[b]- C,7838527,6769660
+camino,D -[a]- E -[a]- D,7835313,6793089
+camino,A -[b]- C -[b]- A,7809148,6756182
+camino,C -[a]- E -[a]- C,7804987,6757097
+camino,A -[a]- C -[a]- A,7783050,6747052
+camino,C -[b]- E -[b]- C,7758600,6708527
+camino,B -[b]- E -[b]- B,7742006,6629479
+camino,B -[a]- E -[a]- B,7726579,6619975
+camino,E -[b]- C -[b]- E,7711963,6667546
+camino,A -[b]- E -[b]- A,7688944,6650141
+camino,A -[a]- E -[a]- A,7687864,6646768
+camino,E -[a]- C -[a]- E,7616348,6570397
+camino,E -[b]- E -[b]- E,7571333,6523558
+camino,E -[a]- E -[a]- E,7565962,6508569
+triangulo,B -[b]- C -[a]- B -[a]- B,1122141,1122141
+triangulo,B -[b]- B -[a]- C -[b]- B,1120230,1120230
+triangulo,B -[b]- D -[a]- B -[a]- B,1113955,1113955
+triangulo,B -[b]- E -[a]- B -[a]- B,1111291,1111291
+triangulo,B -[b]- B -[a]- D -[b]- B,1111195,1111195
+triangulo,B -[b]- B -[a]- E -[b]- B,1108608,1108608
+triangulo,A -[b]- B -[a]- B -[a]- A,1107998,1107998
+triangulo,B -[b]- A -[a]- B -[b]- B,1106497,1106497
+triangulo,C -[b]- B -[a]- C -[b]- C,1094598,1094598
+triangulo,B -[b]- C -[a]- C -[a]- B,1094220,1094220
+triangulo,B -[b]- C -[a]- D -[a]- B,1093207,1093207
+triangulo,B -[b]- C -[a]- D -[b]- B,1093085,1093085
+triangulo,C -[b]- B -[a]- D -[b]- C,1091195,1091195
+triangulo,B -[b]- C -[b]- D -[b]- B,1089673,1089673
+triangulo,C -[b]- A -[a]- B -[b]- C,1087379,1087379
+triangulo,B -[b]- D -[a]- C -[a]- B,1087079,1087079
+triangulo,D -[b]- B -[a]- D -[b]- D,1086562,1086562
+triangulo,A -[b]- B -[b]- C -[b]- A,1086459,1086459
+triangulo,B -[a]- C -[a]- D -[a]- B,1086417,1086417
+triangulo,D -[b]- B -[a]- C -[b]- D,1085068,1085068
+triangulo,A -[b]- C -[a]- B -[a]- A,1083694,1083694
+triangulo,C -[b]- D -[a]- B -[a]- C,1083467,1083467
+triangulo,B -[b]- C -[b]- E -[b]- B,1083458,1083458
+triangulo,B -[b]- C -[a]- A -[a]- B,1082508,1082508
+triangulo,B -[b]- C -[a]- E -[b]- B,1081410,1081410
+triangulo,A -[b]- B -[a]- C -[b]- A,1079697,1079697
+triangulo,C -[b]- B -[a]- E -[b]- C,1079392,1079392
+triangulo,B -[b]- D -[a]- D -[a]- B,1078563,1078563
+triangulo,B -[b]- C -[a]- E -[a]- B,1078406,1078406
+triangulo,B -[b]- D -[a]- A -[a]- B,1078163,1078163
+triangulo,B -[b]- E -[a]- E -[a]- B,1077870,1077870
+triangulo,B -[b]- A -[a]- C -[b]- B,1077654,1077654
+triangulo,D -[b]- A -[a]- B -[b]- D,1077464,1077464
+triangulo,E -[b]- B -[a]- C -[b]- E,1077023,1077023
+triangulo,A -[a]- B -[a]- D -[a]- A,1076762,1076762
+triangulo,A -[b]- D -[a]- B -[a]- A,1076600,1076600
+triangulo,E -[b]- A -[a]- B -[b]- E,1075619,1075619
+triangulo,A -[b]- B -[b]- D -[b]- A,1075520,1075520
+triangulo,E -[b]- B -[a]- D -[b]- E,1075367,1075367
+triangulo,B -[b]- A -[a]- D -[b]- B,1075016,1075016
+triangulo,A -[b]- B -[a]- D -[a]- A,1074927,1074927
+triangulo,B -[b]- E -[a]- C -[a]- B,1074885,1074885
+triangulo,A -[b]- B -[a]- D -[b]- A,1074791,1074791
+triangulo,B -[b]- D -[b]- E -[b]- B,1073593,1073593
+triangulo,B -[a]- C -[a]- E -[a]- B,1073323,1073323
+triangulo,A -[b]- B -[a]- C -[a]- A,1073254,1073254
+triangulo,B -[b]- E -[a]- D -[a]- B,1073097,1073097
+triangulo,A -[a]- B -[a]- C -[a]- A,1073027,1073027
+triangulo,B -[b]- E -[a]- A -[a]- B,1072986,1072986
+triangulo,E -[b]- B -[a]- E -[b]- E,1072519,1072519
+triangulo,D -[b]- E -[a]- B -[a]- D,1071687,1071687
+triangulo,C -[b]- E -[a]- B -[a]- C,1071612,1071612
+triangulo,B -[b]- D -[a]- E -[b]- B,1071221,1071221
+triangulo,B -[b]- A -[a]- E -[b]- B,1071017,1071017
+triangulo,D -[b]- B -[a]- E -[b]- D,1070848,1070848
+triangulo,A -[a]- B -[a]- E -[a]- A,1070801,1070801
+triangulo,A -[b]- B -[b]- E -[b]- A,1070758,1070758
+triangulo,A -[b]- E -[a]- B -[a]- A,1070133,1070133
+triangulo,A -[b]- A -[a]- B -[b]- A,1069835,1069835
+triangulo,B -[a]- D -[a]- E -[a]- B,1069715,1069715
+triangulo,A -[b]- B -[a]- E -[a]- A,1069559,1069559
+triangulo,A -[b]- B -[a]- A -[a]- A,1069205,1069205
+triangulo,B -[b]- D -[a]- E -[a]- B,1068431,1068431
+triangulo,A -[b]- B -[a]- E -[b]- A,1067828,1067828
+triangulo,C -[b]- D -[a]- C -[a]- C,1065295,1065295
+triangulo,D -[b]- C -[a]- D -[b]- D,1065033,1065033
+triangulo,C -[b]- C -[a]- D -[b]- C,1064931,1064931
+triangulo,A -[b]- C -[a]- D -[b]- A,1059667,1059667
+triangulo,A -[b]- C -[a]- D -[a]- A,1059447,1059447
+triangulo,C -[b]- D -[a]- D -[a]- C,1057103,1057103
+triangulo,C -[b]- A -[a]- D -[b]- C,1056603,1056603
+triangulo,A -[b]- C -[b]- D -[b]- A,1056407,1056407
+triangulo,C -[b]- A -[a]- C -[b]- C,1055890,1055890
+triangulo,D -[b]- A -[a]- D -[b]- D,1055081,1055081
+triangulo,A -[b]- C -[a]- C -[a]- A,1054625,1054625
+triangulo,A -[a]- C -[a]- D -[a]- A,1051023,1051023
+triangulo,A -[b]- D -[a]- C -[a]- A,1050827,1050827
+triangulo,E -[b]- C -[a]- D -[b]- E,1050103,1050103
+triangulo,C -[b]- A -[a]- E -[b]- C,1049491,1049491
+triangulo,C -[b]- C -[a]- E -[b]- C,1049322,1049322
+triangulo,A -[b]- C -[b]- E -[b]- A,1049308,1049308
+triangulo,A -[b]- D -[a]- D -[a]- A,1049187,1049187
+triangulo,D -[b]- A -[a]- C -[b]- D,1049083,1049083
+triangulo,A -[b]- E -[a]- E -[a]- A,1048989,1048989
+triangulo,C -[b]- E -[a]- D -[a]- C,1048762,1048762
+triangulo,C -[b]- D -[a]- A -[a]- C,1048665,1048665
+triangulo,D -[b]- E -[a]- C -[a]- D,1047713,1047713
+triangulo,D -[b]- D -[a]- E -[b]- D,1047416,1047416
+triangulo,C -[b]- E -[a]- C -[a]- C,1047236,1047236
+triangulo,D -[b]- C -[a]- E -[b]- D,1046723,1046723
+triangulo,C -[b]- D -[a]- E -[b]- C,1046544,1046544
+triangulo,A -[b]- C -[a]- E -[b]- A,1046375,1046375
+triangulo,A -[b]- C -[a]- E -[a]- A,1046224,1046224
+triangulo,C -[a]- D -[a]- E -[a]- C,1045994,1045994
+triangulo,C -[b]- E -[a]- E -[a]- C,1045976,1045976
+triangulo,A -[b]- D -[a]- A -[a]- A,1045891,1045891
+triangulo,C -[b]- D -[b]- E -[b]- C,1045720,1045720
+triangulo,A -[b]- A -[a]- D -[b]- A,1045274,1045274
+triangulo,A -[b]- A -[a]- C -[b]- A,1044625,1044625
+triangulo,E -[b]- A -[a]- D -[b]- E,1044533,1044533
+triangulo,A -[b]- D -[b]- E -[b]- A,1044246,1044246
+triangulo,C -[b]- D -[a]- E -[a]- C,1044238,1044238
+triangulo,D -[b]- A -[a]- E -[b]- D,1043919,1043919
+triangulo,A -[b]- C -[a]- A -[a]- A,1043529,1043529
+triangulo,E -[b]- A -[a]- E -[b]- E,1043041,1043041
+triangulo,A -[b]- D -[a]- E -[a]- A,1042917,1042917
+triangulo,D -[b]- E -[a]- E -[a]- D,1042812,1042812
+triangulo,A -[a]- D -[a]- E -[a]- A,1042771,1042771
+triangulo,A -[b]- E -[a]- D -[a]- A,1042606,1042606
+triangulo,D -[b]- E -[a]- A -[a]- D,1042476,1042476
+triangulo,A -[a]- C -[a]- E -[a]- A,1041749,1041749
+triangulo,E -[b]- C -[a]- E -[b]- E,1041082,1041082
+triangulo,A -[b]- D -[a]- E -[b]- A,1040517,1040517
+triangulo,A -[b]- A -[a]- E -[b]- A,1040215,1040215
+triangulo,A -[b]- E -[a]- A -[a]- A,1039849,1039849
+triangulo,D -[b]- E -[a]- D -[a]- D,1039409,1039409
+triangulo,E -[b]- A -[a]- C -[b]- E,1038409,1038409
+triangulo,C -[b]- E -[a]- A -[a]- C,1038359,1038359
+triangulo,A -[b]- E -[a]- C -[a]- A,1038290,1038290
+triangulo,E -[b]- D -[a]- E -[b]- E,1037756,1037756
+triangulo,B -[b]- B -[a]- B -[a]- B,576864,576864
+triangulo,B -[b]- B -[a]- B -[b]- B,574877,574877
+triangulo,B -[b]- B -[b]- C -[b]- B,565515,565515
+triangulo,C -[b]- B -[a]- B -[b]- C,563418,563418
+triangulo,D -[b]- B -[a]- B -[b]- D,557703,557703
+triangulo,B -[a]- B -[a]- C -[a]- B,556957,556957
+triangulo,B -[b]- B -[a]- C -[a]- B,556846,556846
+triangulo,B -[b]- B -[a]- D -[a]- B,556560,556560
+triangulo,E -[b]- B -[a]- B -[b]- E,556393,556393
+triangulo,B -[b]- B -[b]- E -[b]- B,556134,556134
+triangulo,B -[b]- B -[b]- D -[b]- B,555322,555322
+triangulo,B -[a]- B -[a]- D -[a]- B,554246,554246
+triangulo,A -[a]- B -[a]- B -[a]- A,554016,554016
+triangulo,B -[b]- B -[a]- A -[a]- B,553993,553993
+triangulo,A -[b]- B -[b]- B -[b]- A,553881,553881
+triangulo,B -[b]- B -[a]- E -[a]- B,553458,553458
+triangulo,A -[b]- B -[a]- B -[b]- A,553246,553246
+triangulo,B -[a]- B -[a]- E -[a]- B,553146,553146
+triangulo,B -[b]- C -[b]- C -[b]- B,551132,551132
+triangulo,B -[b]- C -[a]- C -[b]- B,550730,550730
+triangulo,C -[b]- C -[a]- B -[a]- C,545108,545108
+triangulo,B -[a]- C -[a]- C -[a]- B,544103,544103
+triangulo,D -[b]- D -[a]- B -[a]- D,544043,544043
+triangulo,B -[b]- D -[b]- D -[b]- B,543952,543952
+triangulo,B -[b]- E -[a]- E -[b]- B,538947,538947
+triangulo,B -[a]- D -[a]- D -[a]- B,538740,538740
+triangulo,B -[b]- D -[a]- D -[b]- B,538202,538202
+triangulo,B -[a]- E -[a]- E -[a]- B,537711,537711
+triangulo,A -[a]- A -[a]- B -[a]- A,537040,537040
+triangulo,B -[b]- E -[b]- E -[b]- B,536657,536657
+triangulo,A -[b]- A -[a]- B -[a]- A,536546,536546
+triangulo,E -[b]- E -[a]- B -[a]- E,536027,536027
+triangulo,D -[b]- D -[a]- C -[a]- D,535356,535356
+triangulo,A -[b]- C -[b]- C -[b]- A,534154,534154
+triangulo,B -[b]- A -[a]- A -[b]- B,534105,534105
+triangulo,A -[b]- A -[b]- B -[b]- A,533955,533955
+triangulo,C -[b]- C -[a]- C -[b]- C,533934,533934
+triangulo,C -[b]- C -[a]- D -[a]- C,533836,533836
+triangulo,C -[b]- C -[a]- C -[a]- C,533499,533499
+triangulo,C -[a]- C -[a]- D -[a]- C,532628,532628
+triangulo,A -[b]- C -[a]- C -[b]- A,531477,531477
+triangulo,C -[b]- C -[b]- D -[b]- C,531112,531112
+triangulo,C -[a]- D -[a]- D -[a]- C,530928,530928
+triangulo,D -[b]- C -[a]- C -[b]- D,530881,530881
+triangulo,D -[b]- D -[a]- D -[b]- D,530434,530434
+triangulo,C -[b]- D -[b]- D -[b]- C,530141,530141
+triangulo,C -[b]- D -[a]- D -[b]- C,528819,528819
+triangulo,D -[b]- D -[a]- A -[a]- D,528531,528531
+triangulo,E -[b]- E -[a]- E -[a]- E,528418,528418
+triangulo,A -[b]- D -[b]- D -[b]- A,528300,528300
+triangulo,D -[b]- D -[a]- D -[a]- D,527638,527638
+triangulo,A -[b]- A -[b]- C -[b]- A,527309,527309
+triangulo,C -[b]- C -[b]- E -[b]- C,525764,525764
+triangulo,C -[b]- A -[a]- A -[b]- C,525657,525657
+triangulo,E -[b]- E -[a]- E -[b]- E,525580,525580
+triangulo,A -[b]- D -[a]- D -[b]- A,525067,525067
+triangulo,C -[b]- C -[a]- E -[a]- C,524569,524569
+triangulo,D -[b]- A -[a]- A -[b]- D,524417,524417
+triangulo,E -[b]- C -[a]- C -[b]- E,524309,524309
+triangulo,A -[a]- E -[a]- E -[a]- A,524301,524301
+triangulo,C -[a]- E -[a]- E -[a]- C,524299,524299
+triangulo,D -[b]- D -[b]- E -[b]- D,524296,524296
+triangulo,A -[a]- D -[a]- D -[a]- A,523991,523991
+triangulo,C -[b]- C -[a]- A -[a]- C,523809,523809
+triangulo,A -[a]- C -[a]- C -[a]- A,523682,523682
+triangulo,C -[b]- E -[a]- E -[b]- C,523380,523380
+triangulo,C -[a]- C -[a]- E -[a]- C,523321,523321
+triangulo,A -[a]- A -[a]- D -[a]- A,523048,523048
+triangulo,A -[b]- A -[a]- D -[a]- A,523000,523000
+triangulo,D -[b]- D -[a]- E -[a]- D,522769,522769
+triangulo,A -[b]- A -[b]- D -[b]- A,522766,522766
+triangulo,D -[b]- E -[a]- E -[b]- D,522578,522578
+triangulo,A -[b]- E -[a]- E -[b]- A,522421,522421
+triangulo,E -[b]- E -[a]- C -[a]- E,521652,521652
+triangulo,E -[b]- E -[a]- A -[a]- E,521422,521422
+triangulo,A -[b]- E -[b]- E -[b]- A,521378,521378
+triangulo,C -[b]- E -[b]- E -[b]- C,521037,521037
+triangulo,A -[a]- A -[a]- E -[a]- A,520569,520569
+triangulo,A -[b]- A -[a]- E -[a]- A,520527,520527
+triangulo,D -[a]- E -[a]- E -[a]- D,520123,520123
+triangulo,E -[b]- D -[a]- D -[b]- E,519987,519987
+triangulo,A -[b]- A -[b]- E -[b]- A,519685,519685
+triangulo,D -[b]- E -[b]- E -[b]- D,519571,519571
+triangulo,D -[a]- D -[a]- E -[a]- D,519455,519455
+triangulo,E -[b]- A -[a]- A -[b]- E,519118,519118
+triangulo,A -[b]- A -[a]- A -[b]- A,518649,518649
+triangulo,A -[a]- A -[a]- C -[a]- A,518516,518516
+triangulo,A -[b]- A -[a]- A -[a]- A,518351,518351
+triangulo,A -[b]- A -[a]- C -[a]- A,517482,517482
+triangulo,E -[b]- E -[a]- D -[a]- E,515360,515360
+triangulo,B -[b]- B -[b]- B -[b]- B,191924,191924
+triangulo,B -[a]- B -[a]- B -[a]- B,191564,191564
+triangulo,C -[b]- C -[b]- C -[b]- C,178311,178311
+triangulo,D -[b]- D -[b]- D -[b]- D,178282,178282
+triangulo,C -[a]- C -[a]- C -[a]- C,177733,177733
+triangulo,E -[a]- E -[a]- E -[a]- E,176325,176325
+triangulo,D -[a]- D -[a]- D -[a]- D,174905,174905
+triangulo,E -[b]- E -[b]- E -[b]- E,174065,174065
+triangulo,A -[a]- A -[a]- A -[a]- A,173047,173047
+triangulo,A -[b]- A -[b]- A -[b]- A,172262,172262

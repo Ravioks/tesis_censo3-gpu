@@ -1,0 +1,15 @@
+tipo,patron,no_inducido,inducido
+camino,paper -[has_topic]- field_of_study -[has_topic]- paper,333668762584,333648460008
+camino,author -[writes]- paper -[writes]- author,3688096840,3688096840
+camino,author -[affiliated_with]- institution -[affiliated_with]- author,1488719241,1488719241
+camino,paper -[writes]- author -[writes]- paper,426419255,413710393
+camino,paper -[cites]- paper -[cites]- paper,301114424,272064626
+camino,paper -[cites]- paper -[writes]- author,208797060,183379336
+camino,paper -[cites]- paper -[has_topic]- field_of_study,111224187,70619035
+camino,field_of_study -[has_topic]- paper -[writes]- author,72848895,72848895
+camino,field_of_study -[has_topic]- paper -[has_topic]- field_of_study,35393753,35393753
+camino,institution -[affiliated_with]- author -[writes]- paper,13435193,13435193
+camino,institution -[affiliated_with]- author -[affiliated_with]- institution,365918,365918
+triangulo,field_of_study -[has_topic]- paper -[cites]- paper -[has_topic]- field_of_study,20302576,20302576
+triangulo,author -[writes]- paper -[cites]- paper -[writes]- author,12708862,12708862
+triangulo,paper -[cites]- paper -[cites]- paper -[cites]- paper,9683266,9683266

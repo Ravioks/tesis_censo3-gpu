@@ -1,0 +1,6 @@
+com-LiveJournal: n=3,997,962 m=34,681,189 L=5 E=2
+Propio GPU sin etiquetas: censo 58.020 ms, kernels 56.028 ms (binaria, memorias global/global)
+Propio GPU etiquetado:    censo 73.807 ms, kernels 70.298 ms
+Propio CPU compilada sin etiquetas: censo 2.812 s
+G2Miner GPU: 58.636 ms | correcto: True | G2Miner / propio: 1.05x (kernels), 1.01x (censo)
+G2Miner CPU (6 hilos): 1.255 s | correcto: True | G2Miner / propio: 0.45x

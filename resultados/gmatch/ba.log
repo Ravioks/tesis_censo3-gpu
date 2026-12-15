@@ -1,0 +1,8 @@
+ba_np_n1000000_k8_L3_E2: n=1,000,000 m=7,999,103 L=3, sin etiquetas de arista | 28 patrones = 28 consultas a gMatch
+Censo propio (gpu): 11.878 ms, kernels 10.340 ms
+  10/28 consultas
+  20/28 consultas
+  28/28 consultas
+gMatch, suma de 28 consultas: procesamiento 122.274 ms (GPU 113.093 ms), con carga y filtrado 832.197 ms, pared 13.205 s
+Patrones distintos del censo propio: 0 | consultas fallidas: 0
+gMatch / propio: 10.3x (procesamiento vs censo), 189.1x (pared vs extremo a extremo)

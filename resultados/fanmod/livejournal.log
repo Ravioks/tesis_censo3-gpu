@@ -1,0 +1,5 @@
+com-LiveJournal: n=3,997,962 m=34,681,189 L=5 E=2 | subgrafos inducidos W-2T = 3,900,127,935
+Censo propio (gpu): 69.761 ms
+CPU compilada (njit_1): 11.752 s
+CPU compilada (njit_todos): 2.879 s
+FANMOD: enumeración 2680.920 s, pared 2878.598 s | idéntico al censo propio: True | aceleración (enumeración / censo propio): 38430.2x

@@ -1,0 +1,11 @@
+ogbn-mag: n=1,939,743 m=21,091,072 L=4, sin etiquetas de arista | 60 patrones = 60 consultas a gMatch
+Censo propio (gpu): 137.754 ms, kernels 135.426 ms
+  10/60 consultas
+  20/60 consultas
+  30/60 consultas
+  40/60 consultas
+  50/60 consultas
+  60/60 consultas
+gMatch, suma de 60 consultas: procesamiento 10.900 s (GPU 10.884 s), con carga y filtrado 14.803 s, pared 63.836 s
+Patrones distintos del censo propio: 0 | consultas fallidas: 0
+gMatch / propio: 79.1x (procesamiento vs censo), 137.1x (pared vs extremo a extremo)

@@ -1,0 +1,49 @@
+{
+  "grafo": "ba_np_n1000000_k8_L3_E2",
+  "n": 1000000,
+  "m": 7999103,
+  "L": 3,
+  "E": 2,
+  "t_carga_s": 10.611025839000831,
+  "propio": {
+    "censo_s": 0.017156615800013243,
+    "censo_sd_s": 0.0005908956897925813,
+    "extremo_s": 0.07542866419953498,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "shared",
+      "bloque_caminos": 256,
+      "chunk": 64,
+      "estrategia_tri": "arista",
+      "memoria_tri": "shared",
+      "bloque_tri": 256,
+      "chunk_tri": 256
+    },
+    "dispositivo": "gpu"
+  },
+  "W": 525912965,
+  "T": 30899,
+  "subgrafos_inducidos": 525851167,
+  "njit_1": {
+    "censo_s": 1.2513191159996495,
+    "censo_sd_s": 0.0
+  },
+  "njit_todos": {
+    "censo_s": 0.2881037051998646,
+    "censo_sd_s": 0.01804417480281369
+  },
+  "t_exportar_s": 13.604982073999963,
+  "fanmod": {
+    "enumeracion_s": 341.403,
+    "pared_s": 370.7012648159998,
+    "timeout": false,
+    "dif_inducidos": 0,
+    "dif_triangulos": 0,
+    "identico": true,
+    "patrones": [
+      63,
+      56
+    ]
+  },
+  "aceleracion_vs_fanmod": 19899.204130906546
+}

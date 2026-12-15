@@ -17,7 +17,7 @@ NOMBRES = {
     "ba_np_n1000000_k8_L3_E2": "BA",
     "aleatorio_np_n100000_m5000000_L3_E2": "ER",
     "completo_np_n1000_L3_E2": "$K_{1000}$",
-    "com-LiveJournal": "LiveJournal",
+    "com-LiveJournal": "com-LiveJournal",
     "ogbn-mag": "ogbn-mag",
     "ogbn-products": "ogbn-products",
 }
@@ -186,9 +186,9 @@ def mejores_por_celda(filas, parte):
             continue
         clave = (f["estrategia"], f["memoria"])
         if f.get("omitida"):
-            celdas.setdefault(clave, None)
+            celdas.setdefault(clave, "guarda" if "hilo" in f["omitida"] else "memoria")
             continue
-        if f.get("correcto") and (celdas.get(clave) is None or f["t_total_s"] < celdas[clave]):
+        if f.get("correcto") and (not isinstance(celdas.get(clave), float) or f["t_total_s"] < celdas[clave]):
             celdas[clave] = f["t_total_s"]
     return celdas
 
@@ -203,28 +203,33 @@ def figura_heatmap(plt, barr, carpeta, generados):
     for ax, parte, titulo in zip(ejes, ("caminos", "triangulos"), ("(a) Paths", "(b) Triangles")):
         filas_e = ESTRATEGIAS[parte]
         matriz = np.full((len(filas_e), 3 * len(orden)), np.nan)
-        omitidas = np.zeros_like(matriz, dtype=bool)
+        omitidas = np.full(matriz.shape, "", dtype=object)
+        mejores = []
         for j, g in enumerate(orden):
             celdas = mejores_por_celda(barr[g]["filas"], parte)
-            validos = [v for v in celdas.values() if v]
+            validos = [v for v in celdas.values() if isinstance(v, float)]
             minimo = min(validos) if validos else None
             for i, e in enumerate(filas_e):
                 for k, mem in enumerate(MEMORIAS):
                     v = celdas.get((e, mem), "ausente")
-                    if v is None:
-                        omitidas[i, 3 * j + k] = True
-                    elif v != "ausente":
+                    if v in ("guarda", "memoria"):
+                        omitidas[i, 3 * j + k] = v
+                    elif isinstance(v, float):
                         matriz[i, 3 * j + k] = v / minimo
+                        if v == minimo:
+                            mejores.append((i, 3 * j + k))
         ax.imshow(np.ma.masked_invalid(matriz), cmap=cmap, norm=norm, aspect="auto")
         for i in range(matriz.shape[0]):
             for c in range(matriz.shape[1]):
                 if omitidas[i, c]:
-                    ax.add_patch(plt.Rectangle((c - 0.5, i - 0.5), 1, 1, facecolor="#f0efec", edgecolor=BASE, hatch="////",
-                                               linewidth=0))
+                    ax.add_patch(plt.Rectangle((c - 0.5, i - 0.5), 1, 1, facecolor="#f0efec", edgecolor=BASE,
+                                               hatch="////" if omitidas[i, c] == "memoria" else "xxxx", linewidth=0))
                 elif not np.isnan(matriz[i, c]):
                     v = matriz[i, c]
                     ax.text(c, i, "1" if v < 1.05 else (f"{v:.1f}" if v < 10 else f"{v:.0f}"), ha="center", va="center",
                             fontsize=5, color="#ffffff" if v >= 8 else TINTA)
+        for i, c in mejores:
+            ax.add_patch(plt.Rectangle((c - 0.44, i - 0.42), 0.88, 0.84, fill=False, edgecolor=TINTA, linewidth=0.9))
         for j in range(1, len(orden)):
             ax.axvline(3 * j - 0.5, color=SUPERFICIE, linewidth=2.5)
         ax.set_yticks(range(len(filas_e)), [NOMBRE_ESTRATEGIA[e] for e in filas_e])
@@ -233,7 +238,7 @@ def figura_heatmap(plt, barr, carpeta, generados):
         for lado in ("left", "bottom"):
             ax.spines[lado].set_visible(False)
         for j, g in enumerate(orden):
-            ax.text(3 * j + 1, -0.75, NOMBRES[g], ha="center", va="bottom", fontsize=6.5, color=TINTA)
+            ax.text(3 * j + 1, -0.75, NOMBRES[g], ha="center", va="bottom", fontsize=6.0, color=TINTA)
         ax.set_title(titulo, loc="left", pad=16, x=-0.13)
     guardar(fig, carpeta, "fig_heatmap", generados)
     plt.close(fig)
@@ -296,8 +301,8 @@ def figura_cpu_gpu(plt, reales, carpeta, generados):
 
 
 def figura_fases(plt, fases, carpeta, generados):
-    partes = [("cpu", "CPU preparation", NARANJA), ("carga", "Graph load (H2D)", VIOLETA),
-              ("gpu", "GPU preparation", AQUA), ("censo", "Census", AZUL)]
+    partes = [("cpu", "CPU preprocessing", NARANJA), ("carga", "Load to GPU", VIOLETA),
+              ("gpu", "GPU preprocessing", AQUA), ("censo", "Census", AZUL)]
     orden = [g for g in REALES if g in fases and {"gpu", "cpu"} <= set(fases[g])]
     fig, ejes = plt.subplots(len(orden), 1, figsize=(ANCHO, 0.62 * len(orden) + 0.45))
     ejes = np.atleast_1d(ejes)
@@ -341,11 +346,11 @@ def series_escalabilidad(sesiones):
 def figura_escalabilidad(plt, sesiones, carpeta, generados):
     datos = series_escalabilidad(sesiones)
     paneles = [("tamano", "aristas", "(a) BA: size", "Edges $m$"), ("densidad", "aristas", "(b) ER: density", "Edges $m$"),
-               ("etiquetas", "P", "(c) BA: label alphabet", "Path codes $P$")]
+               ("etiquetas", "P", "(c) BA: label alphabet", "Labels $L\\times E$")]
     curvas = [("cpu_censo_s", "CPU 6 thr.", NARANJA, "s", "-"), ("gpu_censo_s", "GPU census", AZUL, "o", "-"),
               ("gpu_calculo_s", "GPU kernels", AQUA, "^", "--")]
-    fig, ejes = plt.subplots(1, 3, figsize=(ANCHO, 1.85))
-    from matplotlib.ticker import LogLocator, NullFormatter
+    fig, ejes = plt.subplots(1, 3, figsize=(ANCHO, 1.95), sharey=True)
+    from matplotlib.ticker import FixedLocator, LogLocator, NullFormatter, NullLocator
 
     for ax, (serie, eje_x, titulo, nombre_x) in zip(ejes, paneles):
         if serie not in datos:
@@ -354,8 +359,6 @@ def figura_escalabilidad(plt, sesiones, carpeta, generados):
         puntos = [datos[serie][i] for i in sorted(datos[serie])]
         xs = [p[0][1][eje_x] for p in puntos]
         for clave, nombre, color, marca, linea in curvas:
-            if clave == "gpu_calculo_s" and serie != "etiquetas":
-                continue
             med = [statistics.median(q[1][clave] for q in p) for p in puntos]
             bajo = [med[i] - min(q[1][clave] for q in p) for i, p in enumerate(puntos)]
             alto = [max(q[1][clave] for q in p) - med[i] for i, p in enumerate(puntos)]
@@ -364,7 +367,13 @@ def figura_escalabilidad(plt, sesiones, carpeta, generados):
         ax.set_xscale("log")
         ax.set_yscale("log")
         if eje_x == "P":
-            ax.set_xticks([1, 1e2, 1e4, 1e6])
+            ax.set_xticks(xs, [f"{p[0][1]['L']}$\\times${p[0][1]['E']}" for p in puntos], rotation=40, ha="right",
+                          rotation_mode="anchor", fontsize=5.5)
+            ax.xaxis.set_minor_locator(NullLocator())
+        elif serie == "densidad":
+            ax.xaxis.set_major_locator(FixedLocator(xs))
+            ax.set_xticklabels([f"{x / 1e6:g}M" for x in xs])
+            ax.xaxis.set_minor_locator(NullLocator())
         else:
             ax.xaxis.set_major_locator(LogLocator(base=10, numticks=8))
         ax.xaxis.set_minor_formatter(NullFormatter())
@@ -391,10 +400,9 @@ def figura_distribucion(plt, res, carpeta, generados):
                 continue
             v = np.sort(np.array(pat[tipo], dtype=np.float64))[::-1]
             rango = np.arange(1, len(v) + 1)
-            cada = max(1, len(v) // 400)
+            marcas_log = sorted(set(np.unique(np.geomspace(1, len(v), 10).round().astype(int) - 1).tolist()))
             ax.plot(rango, 100 * v / v.sum(), color=colores[g], linewidth=1.2, marker=marcas[g], markersize=2.8,
-                    markevery=slice(0, None, max(1, len(v) // 12)) if cada > 1 or len(v) > 30 else None,
-                    label=f"{NOMBRES[g]} ({len(v):,} patterns)")
+                    markevery=marcas_log if len(v) > 12 else None, label=f"{NOMBRES[g]} ({len(v):,} patterns)")
         ax.set_xscale("log")
         ax.set_yscale("log")
         grilla(ax, "both")
@@ -405,6 +413,35 @@ def figura_distribucion(plt, res, carpeta, generados):
     fig.tight_layout(w_pad=0.8)
     guardar(fig, carpeta, "fig_distribution", generados)
     plt.close(fig)
+
+
+CONFIG_DEFECTO = {"caminos": "entrada", "triangulos": "arista"}
+
+
+def tiempo_defecto(filas, parte, estrategia, bloque=256):
+    for mem in ("shared", "global", "hash"):
+        f = [x for x in filas if x["parte"] == parte and x["estrategia"] == estrategia and x["memoria"] == mem
+             and x["bloque"] == bloque]
+        if f and not f[0].get("omitida") and f[0].get("correcto"):
+            return f[0]["t_total_s"]
+    return None
+
+
+def cifras_defecto(barr):
+    m = {}
+    for g, b in barr.items():
+        p = MACROS.get(g)
+        if not p:
+            continue
+        F = b["filas"]
+        mejor = sum(min(f["t_total_s"] for f in F if f["parte"] == parte and f.get("correcto") and not f.get("omitida"))
+                    for parte in ("caminos", "triangulos"))
+        tri = tiempo_defecto(F, "triangulos", CONFIG_DEFECTO["triangulos"])
+        defecto = tiempo_defecto(F, "caminos", CONFIG_DEFECTO["caminos"]) + tri
+        comb = tiempo_defecto(F, "caminos", "combinatorio") + tri
+        m[f"{p}DefRatio"] = veces(defecto / mejor).replace("×", "$\\times$")
+        m[f"{p}DefCombRatio"] = veces(comb / mejor).replace("×", "$\\times$")
+    return m
 
 
 def entero(x):
@@ -550,6 +587,7 @@ def main():
     commits = {r.get("commit") for r in reales.values()} | {b.get("commit") for b in barr.values()}
     commits |= {c for _, c, _ in sesiones}
     escribir_cifras(m, os.path.join(a.salida, "cifras.tex"), commits)
+    escribir_cifras(cifras_defecto(barr), os.path.join(a.salida, "cifras_defecto.tex"), commits)
     print(f"Grafos reales: {', '.join(reales)} | barridos: {len(barr)} | fases: {', '.join(fases)} | "
           f"sesiones de escalabilidad: {', '.join(n for n, _, _ in sesiones)}")
     print(f"Figuras: {', '.join(generados)} | cifras: {len(m)} macros")

@@ -1,0 +1,5 @@
+ba_np_n1000000_k8_L3_E2: n=1,000,000 m=7,999,103 L=3 E=2 | subgrafos inducidos W-2T = 525,851,167
+Censo propio (gpu): 17.157 ms
+CPU compilada (njit_1): 1.251 s
+CPU compilada (njit_todos): 288.104 ms
+FANMOD: enumeración 341.403 s, pared 370.701 s | idéntico al censo propio: True | aceleración (enumeración / censo propio): 19899.2x

@@ -1,0 +1,77 @@
+diff --git a/main.cpp b/main.cpp
+index 481c0e5..d775bd1 100644
+--- a/main.cpp
++++ b/main.cpp
+@@ -49,6 +49,9 @@ int main(int argc, char** argv){
+       ("directed,d", "the graph input is directed")
+       ("motif_size,s", po::value<int>(), "the size of the searched motifs. default = 4")
+       ("rnd_nets,r", po::value<int>(), "the amount of random nets to compare the motif frequency. default = 1000")
++      ("vertex_colors", "input lines carry vertex colors (u v cu cv [ce])")
++      ("edge_colors", "input lines carry edge colors (u v [cu cv] ce)")
++      ("no_tree_estimate", "skip the random tree-size estimate")
+   ;
+ 
+   po::variables_map vm;
+@@ -85,6 +88,9 @@ int main(int argc, char** argv){
+ 
+     if(vm.count("directed"))
+       directed = true;
++    if(vm.count("vertex_colors")) { has_vertex_colors = true; vertex_color_matters = true; }
++    if(vm.count("edge_colors")) { has_edge_colors = true; edge_color_matters = true; }
++    if(vm.count("no_tree_estimate")) TREESMPLS = 0;
+     if(vm.count("motif_size"))
+       G_N = vm["motif_size"].as<int>();
+     if(vm.count("rnd_nets"))
+diff --git a/nautyinit.h b/nautyinit.h
+index eec7ccb..b9e893f 100644
+--- a/nautyinit.h
++++ b/nautyinit.h
+@@ -1,11 +1,8 @@
+ #ifndef NAUTY_H
+ #define NAUTY_H
+-
+ #define MAXN 64
+-
+ extern "C" {
+-   #include "nauty/nauty27r3/nauty.h"
+-   #include "nauty/nauty27r3/nautinv.h"
++   #include <nauty/nauty.h>
++   #include <nauty/nautinv.h>
+ }
+-
+ #endif
+diff --git a/output.cpp b/output.cpp
+index 3d1614c..f9abe58 100644
+--- a/output.cpp
++++ b/output.cpp
+@@ -64,7 +64,7 @@ pretty_output(const bool textout, hash_map < graphcode64, uint64* > & res_graphs
+         if (gr.id > max_ID) max_ID = gr.id;
+ 
+         // Calculate frequency in the original graph
+-		gr.freq = ((double) (iter->second)[0] / (double) count_subgr[0]);
++		gr.count = (iter->second)[0]; gr.freq = ((double) (iter->second)[0] / (double) count_subgr[0]);
+         if (gr.freq > 0) { // NEW: Only if original freq > 0, write the graph to results!
+             concentration[0] = gr.freq;
+             if (num_r_nets > 0) { // at least one random network was sampled
+@@ -158,7 +158,7 @@ pretty_output(const bool textout, hash_map < graphcode64, uint64* > & res_graphs
+                 }
+                 outfile << endl;
+             } else {
+-                outfile << ',' << iter->freq*100 << '%';
++                outfile << ',' << iter->count;
+                 if (num_r_nets > 0){ // Only if random nets have been sampled
+                     outfile << ',' << iter->rand_mean*100 << '%' << ',';
+                     if (std::isnan(iter->rand_sd))
+diff --git a/output.hpp b/output.hpp
+index 4957ab7..2627cb6 100644
+--- a/output.hpp
++++ b/output.hpp
+@@ -14,7 +14,7 @@
+ 
+ struct subgr_res {
+     graphcode64 id;
+-    double freq;
++    unsigned long long count; double freq;
+     double rand_mean;
+     double rand_sd;
+     double p_value;

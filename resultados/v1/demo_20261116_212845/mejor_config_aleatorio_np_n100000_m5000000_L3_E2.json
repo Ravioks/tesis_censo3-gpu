@@ -1,0 +1,14 @@
+{
+  "config": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "global",
+    "bloque_caminos": 128,
+    "chunk": 64,
+    "estrategia_tri": "arista",
+    "memoria_tri": "hash",
+    "bloque_tri": 256,
+    "chunk_tri": 256
+  },
+  "grafo": "aleatorio_np_n100000_m5000000_L3_E2",
+  "criterio": "total"
+}

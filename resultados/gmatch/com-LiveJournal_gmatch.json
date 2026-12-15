@@ -1,0 +1,1689 @@
+{
+  "grafo": "com-LiveJournal",
+  "n": 3997962,
+  "m": 34681189,
+  "L": 5,
+  "E_original": 2,
+  "E": 1,
+  "consultas": 110,
+  "propio": {
+    "censo_s": 0.08034907359906356,
+    "censo_sd_s": 0.0035863857888827136,
+    "kernels_s": 0.07813610079938371,
+    "extremo_s": 0.2962372763970052,
+    "config": {
+      "estrategia_caminos": "combinatorio",
+      "memoria_caminos": "shared",
+      "bloque_caminos": 256,
+      "chunk": 64,
+      "estrategia_tri": "binaria",
+      "memoria_tri": "global",
+      "bloque_tri": 256,
+      "chunk_tri": 256
+    },
+    "dispositivo": "gpu"
+  },
+  "filas": [
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        0,
+        0
+      ],
+      "propio": 35123644,
+      "gmatch": 35123644,
+      "proc_kernel_ms": 9.626389666666666,
+      "proc_host_ms": 10.150554333333332,
+      "transf_host_ms": 100.09909799999998,
+      "pared_s": 1.3829568579997915,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        0,
+        1
+      ],
+      "propio": 70549665,
+      "gmatch": 70549665,
+      "proc_kernel_ms": 11.360565333333334,
+      "proc_host_ms": 11.991157999999999,
+      "transf_host_ms": 95.53984333333334,
+      "pared_s": 1.1168360289999935,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        0,
+        2
+      ],
+      "propio": 70693264,
+      "gmatch": 70693264,
+      "proc_kernel_ms": 11.332650666666666,
+      "proc_host_ms": 11.994326333333333,
+      "transf_host_ms": 94.235817,
+      "pared_s": 1.133365259999967,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        0,
+        3
+      ],
+      "propio": 71313334,
+      "gmatch": 71313334,
+      "proc_kernel_ms": 11.295338000000001,
+      "proc_host_ms": 12.027642333333333,
+      "transf_host_ms": 93.973185,
+      "pared_s": 1.1345304060002188,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        0,
+        4
+      ],
+      "propio": 69609130,
+      "gmatch": 69609130,
+      "proc_kernel_ms": 11.372821333333334,
+      "proc_host_ms": 12.135693333333334,
+      "transf_host_ms": 94.32442233333335,
+      "pared_s": 1.18996242199925,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        1,
+        1
+      ],
+      "propio": 35445917,
+      "gmatch": 35445917,
+      "proc_kernel_ms": 9.608906666666664,
+      "proc_host_ms": 10.310137333333333,
+      "transf_host_ms": 100.91892733333333,
+      "pared_s": 1.1309236806670622,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        1,
+        2
+      ],
+      "propio": 71021642,
+      "gmatch": 71021642,
+      "proc_kernel_ms": 11.441472,
+      "proc_host_ms": 12.242739999999998,
+      "transf_host_ms": 95.95790099999999,
+      "pared_s": 1.2063093383336916,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        1,
+        3
+      ],
+      "propio": 71596416,
+      "gmatch": 71596416,
+      "proc_kernel_ms": 11.466933666666668,
+      "proc_host_ms": 12.322102000000001,
+      "transf_host_ms": 112.59390033333334,
+      "pared_s": 1.304029922999689,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        1,
+        4
+      ],
+      "propio": 69906182,
+      "gmatch": 69906182,
+      "proc_kernel_ms": 11.416628666666668,
+      "proc_host_ms": 12.098929666666665,
+      "transf_host_ms": 99.13820133333333,
+      "pared_s": 1.1934252933327418,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        2,
+        2
+      ],
+      "propio": 35597718,
+      "gmatch": 35597718,
+      "proc_kernel_ms": 9.638208,
+      "proc_host_ms": 10.354311333333333,
+      "transf_host_ms": 93.43623066666667,
+      "pared_s": 1.142033307000626,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        2,
+        3
+      ],
+      "propio": 71800867,
+      "gmatch": 71800867,
+      "proc_kernel_ms": 11.706026666666666,
+      "proc_host_ms": 12.326738,
+      "transf_host_ms": 101.61364233333332,
+      "pared_s": 1.1605653053332692,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        2,
+        4
+      ],
+      "propio": 70041571,
+      "gmatch": 70041571,
+      "proc_kernel_ms": 11.422410666666666,
+      "proc_host_ms": 12.103709,
+      "transf_host_ms": 99.12097666666666,
+      "pared_s": 1.1526003649990646,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        3,
+        3
+      ],
+      "propio": 36219316,
+      "gmatch": 36219316,
+      "proc_kernel_ms": 9.668309333333333,
+      "proc_host_ms": 10.402220999999999,
+      "transf_host_ms": 95.270332,
+      "pared_s": 1.1560943833331596,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        3,
+        4
+      ],
+      "propio": 70624655,
+      "gmatch": 70624655,
+      "proc_kernel_ms": 11.540021000000001,
+      "proc_host_ms": 12.204644333333334,
+      "transf_host_ms": 96.935519,
+      "pared_s": 1.1546919256664598,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        0,
+        4,
+        4
+      ],
+      "propio": 34502964,
+      "gmatch": 34502964,
+      "proc_kernel_ms": 9.572906666666666,
+      "proc_host_ms": 10.270078,
+      "transf_host_ms": 97.70245633333333,
+      "pared_s": 1.1469190986663307,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        0,
+        0
+      ],
+      "propio": 36961017,
+      "gmatch": 36961017,
+      "proc_kernel_ms": 9.954570666666667,
+      "proc_host_ms": 10.715508666666667,
+      "transf_host_ms": 106.76771799999999,
+      "pared_s": 1.260105778332824,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        0,
+        1
+      ],
+      "propio": 74277308,
+      "gmatch": 74277308,
+      "proc_kernel_ms": 11.800970999999999,
+      "proc_host_ms": 12.503349333333333,
+      "transf_host_ms": 96.769437,
+      "pared_s": 1.2634415920007693,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        0,
+        2
+      ],
+      "propio": 74180404,
+      "gmatch": 74180404,
+      "proc_kernel_ms": 11.782144666666667,
+      "proc_host_ms": 12.464259333333333,
+      "transf_host_ms": 102.307734,
+      "pared_s": 1.2404362943337521,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        0,
+        3
+      ],
+      "propio": 74414349,
+      "gmatch": 74414349,
+      "proc_kernel_ms": 11.751317,
+      "proc_host_ms": 12.467250666666667,
+      "transf_host_ms": 96.69615666666668,
+      "pared_s": 1.1578463296664268,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        0,
+        4
+      ],
+      "propio": 73339376,
+      "gmatch": 73339376,
+      "proc_kernel_ms": 11.779541,
+      "proc_host_ms": 12.511492666666667,
+      "transf_host_ms": 98.64633666666667,
+      "pared_s": 1.1133570706660976,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        1,
+        1
+      ],
+      "propio": 37335884,
+      "gmatch": 37335884,
+      "proc_kernel_ms": 9.992383333333335,
+      "proc_host_ms": 10.653978333333333,
+      "transf_host_ms": 104.31600933333334,
+      "pared_s": 1.1788328776668398,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        1,
+        2
+      ],
+      "propio": 74535571,
+      "gmatch": 74535571,
+      "proc_kernel_ms": 11.677109333333334,
+      "proc_host_ms": 12.402825666666665,
+      "transf_host_ms": 97.61938233333332,
+      "pared_s": 1.132304371666881,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        1,
+        3
+      ],
+      "propio": 74727595,
+      "gmatch": 74727595,
+      "proc_kernel_ms": 11.681557666666668,
+      "proc_host_ms": 12.378159333333334,
+      "transf_host_ms": 96.70642099999999,
+      "pared_s": 1.1640050719997816,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        1,
+        4
+      ],
+      "propio": 73675411,
+      "gmatch": 73675411,
+      "proc_kernel_ms": 11.641098666666666,
+      "proc_host_ms": 12.363040333333332,
+      "transf_host_ms": 96.66866033333334,
+      "pared_s": 1.1170694936669558,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        2,
+        2
+      ],
+      "propio": 37215391,
+      "gmatch": 37215391,
+      "proc_kernel_ms": 10.027093666666667,
+      "proc_host_ms": 10.689828333333333,
+      "transf_host_ms": 102.64364133333333,
+      "pared_s": 1.2367096063335339,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        2,
+        3
+      ],
+      "propio": 74682521,
+      "gmatch": 74682521,
+      "proc_kernel_ms": 11.710826333333335,
+      "proc_host_ms": 12.374260999999999,
+      "transf_host_ms": 104.46727766666667,
+      "pared_s": 1.2583415669996612,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        2,
+        4
+      ],
+      "propio": 73530546,
+      "gmatch": 73530546,
+      "proc_kernel_ms": 11.766506666666666,
+      "proc_host_ms": 12.444788,
+      "transf_host_ms": 100.67636633333335,
+      "pared_s": 1.2828663863328984,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        3,
+        3
+      ],
+      "propio": 37475260,
+      "gmatch": 37475260,
+      "proc_kernel_ms": 10.056629333333333,
+      "proc_host_ms": 10.640277666666668,
+      "transf_host_ms": 100.599134,
+      "pared_s": 1.175956208666321,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        3,
+        4
+      ],
+      "propio": 73774439,
+      "gmatch": 73774439,
+      "proc_kernel_ms": 11.793461333333333,
+      "proc_host_ms": 12.482152999999998,
+      "transf_host_ms": 98.71083833333334,
+      "pared_s": 1.1250253049996293,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        1,
+        4,
+        4
+      ],
+      "propio": 36377081,
+      "gmatch": 36377081,
+      "proc_kernel_ms": 9.883722333333333,
+      "proc_host_ms": 10.550082666666666,
+      "transf_host_ms": 94.79717999999998,
+      "pared_s": 1.1249318260003445,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        0,
+        0
+      ],
+      "propio": 31184874,
+      "gmatch": 31184874,
+      "proc_kernel_ms": 9.583808,
+      "proc_host_ms": 10.330912666666668,
+      "transf_host_ms": 97.387319,
+      "pared_s": 1.1578194836668747,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        0,
+        1
+      ],
+      "propio": 62668923,
+      "gmatch": 62668923,
+      "proc_kernel_ms": 10.596372666666666,
+      "proc_host_ms": 11.143327999999999,
+      "transf_host_ms": 95.66006466666666,
+      "pared_s": 1.1483818373332422,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        0,
+        2
+      ],
+      "propio": 62631374,
+      "gmatch": 62631374,
+      "proc_kernel_ms": 10.544512,
+      "proc_host_ms": 11.185586666666666,
+      "transf_host_ms": 101.07806133333334,
+      "pared_s": 1.1814553566667503,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        0,
+        3
+      ],
+      "propio": 62917464,
+      "gmatch": 62917464,
+      "proc_kernel_ms": 10.558666333333333,
+      "proc_host_ms": 11.171665666666668,
+      "transf_host_ms": 101.93884033333332,
+      "pared_s": 1.205839442666426,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        0,
+        4
+      ],
+      "propio": 61839312,
+      "gmatch": 61839312,
+      "proc_kernel_ms": 10.552160333333333,
+      "proc_host_ms": 11.216695999999999,
+      "transf_host_ms": 100.228887,
+      "pared_s": 1.2307903893336818,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        1,
+        1
+      ],
+      "propio": 31488217,
+      "gmatch": 31488217,
+      "proc_kernel_ms": 9.132991666666667,
+      "proc_host_ms": 9.711867333333332,
+      "transf_host_ms": 98.144859,
+      "pared_s": 1.2628589273329756,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        1,
+        2
+      ],
+      "propio": 62918682,
+      "gmatch": 62918682,
+      "proc_kernel_ms": 10.629429,
+      "proc_host_ms": 11.237044333333335,
+      "transf_host_ms": 100.64144900000001,
+      "pared_s": 1.154347317333304,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        1,
+        3
+      ],
+      "propio": 63172186,
+      "gmatch": 63172186,
+      "proc_kernel_ms": 10.541973666666665,
+      "proc_host_ms": 11.235122333333335,
+      "transf_host_ms": 100.47809866666667,
+      "pared_s": 1.1204628289997345,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        1,
+        4
+      ],
+      "propio": 62082458,
+      "gmatch": 62082458,
+      "proc_kernel_ms": 10.594485333333333,
+      "proc_host_ms": 11.278516666666667,
+      "transf_host_ms": 95.70797999999998,
+      "pared_s": 1.1413728816660296,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        2,
+        2
+      ],
+      "propio": 31432620,
+      "gmatch": 31432620,
+      "proc_kernel_ms": 9.118996666666666,
+      "proc_host_ms": 9.781896666666666,
+      "transf_host_ms": 95.05492433333335,
+      "pared_s": 1.1264199746662296,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        2,
+        3
+      ],
+      "propio": 63144949,
+      "gmatch": 63144949,
+      "proc_kernel_ms": 10.787840000000001,
+      "proc_host_ms": 11.432629666666665,
+      "transf_host_ms": 103.10759466666667,
+      "pared_s": 1.1675339816659591,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        2,
+        4
+      ],
+      "propio": 62040412,
+      "gmatch": 62040412,
+      "proc_kernel_ms": 10.517269333333333,
+      "proc_host_ms": 11.180270333333333,
+      "transf_host_ms": 102.66521433333332,
+      "pared_s": 1.1298489203327335,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        3,
+        3
+      ],
+      "propio": 31731101,
+      "gmatch": 31731101,
+      "proc_kernel_ms": 9.294602666666668,
+      "proc_host_ms": 10.086874666666667,
+      "transf_host_ms": 102.65180200000002,
+      "pared_s": 1.2921993626666033,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        3,
+        4
+      ],
+      "propio": 62311115,
+      "gmatch": 62311115,
+      "proc_kernel_ms": 10.640565,
+      "proc_host_ms": 11.327103333333334,
+      "transf_host_ms": 116.12754299999999,
+      "pared_s": 1.2340408619990437,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        2,
+        4,
+        4
+      ],
+      "propio": 30650557,
+      "gmatch": 30650557,
+      "proc_kernel_ms": 9.167594333333334,
+      "proc_host_ms": 9.764579333333332,
+      "transf_host_ms": 94.63426233333333,
+      "pared_s": 1.300876721333528,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        0,
+        0
+      ],
+      "propio": 35358489,
+      "gmatch": 35358489,
+      "proc_kernel_ms": 9.661269333333333,
+      "proc_host_ms": 10.192385333333334,
+      "transf_host_ms": 106.030276,
+      "pared_s": 1.1963101019997946,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        0,
+        1
+      ],
+      "propio": 70925116,
+      "gmatch": 70925116,
+      "proc_kernel_ms": 11.486816,
+      "proc_host_ms": 12.106961333333333,
+      "transf_host_ms": 95.74393500000001,
+      "pared_s": 1.1330067166666897,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        0,
+        2
+      ],
+      "propio": 71148166,
+      "gmatch": 71148166,
+      "proc_kernel_ms": 11.429536333333333,
+      "proc_host_ms": 12.080002333333333,
+      "transf_host_ms": 94.926249,
+      "pared_s": 1.142556255666932,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        0,
+        3
+      ],
+      "propio": 71639120,
+      "gmatch": 71639120,
+      "proc_kernel_ms": 11.441344333333333,
+      "proc_host_ms": 12.066031333333333,
+      "transf_host_ms": 96.82658166666666,
+      "pared_s": 1.1341185649998806,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        0,
+        4
+      ],
+      "propio": 70546109,
+      "gmatch": 70546109,
+      "proc_kernel_ms": 11.428309,
+      "proc_host_ms": 12.196471,
+      "transf_host_ms": 94.78228733333333,
+      "pared_s": 1.1259887593332678,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        1,
+        1
+      ],
+      "propio": 35593131,
+      "gmatch": 35593131,
+      "proc_kernel_ms": 10.045845,
+      "proc_host_ms": 10.675701666666667,
+      "transf_host_ms": 103.08881133333334,
+      "pared_s": 1.2264604066664713,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        1,
+        2
+      ],
+      "propio": 71366620,
+      "gmatch": 71366620,
+      "proc_kernel_ms": 11.437119333333333,
+      "proc_host_ms": 12.167762000000002,
+      "transf_host_ms": 94.63288133333333,
+      "pared_s": 1.1868089223335119,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        1,
+        3
+      ],
+      "propio": 71862029,
+      "gmatch": 71862029,
+      "proc_kernel_ms": 11.425632333333335,
+      "proc_host_ms": 12.171626666666667,
+      "transf_host_ms": 97.12980166666667,
+      "pared_s": 1.1570502590002434,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        1,
+        4
+      ],
+      "propio": 70746907,
+      "gmatch": 70746907,
+      "proc_kernel_ms": 11.454954,
+      "proc_host_ms": 12.216775,
+      "transf_host_ms": 97.324267,
+      "pared_s": 1.1279684650004735,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        2,
+        2
+      ],
+      "propio": 35777694,
+      "gmatch": 35777694,
+      "proc_kernel_ms": 9.725653333333334,
+      "proc_host_ms": 10.409304999999998,
+      "transf_host_ms": 105.92264833333333,
+      "pared_s": 1.1582969800001592,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        2,
+        3
+      ],
+      "propio": 72085920,
+      "gmatch": 72085920,
+      "proc_kernel_ms": 11.509045666666665,
+      "proc_host_ms": 12.158979666666667,
+      "transf_host_ms": 94.03067033333332,
+      "pared_s": 1.1242856439997315,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        2,
+        4
+      ],
+      "propio": 70948857,
+      "gmatch": 70948857,
+      "proc_kernel_ms": 11.476768333333334,
+      "proc_host_ms": 12.155659666666667,
+      "transf_host_ms": 97.21203866666667,
+      "pared_s": 1.1450327523331605,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        3,
+        3
+      ],
+      "propio": 36319763,
+      "gmatch": 36319763,
+      "proc_kernel_ms": 9.726879666666667,
+      "proc_host_ms": 10.471640333333333,
+      "transf_host_ms": 95.91971833333334,
+      "pared_s": 1.1254051153324933,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        3,
+        4
+      ],
+      "propio": 71424332,
+      "gmatch": 71424332,
+      "proc_kernel_ms": 11.437696,
+      "proc_host_ms": 12.086249333333335,
+      "transf_host_ms": 95.85978466666667,
+      "pared_s": 1.1703285623328459,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        3,
+        4,
+        4
+      ],
+      "propio": 35190659,
+      "gmatch": 35190659,
+      "proc_kernel_ms": 9.700693,
+      "proc_host_ms": 10.475878333333334,
+      "transf_host_ms": 93.006935,
+      "pared_s": 1.1332257156664127,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        0,
+        0
+      ],
+      "propio": 30756935,
+      "gmatch": 30756935,
+      "proc_kernel_ms": 9.278922999999999,
+      "proc_host_ms": 9.881336666666668,
+      "transf_host_ms": 96.37632233333333,
+      "pared_s": 1.2103762653332524,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        0,
+        1
+      ],
+      "propio": 61661874,
+      "gmatch": 61661874,
+      "proc_kernel_ms": 10.504714666666667,
+      "proc_host_ms": 11.126611666666667,
+      "transf_host_ms": 97.60725933333333,
+      "pared_s": 1.1268545396669651,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        0,
+        2
+      ],
+      "propio": 61873073,
+      "gmatch": 61873073,
+      "proc_kernel_ms": 10.437258333333332,
+      "proc_host_ms": 11.056263666666666,
+      "transf_host_ms": 102.99618033333333,
+      "pared_s": 1.13454345300003,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        0,
+        3
+      ],
+      "propio": 62136750,
+      "gmatch": 62136750,
+      "proc_kernel_ms": 10.453663666666666,
+      "proc_host_ms": 11.053082000000002,
+      "transf_host_ms": 96.707194,
+      "pared_s": 1.1168442260004667,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        0,
+        4
+      ],
+      "propio": 61033681,
+      "gmatch": 61033681,
+      "proc_kernel_ms": 10.504896333333333,
+      "proc_host_ms": 11.146991666666667,
+      "transf_host_ms": 119.532847,
+      "pared_s": 1.2166919106663652,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        1,
+        1
+      ],
+      "propio": 30935948,
+      "gmatch": 30935948,
+      "proc_kernel_ms": 9.078453666666666,
+      "proc_host_ms": 9.634064,
+      "transf_host_ms": 95.09726466666667,
+      "pared_s": 1.162970859000173,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        1,
+        2
+      ],
+      "propio": 62042680,
+      "gmatch": 62042680,
+      "proc_kernel_ms": 10.504916999999999,
+      "proc_host_ms": 11.207325666666668,
+      "transf_host_ms": 99.47405233333332,
+      "pared_s": 1.2042686200002208,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        1,
+        3
+      ],
+      "propio": 62256108,
+      "gmatch": 62256108,
+      "proc_kernel_ms": 10.476448,
+      "proc_host_ms": 11.093424999999998,
+      "transf_host_ms": 94.112826,
+      "pared_s": 1.1405754499992327,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        1,
+        4
+      ],
+      "propio": 61165617,
+      "gmatch": 61165617,
+      "proc_kernel_ms": 10.467103666666667,
+      "proc_host_ms": 11.067765,
+      "transf_host_ms": 95.57282766666667,
+      "pared_s": 1.1406064826672566,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        2,
+        2
+      ],
+      "propio": 31125560,
+      "gmatch": 31125560,
+      "proc_kernel_ms": 9.067573000000001,
+      "proc_host_ms": 9.692934999999999,
+      "transf_host_ms": 104.72864266666666,
+      "pared_s": 1.1555428613331362,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        2,
+        3
+      ],
+      "propio": 62515490,
+      "gmatch": 62515490,
+      "proc_kernel_ms": 10.735690333333332,
+      "proc_host_ms": 11.412811666666665,
+      "transf_host_ms": 102.12429066666665,
+      "pared_s": 1.1598149806668516,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        2,
+        4
+      ],
+      "propio": 61334879,
+      "gmatch": 61334879,
+      "proc_kernel_ms": 10.509557333333333,
+      "proc_host_ms": 11.115621666666668,
+      "transf_host_ms": 97.38953399999998,
+      "pared_s": 1.1341989483328991,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        3,
+        3
+      ],
+      "propio": 31395142,
+      "gmatch": 31395142,
+      "proc_kernel_ms": 9.228533,
+      "proc_host_ms": 9.825353,
+      "transf_host_ms": 94.08087666666667,
+      "pared_s": 1.1129602370007585,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        3,
+        4
+      ],
+      "propio": 61561437,
+      "gmatch": 61561437,
+      "proc_kernel_ms": 10.579808,
+      "proc_host_ms": 11.168515666666666,
+      "transf_host_ms": 93.46502666666667,
+      "pared_s": 1.1367489289993198,
+      "correcto": true
+    },
+    {
+      "tipo": "camino",
+      "etiquetas": [
+        4,
+        4,
+        4
+      ],
+      "propio": 30277427,
+      "gmatch": 30277427,
+      "proc_kernel_ms": 9.035680000000001,
+      "proc_host_ms": 9.685187,
+      "transf_host_ms": 102.24216466666667,
+      "pared_s": 1.101801228332988,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        0,
+        0
+      ],
+      "propio": 1382309,
+      "gmatch": 1382309,
+      "proc_kernel_ms": 3.956469333333333,
+      "proc_host_ms": 4.240675,
+      "transf_host_ms": 111.56972233333333,
+      "pared_s": 1.2310582093335445,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        0,
+        1
+      ],
+      "propio": 4280686,
+      "gmatch": 4280686,
+      "proc_kernel_ms": 5.910336000000001,
+      "proc_host_ms": 6.472169666666667,
+      "transf_host_ms": 92.77310933333332,
+      "pared_s": 1.177456828333258,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        0,
+        2
+      ],
+      "propio": 4177118,
+      "gmatch": 4177118,
+      "proc_kernel_ms": 5.938250666666666,
+      "proc_host_ms": 6.326533,
+      "transf_host_ms": 94.48733499999999,
+      "pared_s": 1.1940120989990344,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        0,
+        3
+      ],
+      "propio": 4184396,
+      "gmatch": 4184396,
+      "proc_kernel_ms": 5.925984,
+      "proc_host_ms": 6.181371666666667,
+      "transf_host_ms": 95.92060099999999,
+      "pared_s": 1.2296356083334103,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        0,
+        4
+      ],
+      "propio": 4159963,
+      "gmatch": 4159963,
+      "proc_kernel_ms": 5.878741333333333,
+      "proc_host_ms": 6.228856666666666,
+      "transf_host_ms": 105.42889166666667,
+      "pared_s": 1.1474071696672279,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        1,
+        1
+      ],
+      "propio": 4429631,
+      "gmatch": 4429631,
+      "proc_kernel_ms": 8.827178666666667,
+      "proc_host_ms": 9.30426,
+      "transf_host_ms": 100.542887,
+      "pared_s": 1.1587397799994505,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        1,
+        2
+      ],
+      "propio": 8643672,
+      "gmatch": 8643672,
+      "proc_kernel_ms": 10.800778333333334,
+      "proc_host_ms": 11.484260999999998,
+      "transf_host_ms": 91.86773966666668,
+      "pared_s": 1.21849705433245,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        1,
+        3
+      ],
+      "propio": 8609243,
+      "gmatch": 8609243,
+      "proc_kernel_ms": 10.748960000000002,
+      "proc_host_ms": 11.422781333333333,
+      "transf_host_ms": 92.36061099999999,
+      "pared_s": 1.1259070606665773,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        1,
+        4
+      ],
+      "propio": 8568701,
+      "gmatch": 8568701,
+      "proc_kernel_ms": 10.760277666666667,
+      "proc_host_ms": 11.403224333333332,
+      "transf_host_ms": 60.924903666666665,
+      "pared_s": 1.1296669190002528,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        2,
+        2
+      ],
+      "propio": 4223637,
+      "gmatch": 4223637,
+      "proc_kernel_ms": 8.656000333333333,
+      "proc_host_ms": 9.259983,
+      "transf_host_ms": 90.88335666666666,
+      "pared_s": 1.1852873213326045,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        2,
+        3
+      ],
+      "propio": 8431722,
+      "gmatch": 8431722,
+      "proc_kernel_ms": 10.734293333333333,
+      "proc_host_ms": 11.415301999999999,
+      "transf_host_ms": 95.28586299999999,
+      "pared_s": 1.1949184903338999,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        2,
+        4
+      ],
+      "propio": 8348205,
+      "gmatch": 8348205,
+      "proc_kernel_ms": 10.817077,
+      "proc_host_ms": 11.438707333333333,
+      "transf_host_ms": 92.07133500000002,
+      "pared_s": 1.1692347706672688,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        3,
+        3
+      ],
+      "propio": 4210157,
+      "gmatch": 4210157,
+      "proc_kernel_ms": 8.606484333333334,
+      "proc_host_ms": 9.310022666666667,
+      "transf_host_ms": 93.35116066666667,
+      "pared_s": 1.1704410486654524,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        3,
+        4
+      ],
+      "propio": 8343985,
+      "gmatch": 8343985,
+      "proc_kernel_ms": 10.906037333333336,
+      "proc_host_ms": 11.577092333333333,
+      "transf_host_ms": 91.17735833333334,
+      "pared_s": 1.1412623839999771,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        0,
+        4,
+        4
+      ],
+      "propio": 4181552,
+      "gmatch": 4181552,
+      "proc_kernel_ms": 8.565354666666666,
+      "proc_host_ms": 9.190868,
+      "transf_host_ms": 96.00648233333334,
+      "pared_s": 1.150204237333431,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        1,
+        1
+      ],
+      "propio": 1535229,
+      "gmatch": 1535229,
+      "proc_kernel_ms": 4.061994666666667,
+      "proc_host_ms": 4.406286333333333,
+      "transf_host_ms": 100.37291966666668,
+      "pared_s": 1.2297568256659968,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        1,
+        2
+      ],
+      "propio": 4485107,
+      "gmatch": 4485107,
+      "proc_kernel_ms": 6.0103040000000005,
+      "proc_host_ms": 6.370939,
+      "transf_host_ms": 93.173452,
+      "pared_s": 1.1812175466669335,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        1,
+        3
+      ],
+      "propio": 4448981,
+      "gmatch": 4448981,
+      "proc_kernel_ms": 5.95824,
+      "proc_host_ms": 6.430209666666667,
+      "transf_host_ms": 91.72813933333333,
+      "pared_s": 1.1154362916665075,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        1,
+        4
+      ],
+      "propio": 4439030,
+      "gmatch": 4439030,
+      "proc_kernel_ms": 5.8897493333333335,
+      "proc_host_ms": 6.2656600000000005,
+      "transf_host_ms": 99.29596733333334,
+      "pared_s": 1.1780998696661602,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        2,
+        2
+      ],
+      "propio": 4379891,
+      "gmatch": 4379891,
+      "proc_kernel_ms": 8.579125333333334,
+      "proc_host_ms": 9.179058,
+      "transf_host_ms": 93.88664766666666,
+      "pared_s": 1.1351340916668657,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        2,
+        3
+      ],
+      "propio": 8709191,
+      "gmatch": 8709191,
+      "proc_kernel_ms": 10.742794333333334,
+      "proc_host_ms": 11.436088333333332,
+      "transf_host_ms": 95.44150533333334,
+      "pared_s": 1.1555220210005548,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        2,
+        4
+      ],
+      "propio": 8619509,
+      "gmatch": 8619509,
+      "proc_kernel_ms": 10.707455999999999,
+      "proc_host_ms": 11.453049,
+      "transf_host_ms": 94.583354,
+      "pared_s": 1.1392907619998975,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        3,
+        3
+      ],
+      "propio": 4330062,
+      "gmatch": 4330062,
+      "proc_kernel_ms": 8.618698666666667,
+      "proc_host_ms": 9.335748333333333,
+      "transf_host_ms": 91.47505166666667,
+      "pared_s": 1.152084576999793,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        3,
+        4
+      ],
+      "propio": 8573959,
+      "gmatch": 8573959,
+      "proc_kernel_ms": 10.866112,
+      "proc_host_ms": 11.554027,
+      "transf_host_ms": 98.85295633333334,
+      "pared_s": 1.1288095646656682,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        1,
+        4,
+        4
+      ],
+      "propio": 4299731,
+      "gmatch": 4299731,
+      "proc_kernel_ms": 8.484458333333334,
+      "proc_host_ms": 9.177745666666667,
+      "transf_host_ms": 95.59043133333334,
+      "pared_s": 1.1830589153335798,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        2,
+        2
+      ],
+      "propio": 1423477,
+      "gmatch": 1423477,
+      "proc_kernel_ms": 4.0042773333333335,
+      "proc_host_ms": 4.395481,
+      "transf_host_ms": 94.48701499999999,
+      "pared_s": 1.1990534546669853,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        2,
+        3
+      ],
+      "propio": 4258683,
+      "gmatch": 4258683,
+      "proc_kernel_ms": 5.8999999999999995,
+      "proc_host_ms": 6.349086333333333,
+      "transf_host_ms": 92.124692,
+      "pared_s": 1.120630471666421,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        2,
+        4
+      ],
+      "propio": 4194521,
+      "gmatch": 4194521,
+      "proc_kernel_ms": 5.903381333333333,
+      "proc_host_ms": 6.338063000000001,
+      "transf_host_ms": 92.20372533333334,
+      "pared_s": 1.139910985333093,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        3,
+        3
+      ],
+      "propio": 4247380,
+      "gmatch": 4247380,
+      "proc_kernel_ms": 8.873258666666667,
+      "proc_host_ms": 9.423737666666668,
+      "transf_host_ms": 92.05783566666666,
+      "pared_s": 1.1344274169999455,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        3,
+        4
+      ],
+      "propio": 8375797,
+      "gmatch": 8375797,
+      "proc_kernel_ms": 10.888255999999998,
+      "proc_host_ms": 11.501560666666668,
+      "transf_host_ms": 98.45315566666666,
+      "pared_s": 1.1984164506666275,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        2,
+        4,
+        4
+      ],
+      "propio": 4177426,
+      "gmatch": 4177426,
+      "proc_kernel_ms": 8.438037666666668,
+      "proc_host_ms": 8.987936333333334,
+      "transf_host_ms": 93.356893,
+      "pared_s": 1.1376495296663052,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        3,
+        3,
+        3
+      ],
+      "propio": 1411259,
+      "gmatch": 1411259,
+      "proc_kernel_ms": 4.007349333333333,
+      "proc_host_ms": 4.2284586666666675,
+      "transf_host_ms": 93.36330433333335,
+      "pared_s": 1.1276095639993098,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        3,
+        3,
+        4
+      ],
+      "propio": 4173332,
+      "gmatch": 4173332,
+      "proc_kernel_ms": 6.0158933333333335,
+      "proc_host_ms": 6.496244333333333,
+      "transf_host_ms": 98.89374266666665,
+      "pared_s": 1.2059759183339338,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        3,
+        4,
+        4
+      ],
+      "propio": 4158200,
+      "gmatch": 4158200,
+      "proc_kernel_ms": 8.520053666666668,
+      "proc_host_ms": 9.092851666666666,
+      "transf_host_ms": 98.32651266666666,
+      "pared_s": 1.1473818379993947,
+      "correcto": true
+    },
+    {
+      "tipo": "triangulo",
+      "etiquetas": [
+        4,
+        4,
+        4
+      ],
+      "propio": 1404388,
+      "gmatch": 1404388,
+      "proc_kernel_ms": 3.925365333333333,
+      "proc_host_ms": 4.341040333333333,
+      "transf_host_ms": 91.21944699999999,
+      "pared_s": 1.1212192466658355,
+      "correcto": true
+    }
+  ],
+  "errores": [],
+  "gmatch": {
+    "suma_proc_kernel_s": 1.0697075983333335,
+    "suma_proc_host_s": 1.1384784313333332,
+    "suma_transf_s": 10.732241944666667,
+    "suma_pared_s": 128.68677819698678,
+    "patrones_distintos": 0,
+    "fallidas": 0
+  },
+  "aceleracion_proc": 14.169154420052974,
+  "aceleracion_pared": 434.4044063668948
+}

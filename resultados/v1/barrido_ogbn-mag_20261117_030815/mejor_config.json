@@ -1,0 +1,15 @@
+{
+  "config": {
+    "estrategia_caminos": "combinatorio",
+    "memoria_caminos": "hash",
+    "bloque_caminos": 128,
+    "chunk": 64,
+    "estrategia_tri": "binaria",
+    "memoria_tri": "global",
+    "bloque_tri": 256,
+    "chunk_tri": 256
+  },
+  "grafo": "ogbn-mag",
+  "criterio": "total",
+  "fecha": "2026-11-17 03:08"
+}

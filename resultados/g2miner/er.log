@@ -1,0 +1,6 @@
+aleatorio_np_n100000_m5000000_L3_E2: n=100,000 m=5,000,000 L=3 E=2
+Propio GPU sin etiquetas: censo 11.118 ms, kernels 9.460 ms (binaria, memorias global/global)
+Propio GPU etiquetado:    censo 25.906 ms, kernels 23.778 ms
+Propio CPU compilada sin etiquetas: censo 575.583 ms
+G2Miner GPU: 6.890 ms | correcto: True | G2Miner / propio: 0.73x (kernels), 0.62x (censo)
+G2Miner CPU (6 hilos): 209.346 ms | correcto: True | G2Miner / propio: 0.36x

@@ -1,0 +1,6 @@
+ba_np_n1000000_k8_L3_E2: n=1,000,000 m=7,999,103 L=3 E=2
+Propio GPU sin etiquetas: censo 11.951 ms, kernels 10.141 ms (binaria, memorias global/global)
+Propio GPU etiquetado:    censo 16.841 ms, kernels 14.679 ms
+Propio CPU compilada sin etiquetas: censo 288.825 ms
+G2Miner GPU: 7.114 ms | correcto: True | G2Miner / propio: 0.70x (kernels), 0.60x (censo)
+G2Miner CPU (6 hilos): 235.995 ms | correcto: True | G2Miner / propio: 0.82x
