@@ -1,0 +1,130 @@
+{
+  "origen": "resultados/v1/hash/0002_censo3_aleatorio_np_n20000_m100000_L260_E1.json.gz",
+  "nota": "Resumen extraido del archivo de origen (sin las listas de patrones); figuras_articulo.py lee de aqui las cifras Hash*.",
+  "grafo": {
+    "nombre": "aleatorio_np_n20000_m100000_L260_E1",
+    "nodos": 20000,
+    "aristas": 100000,
+    "grado_max": 25,
+    "grado_salida_max": 11,
+    "aristas_orientadas": 100000,
+    "L": 260,
+    "E": 1,
+    "P_caminos": 17576000,
+    "P_triangulos": 17576000,
+    "t_carga_s": 0.45621476999986044
+  },
+  "commit": "4d86a37",
+  "config": {
+    "estrategia_caminos": "entrada",
+    "memoria_caminos": "hash",
+    "bloque_caminos": 256,
+    "chunk": 64,
+    "estrategia_tri": "arista",
+    "memoria_tri": "hash",
+    "bloque_tri": 256,
+    "chunk_tri": 256
+  },
+  "preproceso": "gpu",
+  "reps": 3,
+  "totales": {
+    "W": 1001517,
+    "T": 183,
+    "inducidos": 1000968
+  },
+  "patrones": {
+    "caminos_no_inducidos": 912514,
+    "caminos_inducidos": 912065,
+    "triangulos": 183
+  },
+  "tiempos": {
+    "caminos_h2d": {
+      "t_s": 0.010228747332803323,
+      "t_desv_s": 0.0003948363178510556,
+      "t_min_s": 0.009857302999080275
+    },
+    "caminos_kernel": {
+      "t_s": 0.0013513369995052926,
+      "t_desv_s": 9.231044019914196e-05,
+      "t_min_s": 0.0012664469995797845
+    },
+    "caminos_d2h": {
+      "t_s": 0.9881074633334114,
+      "t_desv_s": 0.10020705241809735,
+      "t_min_s": 0.8468309340005362
+    },
+    "caminos_total": {
+      "t_s": 0.99968754766572,
+      "t_desv_s": 0.10035659434560551,
+      "t_min_s": 0.85815078899941
+    },
+    "triangulos_h2d": {
+      "t_s": 0.00825828666711459,
+      "t_desv_s": 0.0010602785738764117,
+      "t_min_s": 0.007416394000756554
+    },
+    "triangulos_kernel": {
+      "t_s": 0.00039578366704517975,
+      "t_desv_s": 0.00011393546757067303,
+      "t_min_s": 0.0003016600003320491
+    },
+    "triangulos_d2h": {
+      "t_s": 0.007040989999344068,
+      "t_desv_s": 0.0008372594038634002,
+      "t_min_s": 0.006168867999804206
+    },
+    "triangulos_total": {
+      "t_s": 0.015695060333503836,
+      "t_desv_s": 0.001978342754085073,
+      "t_min_s": 0.014075192000746028
+    },
+    "inducido": {
+      "t_s": 0.3462374239995067,
+      "t_desv_s": 0.0071910483340003085,
+      "t_min_s": 0.34011786799965193
+    },
+    "preproceso_cpu": {
+      "t_s": 0.00023238933317770716,
+      "t_desv_s": 1.6840560404337876e-05,
+      "t_min_s": 0.00021740499869338237
+    },
+    "carga": {
+      "t_s": 0.0017744380002113758,
+      "t_desv_s": 0.00036787376170563304,
+      "t_min_s": 0.001255745000889874
+    },
+    "preproceso_gpu": {
+      "t_s": 0.004406159000306313,
+      "t_desv_s": 0.0003736404081728628,
+      "t_min_s": 0.003974671999458224
+    },
+    "preparacion": {
+      "t_s": 0.006412986333695396,
+      "t_desv_s": 0.0005446518955135996,
+      "t_min_s": 0.005830903000969556
+    },
+    "calculo": {
+      "t_s": 0.0017471206665504724,
+      "t_desv_s": 0.00020606559501957266,
+      "t_min_s": 0.0015681069999118336
+    },
+    "censo": {
+      "t_s": 1.3616200319987304,
+      "t_desv_s": 0.10555422303446862,
+      "t_min_s": 1.212343848999808
+    },
+    "extremo": {
+      "t_s": 1.3680330183324259,
+      "t_desv_s": 0.10503955004117412,
+      "t_min_s": 1.2194847440005105
+    }
+  },
+  "verificacion": {
+    "suma_no_inducido_igual_W": true,
+    "suma_triangulos_igual_T": true,
+    "suma_inducido_igual_W_menos_3T": true,
+    "repeticiones_identicas": true,
+    "igual_CPU_python": true,
+    "t_cpu_python_s": 2.765536599999905
+  }
+}
